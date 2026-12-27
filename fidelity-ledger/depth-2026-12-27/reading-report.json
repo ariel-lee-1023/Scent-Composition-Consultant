@@ -1,0 +1,98 @@
+{
+  "30p": {
+    "unique_lines": 34,
+    "repeated_lines": 7,
+    "input_tokens": 6346,
+    "unresolved": [],
+    "coverage_fraction": 0.096045197740113,
+    "budget_alert": false
+  },
+  "31": {
+    "unique_lines": 7,
+    "repeated_lines": 0,
+    "input_tokens": 1511,
+    "unresolved": [],
+    "coverage_fraction": 0.003216911764705882,
+    "budget_alert": false
+  },
+  "31p": {
+    "unique_lines": 56,
+    "repeated_lines": 16,
+    "input_tokens": 13161,
+    "unresolved": [],
+    "coverage_fraction": 0.19310344827586207,
+    "budget_alert": false
+  },
+  "32": {
+    "unique_lines": 55,
+    "repeated_lines": 17,
+    "input_tokens": 11875,
+    "unresolved": [],
+    "coverage_fraction": 0.07142857142857142,
+    "budget_alert": false
+  },
+  "33p": {
+    "unique_lines": 31,
+    "repeated_lines": 19,
+    "input_tokens": 8274,
+    "unresolved": [],
+    "coverage_fraction": 0.31,
+    "budget_alert": false
+  },
+  "34p": {
+    "unique_lines": 51,
+    "repeated_lines": 18,
+    "input_tokens": 7545,
+    "unresolved": [],
+    "coverage_fraction": 0.3072289156626506,
+    "budget_alert": false
+  },
+  "35p": {
+    "unique_lines": 42,
+    "repeated_lines": 15,
+    "input_tokens": 8351,
+    "unresolved": [],
+    "coverage_fraction": 0.12962962962962962,
+    "budget_alert": false
+  },
+  "36p": {
+    "unique_lines": 55,
+    "repeated_lines": 14,
+    "input_tokens": 8958,
+    "unresolved": [],
+    "coverage_fraction": 0.1544943820224719,
+    "budget_alert": false
+  },
+  "37p": {
+    "unique_lines": 28,
+    "repeated_lines": 7,
+    "input_tokens": 5700,
+    "unresolved": [],
+    "coverage_fraction": 0.07932011331444759,
+    "budget_alert": false
+  },
+  "38p": {
+    "unique_lines": 41,
+    "repeated_lines": 16,
+    "input_tokens": 8480,
+    "unresolved": [],
+    "coverage_fraction": 0.13804713804713806,
+    "budget_alert": false
+  },
+  "39": {
+    "unique_lines": 49,
+    "repeated_lines": 11,
+    "input_tokens": 8861,
+    "unresolved": [],
+    "coverage_fraction": 0.2237442922374429,
+    "budget_alert": false
+  },
+  "310p": {
+    "unique_lines": 48,
+    "repeated_lines": 15,
+    "input_tokens": 7007,
+    "unresolved": [],
+    "coverage_fraction": 0.12213740458015267,
+    "budget_alert": false
+  }
+}

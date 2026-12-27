@@ -183,7 +183,7 @@ Conversion artifacts, uncertain tables, source coverage, deliberate exclusions, 
 
 For each of the eleven books, the December review checked a contrast that changes the interpretation. Equal proportions can smell unequal. Relative intensity can reverse on dilution. The age of a blotter and the age of the solution describe different experiments. The sources also differ in what they can establish about memory, cultural meaning and efficacy.
 
-See the [source review](fidelity-ledger/source-review-2026-12-27.md) for passage locations and the [allocation table](fidelity-ledger/allocation-2026-12-27.md) for body lengths, complete file sizes and the reasons for each allocation.
+The [second review](fidelity-ledger/depth-review-2026-12-27.md) gives a question, a map of the work, decisive passages and limits for every title. The [updated allocation](fidelity-ledger/depth-allocation-2026-12-27.md) compares both versions. The [first review](fidelity-ledger/source-review-2026-12-27.md) and [earlier figures](fidelity-ledger/allocation-2026-12-27.md) remain available.
 
 ## Limits
 

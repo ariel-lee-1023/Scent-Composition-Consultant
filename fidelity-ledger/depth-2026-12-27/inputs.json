@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-27",
+  "basis": "Second review. Source keys resolve in reading-ledger.json. Digests on the works describe the revised references.",
+  "works": [
+    {
+      "item": 1,
+      "work": "Chandler Burr — The Perfect Scent (2008)",
+      "sources": [
+        "30p"
+      ],
+      "reference": "references/reference-burr-perfect-scent.md",
+      "sha256": "389976c2d2ec8293a5b776b4d72ecbf26949d1d1e4a5c9d8147ed7112419da07",
+      "whole_tokens": 2696
+    },
+    {
+      "item": 2,
+      "work": "Robert R. Calkin and J. Stephan Jellinek — Perfumery: Practice and Principles (1994)",
+      "sources": [
+        "31",
+        "31p"
+      ],
+      "reference": "references/reference-calkin-jellinek-perfumery.md",
+      "sha256": "e1744e02fcfd2e130de9880bfea7fedf44ab5697fc1f7f7ac5597c0d1150f7db",
+      "whole_tokens": 5236
+    },
+    {
+      "item": 3,
+      "work": "Tony Curtis and David G. Williams — Introduction to Perfumery (1994)",
+      "sources": [
+        "32"
+      ],
+      "reference": "references/reference-curtis-williams-introduction.md",
+      "sha256": "6cb96b09b2dc11c65c4b3a4e5ef3bc0a3df8c3d645464f894eda33ad98034ca6",
+      "whole_tokens": 5049
+    },
+    {
+      "item": 4,
+      "work": "Jean-Claude Ellena — Perfume: The Alchemy of Scent (English translation by John Crisp, 2011)",
+      "sources": [
+        "33p"
+      ],
+      "reference": "references/reference-ellena-alchemy.md",
+      "sha256": "b00b8a20883525af5ae7215822db4a064ad14e9554009867398e4ad162765d01",
+      "whole_tokens": 3267
+    },
+    {
+      "item": 5,
+      "work": "Jean-Claude Ellena — The Diary of a Nose (Adriana Hunter translation, US edition 2013)",
+      "sources": [
+        "34p"
+      ],
+      "reference": "references/reference-ellena-diary.md",
+      "sha256": "f63c5f53e835d05f6b36ac0d146c1e56b51d937f602aeb11c61947c09a0e2e9d",
+      "whole_tokens": 2998
+    },
+    {
+      "item": 6,
+      "work": "Avery Gilbert — What the Nose Knows (2008)",
+      "sources": [
+        "35p"
+      ],
+      "reference": "references/reference-gilbert-nose-knows.md",
+      "sha256": "e98280b8a0177bfd550600b45c7b0f0ec9d62373955e1a35edebe6c73d6c2233",
+      "whole_tokens": 3051
+    },
+    {
+      "item": 7,
+      "work": "Barbara Herman — Scent and Subversion (2013)",
+      "sources": [
+        "36p"
+      ],
+      "reference": "references/reference-herman-subversion.md",
+      "sha256": "832b8881641e2b692cc88bb5b9fdf677cb95cd16ae9377ccf5c4d0cd162bfdba",
+      "whole_tokens": 2482
+    },
+    {
+      "item": 8,
+      "work": "Rachel Herz — The Scent of Desire (2007)",
+      "sources": [
+        "37p"
+      ],
+      "reference": "references/reference-herz-desire.md",
+      "sha256": "eff2ead11d346bf29d3f4167f7950911c4b4d23661596f0d1fcfecaf7b9cea47",
+      "whole_tokens": 2592
+    },
+    {
+      "item": 9,
+      "work": "David Pybus and Charles Sell, compilers — The Chemistry of Fragrances (1999)",
+      "sources": [
+        "38p"
+      ],
+      "reference": "references/reference-pybus-sell-fragrance-chemistry.md",
+      "sha256": "65dec811551eda8e7a06a0b4f41461aca1b4c12725f133645bb1055e0d176009",
+      "whole_tokens": 4825
+    },
+    {
+      "item": 10,
+      "work": "Luca Turin — The Secret of Scent (first US edition, 2006)",
+      "sources": [
+        "39"
+      ],
+      "reference": "references/reference-turin-secret-scent.md",
+      "sha256": "f5fca6c5596ed6f5ff19405dc206991dc19fc8a77b66dabd59c9fe01b185b289",
+      "whole_tokens": 3686
+    },
+    {
+      "item": 11,
+      "work": "Valerie Ann Worwood — Aromatherapy for the Soul (The Fragrant Heavens, 1999, printing 2006)",
+      "sources": [
+        "310p"
+      ],
+      "reference": "references/reference-worwood-aromatherapy-soul.md",
+      "sha256": "cfbcdac81e24e0af388b8dcae345d2c402cf0e22c32adf8196b4c25a2171dfde",
+      "whole_tokens": 2786
+    }
+  ]
+}

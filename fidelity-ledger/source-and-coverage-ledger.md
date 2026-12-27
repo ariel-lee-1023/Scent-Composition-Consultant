@@ -1,6 +1,6 @@
 # Source, coverage, and fidelity ledger
 
-> For the [27 December review](source-review-2026-12-27.md) and [current sizes](allocation-2026-12-27.md), follow these links. The later review also records how the examples and evidentiary limits changed. The earlier record follows.
+> For the second 27 December review, see the [work-by-work evidence](depth-review-2026-12-27.md) and [revised sizes](depth-allocation-2026-12-27.md). Earlier evidence and measurements describe the versions then reviewed. The later review also records how the examples and evidentiary limits changed. The earlier record follows.
 
 Build date: 2026-09-11. Intended runtime: a practical composition consultant separating physical behavior, perception, and cultural interpretation. This is a selective structural synthesis of eleven requested books, not an exhaustive condensation or a claim to have read every sentence. One reference corresponds to each requested book. The source manifest carries exact filenames, SHA-256 hashes, final corpus spans, declared structure counts, and token measurements without private absolute paths.
 

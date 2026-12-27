@@ -13,31 +13,54 @@ Composition proceeds by selecting signs, testing their relations, living with un
 - **Return after doubt**: when an unchanged draft suddenly affords no pleasure, set it aside and return. Do not reflexively reformulate to match every fluctuation in mood or exposure. Preserving versions lets a later judgment recover the intended direction.
 - **Subject and form**: a perfume may begin with a subject, or a form may precede its eventual story. In the diary's *Terre d'Hermès* account, a reserved woody structure and the word terre gradually acquire a shared narrative. The final marketing story need not be the literal chronological origin of every ingredient.
 
+**When alternatives branch.** In the 25 November visit, several studies start from a common subject. They develop independently. Smelling the group together after an interval leaves two or three different expressions worth keeping. A single line of corrections would have assumed the destination was known. Working names help retrieve a study set aside for months, even when the name says little about its form. *Iris Ukiyoé* goes further. The chosen ending ties a sense of transience to a particular tradition of pictures (PDF 30, 70–71 and 87).
+
+**A flower can serve two different purposes.** Brightly colored sweet peas in a Paris window recalled an advertising image. When white sweet peas arrived at Cabris, the color disappointed and the fragrance suited the work better. The scent lay somewhere between rose, orange blossom and the vanilla suggestion of Sweet William. Three trials adjusted the proportions. A carnation note entered the fourth and itself needed correction. The fifth gave an outline with which to begin a perfume. The advertising association suggested a possible theme. It settled neither the choice of smell reference nor how much of the eventual fragrance that theme should occupy. (8 and 14 April 2010, PDF 78, 81–82.)
+
+**Recognition by approximation.** At a distance a passing perfume has a familiar outline. Details accumulate on approach. A close imitation can support the first identification and defeat the final name. Speed contests with coded strips train retrieval of names. Knowing what a material can and cannot do in a composition takes longer. Writing down its behavior strengthens memory even when searching the notebook later yields no solution (18 January and 9 June, PDF 44 and 110).
+
 ### The diary: accords and technical finishing
 - **Simplicity with purpose**: accumulation can obscure the reading, but complexity is acceptable when it produces subtlety. A short formula containing a complex base is not chemically minimal. Ingredient count alone cannot settle whether a perfume is clear or muddled.
 - **Time in the trial.** The previous day’s strips are evaluated before newly dipped ones. This comparison follows evaporation. In the pear work, a fresh dilution from stored concentrate lacked the roundness of the earlier trial. That comparison concerns maturation in alcohol. Either process can alter the judgment before the formula has been touched. [An ordinary day, line 532. Féminin H, line 508]
 - **Changing meaning**: beta ionone with Hedione participates in a tea interpretation rather than only violet; a violet-leaf trace with Iso E changes the reading toward pepper. These are contextual effects described by Ellena, not invariant translations of a molecule into a word.
 - **Tactile effects**: the *Narcisse bleu* discussion juxtaposes green, abrasive, powdery, woody, and floral impressions. A tactile metaphor needs a smelled contrast and a composition that expresses it; it does not require the literal plant extract.
 
+The lavender in *Brin de Réglisse* underwent alteration to make the intended relation with liquorice possible. The mint trials moved the intervention elsewhere. Keeping the mint intact and setting its cool green quality against the stifling darkness of patchouli generated the surprise. A supplier's claim to have made a better green leaves the artistic question undecided. The nasturtium extract suggested wasabi, caper and bluebell as well as the leaf. Its promise lay in those possible uses alongside greens of other textures (8 February and 15 April, PDF 50 and 83).
+
+On 6 March in Hong Kong the pear draft smelled harsh. Heat, humidity and a change in the observer remained live explanations. The vial went back in the bag. On 7 July, an old blotter suggested a genuinely different path. Suspending judgment on a poor reading allowed an existing draft to survive long enough to teach something else (PDF 63 and 119).
+
+A high material price can be accommodated through the concentration chosen for the product. Abundance as an aesthetic impression and persistence on skin can vary independently. Economy of means has a similar complication. *Bois Farine* takes only about ten entries on the formula sheet, one of them a base containing thiazoles and pyrazines. A short written formula can thus support a complex effect. Excess becomes a problem when repeated familiar accords obscure the form (1 July and 2 August, PDF 117 and 127–128).
+
 ### A Summary of Smells: material relations
-The material sketches are blotter juxtapositions, not complete liquid formulas. The following selective map retains representative relations while grouping minor food variants. No ratio, safe dose, or current supplier specification is implied.
+Each sketch compares impressions on blotters. The named examples below give neither a liquid formula nor a safe dose or current supplier specification.
+
+Smell each strip separately first. In a loosely opened fan, moving the dominant strip farther away can let the relation emerge. A failed reading for one observer is possible even with the same materials. The game limits a sitting to a few images to keep attention fresh. Distance adjusts the impression during that sitting. It supplies no conversion to percentages (PDF 143).
 
 | Intended sign | Materials in Ellena's examples | What the relation teaches |
 |---|---|---|
 | Amber | Vanillin + labdanum absolute | This is an olfactory convention, distinct from fossil amber and ambergris. |
-| Green apple | Fructone + benzyl acetate + cis-3-hexenol | Fruit identity can be steered by a leaf-green facet. Yellow/red apple variations change the fruity ester relations. |
-| Fig | Stemone + gamma-octalactone | Leaf and creamy-fruit facets form the illusion; sweetness changes ripeness. |
+| Apples | Green combines Fructone, benzyl acetate and cis-3-hexenol. Yellow replaces the leafy material with hexyl acetate. Red combines Fructone, hexyl acetate and allyl caproate. | A shared fruit impression survives two different substitutions. |
+| Pineapple | Allyl hexanoate and ethyl maltol | The first can call up an apple too. The second narrows the reading toward pineapple. |
+| Fig | Stemone and gamma-octalactone | Stemone can suggest mint leaves or fig leaves. Ethyl maltol takes the fig toward ripeness, iris concrete toward dried fruit. |
 | Cherry | Beta ionone + heliotropine + benzaldehyde | A familiar edible or cosmetic association can emerge from unlike separate materials. |
-| Chocolate | Isobutyl phenyl acetate + vanillin | Added facets change the reading toward dark chocolate, mint confection, or powder; the pair is not a full cocoa analysis. |
+| Chocolate | Isobutyl phenyl acetate and vanillin | Patchouli makes the plain chocolate variant, orange zest an orangette, spearmint a mint chocolate and iris concrete a cocoa powder. |
+| Caramel | Tonka absolute, vanillin and methyl cyclopentenolone | A first suggestion from tonka becomes a more definite confection. |
+| Cachou | Anethol, ionone, methyl cyclopentenolone and menthol | A bitter mint lozenge can be recognized vividly without being liked. |
 | Grapefruit | Sweet orange essence + Rhubofix | Recognition may need an artful contrast rather than literal extraction alone. |
-| Hyacinth | Phenylethyl alcohol + benzyl acetate + galbanum | Green and floral relations distinguish a stem/bud direction from a fuller blossom. |
-| Jasmine | Benzyl acetate + Hedione + clove bud oil + indole + methyl anthranilate | Fresh floral, spicy, and animalic facets contribute different degrees of fullness. |
+| Hyacinth | Phenylethyl alcohol, benzyl acetate and galbanum | Indole suggests full bloom, cis-3-hexenol the bud. |
+| Jasmine | Benzyl acetate, Hedione, clove bud oil, indole and methyl anthranilate | The reference flower moves from green tenderness at dawn through orange-blossom warmth at noon to an animal smell in the evening. |
+| Gardenia | The historical label C-18, prunolide, styrallyl acetate and methyl anthranilate | The flower occupies ground between jasmine and tuberose. A treasured perfume can move away from literal resemblance. |
+| Lily | Benzyl salicylate, phenylethyl alcohol and methyl anthranilate | The variety can suggest linalool, indole or geraniol as a further accent. |
+| Lime blossom | Lilial and Undecavertol in the historical sketch | A recognizable association remained difficult to use successfully in a composition. |
 | Mango | Ionone + the historical material name “aldehyde C-14” + blackcurrant-bud absolute | Fruit, creamy/lactonic, and green-sulfurous facets can suggest mango. “Ionone” is not a verified isomer specification here. |
 | Pear | Fructone + hexyl acetate + rose essence | A floral addition can alter the identity of a fruity sketch. |
-| Raspberry | Fructone + beta ionone + frambinone | Green or rose facets alter sour-fruit versus cosmetic readings. |
-| Candyfloss / strawberry / sugared almond | Vanillin–ethyl maltol; Fructone–ethyl maltol; vanillin–benzoin–benzaldehyde, respectively | Similar sweet materials produce different signs through context. These are selected examples, not universal recipes. |
+| Raspberry | Fructone, beta ionone and frambinone | Cis-3-hexenol gives the sour green variation. Geraniol evokes lipstick. |
+| Olive | Castoreum and benzyl salicylate | Styrax resinoid and thyme move it from olive toward olive paste. |
+| Pistachio | Benzoic aldehyde, phenylacetic aldehyde and vanillin | Compare the aromatic setting of the almond image below. |
+| Candyfloss and strawberry | Ethyl maltol with vanillin for candyfloss or Fructone for strawberry | Methyl anthranilate gives the wild-strawberry variation. |
+| Sugared almonds | Vanillin, benzoin resinoid and benzaldehyde | A trainee used the actual confection as a reference before reducing it to three signs. |
 
-Historical commercial names require supplier identity checks. The source's name “aldehyde C-14” is not a reliable functional-group label. This reference does not repeat the converted text's chemically problematic statement about C-16 or its “90° Celsius” solvent wording. The blanket source dilution is also not adopted as a general safe-use instruction. Lime-blossom, gardenia, olive, and several food variants are omitted as recipes while retaining the principle of minimal juxtaposition.
+The historical sketches above cover the named entries in *A Summary of Smells* (PDF 144–165). Commercial names need identity checks. The C-number labels do not establish chemical class. The printed description of C-16 and the solvent temperature wording are unreliable. No product use, dilution standard or safety clearance follows from these illustrations.
 
 ## Worked Example
 The pear trial smelled appetizing and crisp, yet slightly cold. Later a forgotten strip suggested a more sensual route. The pear was set aside. The two desired qualities survived in an acid berry accord with patchouli. By 18 August 2010 sandalwood had softened the camphoraceous edge, but the form still lacked air. Trying other qualities of patchouli retained the earthy facet. A change of musk addressed a different question, persistence. Dropping the original fruit thus preserved a more specific intention than simply retaining its name. [Féminin H entries, lines 508, 664 and 730]
