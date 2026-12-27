@@ -13,9 +13,9 @@ Fragrance creation is an interdisciplinary product-development problem. A fictio
 
 ### Chapters 8–9: Measurement of Fragrance Perception; Application
 - **Sensory analysis versus market research**: trained assessors can describe controlled odor differences; target consumers can report preference and associations. Neither group automatically answers the other's question. Presentation, labels, appearance, and environmental cues should be controlled when the odor itself is under test.
-- **QDA**: the contents names Quantitative Descriptive Analysis, while the supplied chapter text labels it Qualitative Descriptive Analysis. The operational procedure is clear: agree descriptive attributes and reference standards, have trained assessors score each product, then summarize profiles. Preserve that procedure without treating the inconsistent expansion as a newly distinct framework.
+- **QDA**. A trained panel first discusses what distinguishes the products. The members agree on attributes, sometimes with reference standards, and then score each product separately. Averaging attribute scores yields a profile. An evaluative term such as refreshing can appear on the list without turning the profile into a consumer preference result. The contents and the chapter expand QDA differently. [Ch. 8, lines 6367–6378]
 - **Detection threshold**: distinguish an odor from a blank. **Recognition threshold**: identify the odor. **Difference threshold**: distinguish two stimuli. These are different endpoints; a barely detectable component may not read as the note named in the brief.
-- **Intensity and quality**: measure perceived strength and character separately. Keep liking separate again. A sweeter profile can receive higher liking without becoming less intense or less physically volatile.
+- **Intensity and quality**. The two curves in figure 8.2 cross. A is stronger at one concentration, B at another. A comparison at one strength cannot rank them for all dilutions. A preference or a change of character is a further question. [Ch. 8, lines 6465–6478]
 - **Statistical comparisons**: define the question, sampling, and assessment protocol before treating a profile difference as a result. Descriptive profiles and multivariate maps organize observations; they do not create a universal odor language or a causal explanation by themselves.
 - **Applications department**: evaluate the actual base, packaging, process, and use sequence. Monitor odor, appearance, physical behavior, and stability. Heat, humidity, and light tests target different failure mechanisms; an accelerated test is evidence about specified conditions, not an automatically proven shelf life.
 
@@ -51,12 +51,10 @@ Fragrance creation is an interdisciplinary product-development problem. A fictio
 The fictional **Project Eve** requests a tropical, fruity, watery floral direction and related toiletries. Composition begins from the desired use experience and the eight constraints. Sensory work refines the odor area; applications work adapts the fragrance across alcohol, soap, shampoo, gel, and antiperspirant. The final **Djinni** presentation combines a fruity-citrus opening, watery muguet floral center, and powdery amber foundation with a marketing concept. Its value as a case is the coordination of decisions. It is not a documented successful commercial launch, proof of universal appeal, or a formula safe to reproduce today.
 
 ## Decision Rules & Judgment
-- If a blotter succeeds but a product fails, inspect medium, processing, partitioning, and stability before changing the concept.
-- If a blend changes character on dilution, compare both at controlled application and time; solvent effects may alter relative headspace.
-- If a material persists but gives little odor, distinguish retention from useful release.
-- If a chromatogram shows a large peak, ask for odor relevance and identification confidence before prioritizing it.
-- If a panel result is invoked, ask whether the endpoint was detection, intensity, quality, or liking.
-- If a historical recipe is proposed for use, establish current identity, category, supplier data, and applicable requirements separately.
+- In the shampoo, much of the fragrance leaves with the rinse. A material that survives on the hair can still be too weak to smell at the amount deposited. Retention and perceptible intensity are separate constraints. [Ch. 7, lines 6184–6197]
+- In the antiperspirant, the acidic base threatens stability and color. Replacing the vulnerable floral materials requires preserving a watery effect. In this period example one substitute is relatively stable and a second contributes sufficient intensity at a trace level despite imperfect stability. A ranking by stability alone would miss the reason for the pairing. [Ch. 7, lines 6226–6248]
+- A large analytical peak measures abundance under the sampling conditions. Detectability also depends on the material’s odor threshold and release under use conditions.
+- Passing a difference test establishes discrimination under those conditions. The character of the difference and whether intended buyers welcome it require different observations.
 
 ## Key Takeaways
 1. The brief and product matrix constrain the palette together.

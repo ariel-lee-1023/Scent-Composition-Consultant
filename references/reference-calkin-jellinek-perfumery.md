@@ -21,7 +21,7 @@ A perfume is an identifiable, balanced structure that performs through time in a
 ### Chapter 6: The Floral Accords
 The compounding tables distinguish a basic structure from selected variants and modifiers. They are historical learning maps, not ready-to-use product formulas or current permitted-material lists.
 
-| Effect | Structural anchors in the book | Direction of variation |
+| Effect | Structural anchors | Direction of variation |
 |---|---|---|
 | Rose | Phenylethyl alcohol with rose alcohols such as citronellol, geraniol, and nerol | Esters, green facets, ionones, and high-impact rose modifiers alter freshness, fruitiness, or depth; they do not all have equal potency. |
 | Jasmine | Benzyl acetate, floral alcohols, linalool, and jasminic materials | Indolic, anthranilate, green, and spicy facets distinguish a fresh floral sketch from an absolute-like or more animalic impression. |
@@ -33,7 +33,7 @@ Other floral variants are compressed into the same basic-structure/modifier meth
 
 ### Chapter 7: The Technique of Matching
 - **Smelling in patterns**: identify an overall family or familiar configuration, then attend to its departures. This is a hypothesis generator. Recognizing a fougère does not analytically establish that every classical ingredient is present.
-- **Analytical and comparative smelling**: examine early and late phases, direct attention to a proposed facet, then compare a trial against the target. Dry-out can expose components masked at the opening. Compare matched sample age, dilution, and substrate.
+- **Analytical and comparative smelling.** The relative prominence of the components changes on the strip. A tenacious material such as benzyl salicylate can become easier to recognize after other notes have gone. A match made against that residue still leaves the initial balance to be compared. [Ch. 7, Analytical Smelling Technique, lines 765–766]
 - **Conservative matching**: begin with clearly supported elements. A wrong component is harder to undo than a missing one is to add. Keep uncertain materials out of the first reconstruction, preserve a control, and record why each new trial differs.
 - **Tunnel smelling**: fixation on one feature can make the remaining composition disappear from attention. Step back, smell the whole, return after a break, or obtain another evaluation before chasing an increasingly narrow mismatch.
 - **Instrument-assisted matching**: chromatography can reveal composition; olfactory relevance and a convincing reconstruction still require smelling. A peak list does not determine the unique formula or aesthetic role of each constituent.
@@ -53,10 +53,11 @@ Other floral variants are compressed into the same basic-structure/modifier meth
 - **Chemical structure and reactions**: functional groups, isomers, and reactions such as oxidation or hydrolysis can affect odor and product behavior. Similar names are not chemical identity; aldehydic as an odor descriptor is not synonymous with the aldehyde functional group. Confirm exact material identity before substitution.
 - **Physical basis**: volatility concerns entry into the vapor phase; substantivity concerns persistence on a particular substrate. Solvent affinity, partitioning, and material interactions change performance. Do not predict the whole evaporation curve solely from molecular mass or neat-material boiling point.
 - **Thresholds**: air and water thresholds are not interchangeable; published values differ by method, observer, and medium. Detecting an odor and recognizing it are different achievements. An old threshold table is not a universal dosing schedule.
-- **Odor value (OV)**: the concentration-to-threshold ratio helps think about potential odor relevance. It is not a direct linear scale of perceived intensity. **Stevens's law** relates perceived intensity to concentration with differing slopes and empirical, method-dependent limits. A fixed multiplier cannot predict perceived strength across all materials and mixtures.
+- **Odor value and intensity.** Odor value divides airborne concentration by threshold. It ranks multiples of the detection threshold. To turn that scale directly into strength would require intensity to grow in proportion to concentration. Under Stevens’s power relation a material with an exponent of 0.40 gives only about 2.5 times the intensity after a tenfold increase in concentration. The exponent describes the change in perceived strength, not the rate at which material evaporates. [Ch. 20, Slopes of Selected Substances, lines 1755–1758]
+- **Cost in use.** The fabric-softener comparison needed the strength available from different materials for the money spent. Reliable individual slopes were missing, so the calculation used 0.35 across the set. This is a disclosed approximation. Treating 0.35 as a measured property of each ingredient would remove the very uncertainty that limits the ranking. [Chs. 13 and 20, Slopes and Odor Values, lines 1762–1768]
 
 ## Worked Example
-A carnation direction develops from a two-material relation. [Chapter 9] First compare eugenol and benzyl salicylate at several proportions, looking for the combination's character rather than a mathematical midpoint. Add ylang as a third contributor and compare whether the result becomes a coherent spicy floral. Then test whether that character survives incorporation into a larger perfume, as in the *L'Air du Temps* discussion. This reconstructs the learning sequence; it does not disclose that perfume's formula or endorse historical concentrations for skin use.
+The accord exercise begins with two materials of similar volatility. Moving through proportions from 9 to 1 down to 1 to 9 can reveal a point where neither dominates perceptually. It need not be the equal-weight blend. Some pairs produce little of interest. Others acquire a recognizable character that survives in a more complex setting. Adding ylang to eugenol and benzyl salicylate produces the carnation note discussed in connection with *L’Air du Temps*. The example identifies a relation within the perfume, without specifying the complete formula. [Ch. 9, The Perfumery Accord, lines 818–822]
 
 ## Decision Rules & Judgment
 - When a blend is loud but shapeless, identify the organizing accord and test subtraction before adding another attractive note.

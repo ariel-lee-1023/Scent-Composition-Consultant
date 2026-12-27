@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-27",
+  "languages": "English sources and English runtime. The English expert core preserves the response policy of this project. No writing-language override.",
+  "source_count": 11,
+  "reviewed_files": [
+    {
+      "target": "references/reference-burr-perfect-scent.md",
+      "works": [
+        "Chandler Burr — The Perfect Scent (2008)"
+      ],
+      "writing_language": "English",
+      "source_language": "English",
+      "locator": "Paris, lines 1761–1815. New York, 2228–2300.",
+      "reference_sha256": "d7a9919508f08d72d1f9a9ec00c3c341ea6d82944de68bdf3ad71be40af4a1c3",
+      "input": {
+        "file": "The-Perfect-Scent-A-Year-Inside-the-Perfume-Industry-in-Paris-and-New-York-Chand.md",
+        "sha256": "e88933b0f9928c72b178c500a9746376bfb66960163a02ffccd285deb0e3a9b6",
+        "relation": "match",
+        "lines": 14513
+      }
+    },
+    {
+      "target": "references/reference-calkin-jellinek-perfumery.md",
+      "works": [
+        "Robert R. Calkin and J. Stephan Jellinek — Perfumery: Practice and Principles (1994)"
+      ],
+      "writing_language": "English",
+      "source_language": "English",
+      "locator": "Ch. 7, lines 765–766. Ch. 9, 818–822. Ch. 20, 1755–1758, 1762–1768.",
+      "reference_sha256": "6456b97489fb4caa589cba94aaf356dbf9d37db0c19061375cbb33130c8c83f9",
+      "input": {
+        "file": "Perfumery-Practice-and-Principles-Robert-R-Calkin-J-Stephan-Jellinek.md",
+        "sha256": "3e23f4bb7871e48f5cbe6760b575700c5a7068cdb0dd2f174561e54c95b5dd90",
+        "relation": "match",
+        "lines": 2176
+      }
+    },
+    {
+      "target": "references/reference-curtis-williams-introduction.md",
+      "works": [
+        "Tony Curtis and David G. Williams — Introduction to Perfumery (1994)"
+      ],
+      "writing_language": "English",
+      "source_language": "English",
+      "locator": "Ch. 10, p. 436 (PDF 453). Ch. 13, pp. 596–597 (PDF 613–614).",
+      "reference_sha256": "9e5345875cc166c6e3357cb44eeea0c3c442424b290a0626529edfbe91403808",
+      "input": {
+        "file": "INTRODUCTION TO PERFUMERY (Tony Curtis and David G. Williams, Curtis etc.).pdf",
+        "sha256": "a85deaa2b41e5bd8fa271ad00d83ea71e2d478616c143c46de39ca8c5d6dd21e",
+        "relation": "match",
+        "pages": 770,
+        "lines": 770
+      }
+    },
+    {
+      "target": "references/reference-ellena-alchemy.md",
+      "works": [
+        "Jean-Claude Ellena — Perfume: The Alchemy of Scent (English translation by John Crisp, 2011)"
+      ],
+      "writing_language": "English",
+      "source_language": "English",
+      "locator": "Ch. V, lines 417–427. Marketing of Demand and Niche Marketing, 618–621 and 630–636.",
+      "reference_sha256": "e0404ef29f1f4094ae26c9e4b04a1c20fc1050b5cc0d90b63fa27d5a4834245e",
+      "input": {
+        "file": "Perfume-The-Alchemy-of-Scent-Crisp-John-Ellena-Jean-Claude.md",
+        "sha256": "6b2a67375240d2c851fc3805d142d4943a7be25b85256569a95a17bc9a9b4e0f",
+        "relation": "match",
+        "lines": 1022
+      }
+    },
+    {
+      "target": "references/reference-ellena-diary.md",
+      "works": [
+        "Jean-Claude Ellena — The Diary of a Nose (Adriana Hunter translation, US edition 2013)"
+      ],
+      "writing_language": "English",
+      "source_language": "English",
+      "locator": "Féminin H, lines 508, 664 and 730. An ordinary day, 532.",
+      "reference_sha256": "6cb7cc1c599607a0725f5c7dc531c89640f2a9402823a33f80c6131c88362c81",
+      "input": {
+        "file": "The-Diary-of-a-Nose-A-Year-in-the-Life-of-a-Parfumeur-Jean-Claude-Ellena.md",
+        "sha256": "d33146d702fc72beb556e5259aeb062ac8403e91dfea04ac4b9bcdd0d97ce2c3",
+        "relation": "match",
+        "lines": 1004
+      }
+    },
+    {
+      "target": "references/reference-gilbert-nose-knows.md",
+      "works": [
+        "Avery Gilbert — What the Nose Knows (2008)"
+      ],
+      "writing_language": "English",
+      "source_language": "English",
+      "locator": "Ch. 1, lines 350–356. Grenouille comparison, lines 862–863.",
+      "reference_sha256": "4fd244a1ec48bd2f87797cf7cd87a5126b317a5e8483ff2cbd4d15f57fb8c2fc",
+      "input": {
+        "file": "What-the-Nose-Knows-The-Science-of-Scent-in-Everyday-Life-Avery-Gilbert.md",
+        "sha256": "16072a266da7e1b02eeab8558be1057f918a41af0fce2c706115c4872957f386",
+        "relation": "match",
+        "lines": 3708
+      }
+    },
+    {
+      "target": "references/reference-herman-subversion.md",
+      "works": [
+        "Barbara Herman — Scent and Subversion (2013)"
+      ],
+      "writing_language": "English",
+      "source_language": "English",
+      "locator": "Quelques Fleurs, line 247. Knize Ten, 375–379. Jolie Madame, 1118–1124. Collecting, 2832–2856.",
+      "reference_sha256": "b1514667c118197774c699eabb6589a9f02af936edbc45a934674bcdc817b7a7",
+      "input": {
+        "file": "Scent-and-Subversion-Decoding-a-Century-of-Provocative-Perfume-Barbara-Herman.md",
+        "sha256": "00a24e03e6b2df539a71377cd05d963f3adaba962fe50f6fbea785f8dd01fde7",
+        "relation": "match",
+        "lines": 3289
+      }
+    },
+    {
+      "target": "references/reference-herz-desire.md",
+      "works": [
+        "Rachel Herz — The Scent of Desire (2007)"
+      ],
+      "writing_language": "English",
+      "source_language": "English",
+      "locator": "Ch. 2, wintergreen, lines 1514–1539, and the five-odor label study, 1932–1968. Ch. 3, dish soap, lines 2422–2445.",
+      "reference_sha256": "f67d674fb61723c9abcaaa5a37480652fb94971caf37858b06b3d63b937cce96",
+      "input": {
+        "file": "The-Scent-of-Desire-Rachel-Herz.md",
+        "sha256": "bc7a504d62dcda200d9e7060964e3baf10fb0deb0414a8b40c290227ecc2c620",
+        "relation": "match",
+        "lines": 8314
+      }
+    },
+    {
+      "target": "references/reference-pybus-sell-fragrance-chemistry.md",
+      "works": [
+        "David Pybus and Charles Sell, compilers — The Chemistry of Fragrances (1999)"
+      ],
+      "writing_language": "English",
+      "source_language": "English",
+      "locator": "Ch. 7, lines 6184–6197 and 6226–6248. Ch. 8, 6367–6378 and Fig. 8.2 at 6465–6478.",
+      "reference_sha256": "6d607585e71561a7b5085df9b227d9791e820c64d8f01ac8042ac6092ea426c1",
+      "input": {
+        "file": "The-chemistry-of-fragrances-DH-Pybus-CS-Sell.md",
+        "sha256": "01bd808a82c90f6bf1f0d6391c61e0a71dbb410e417f518e91c74415ab4b65f5",
+        "relation": "match",
+        "lines": 12206
+      }
+    },
+    {
+      "target": "references/reference-turin-secret-scent.md",
+      "works": [
+        "Luca Turin — The Secret of Scent (first US edition, 2006)"
+      ],
+      "writing_language": "English",
+      "source_language": "English",
+      "locator": "Scanned PDF pp. 114 and 185–186. Printed pagination differs.",
+      "reference_sha256": "45b29925d3cfc1f07ab0274f3d0547c2fe1643a3e8add1ae0055633ae57584d8",
+      "input": {
+        "file": "The Secret of Scent Adventures in Perfume and the Science of Smell (Luca Turin).pdf",
+        "sha256": "45d884e900b435d9cf81e11170133affda4890024cbf219e501613820c463be5",
+        "relation": "match to recovery companion",
+        "pages": 219,
+        "lines": 219
+      }
+    },
+    {
+      "target": "references/reference-worwood-aromatherapy-soul.md",
+      "works": [
+        "Valerie Ann Worwood — Aromatherapy for the Soul (The Fragrant Heavens, 1999, printing 2006)"
+      ],
+      "writing_language": "English",
+      "source_language": "English",
+      "locator": "Ch. 5, lines 1227–1229. Allan, 1883–1887. Piesse, 2244–2249. Ch. 11, 2679–2690.",
+      "reference_sha256": "4fc370b3e59e87055132300019cb4b811c4a8f36f446a9d20aa6df1b7453c6dd",
+      "input": {
+        "file": "Aromatherapy-for-the-Soul-Healing-the-Spirit-with-Fragrance-and-Essential-Oils-V.md",
+        "sha256": "a36a3dad871d50e426b86f6019fe4aaea31a558aa9b81fef0428e662f3802853",
+        "relation": "match",
+        "lines": 5500
+      }
+    }
+  ]
+}

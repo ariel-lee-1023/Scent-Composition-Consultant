@@ -1,0 +1,1186 @@
+{
+  "date": "2026-12-27",
+  "coordinate_method": "One-based source lines or PDF leaves. Rejoin the closed window with one space between words, then take normalized_start inclusive to normalized_end exclusive in Unicode characters. The start and end fields identify the first and last line touched. A touched page or interval is not a claim to have read it in full. Token counts cover these text probes only. Empty scans, search listings, visual inspection and planning costs are separate.",
+  "sources": {
+    "30": {
+      "file": "The-Perfect-Scent-A-Year-Inside-the-Perfume-Industry-in-Paris-and-New-York-Chand.md",
+      "sha256": "e88933b0f9928c72b178c500a9746376bfb66960163a02ffccd285deb0e3a9b6",
+      "relation": "match",
+      "lines": 14513,
+      "output_budget": 2100,
+      "target": "references/reference-burr-perfect-scent.md"
+    },
+    "31": {
+      "file": "Perfumery-Practice-and-Principles-Robert-R-Calkin-J-Stephan-Jellinek.md",
+      "sha256": "3e23f4bb7871e48f5cbe6760b575700c5a7068cdb0dd2f174561e54c95b5dd90",
+      "relation": "match",
+      "lines": 2176,
+      "output_budget": 3500,
+      "target": "references/reference-calkin-jellinek-perfumery.md"
+    },
+    "32": {
+      "file": "INTRODUCTION TO PERFUMERY (Tony Curtis and David G. Williams, Curtis etc.).pdf",
+      "sha256": "a85deaa2b41e5bd8fa271ad00d83ea71e2d478616c143c46de39ca8c5d6dd21e",
+      "relation": "match",
+      "pages": 770,
+      "lines": 770,
+      "output_budget": 3400,
+      "target": "references/reference-curtis-williams-introduction.md"
+    },
+    "33": {
+      "file": "Perfume-The-Alchemy-of-Scent-Crisp-John-Ellena-Jean-Claude.md",
+      "sha256": "6b2a67375240d2c851fc3805d142d4943a7be25b85256569a95a17bc9a9b4e0f",
+      "relation": "match",
+      "lines": 1022,
+      "output_budget": 2450,
+      "target": "references/reference-ellena-alchemy.md"
+    },
+    "34": {
+      "file": "The-Diary-of-a-Nose-A-Year-in-the-Life-of-a-Parfumeur-Jean-Claude-Ellena.md",
+      "sha256": "d33146d702fc72beb556e5259aeb062ac8403e91dfea04ac4b9bcdd0d97ce2c3",
+      "relation": "match",
+      "lines": 1004,
+      "output_budget": 2200,
+      "target": "references/reference-ellena-diary.md"
+    },
+    "35": {
+      "file": "What-the-Nose-Knows-The-Science-of-Scent-in-Everyday-Life-Avery-Gilbert.md",
+      "sha256": "16072a266da7e1b02eeab8558be1057f918a41af0fce2c706115c4872957f386",
+      "relation": "match",
+      "lines": 3708,
+      "output_budget": 2200,
+      "target": "references/reference-gilbert-nose-knows.md"
+    },
+    "36": {
+      "file": "Scent-and-Subversion-Decoding-a-Century-of-Provocative-Perfume-Barbara-Herman.md",
+      "sha256": "00a24e03e6b2df539a71377cd05d963f3adaba962fe50f6fbea785f8dd01fde7",
+      "relation": "match",
+      "lines": 3289,
+      "output_budget": 2250,
+      "target": "references/reference-herman-subversion.md"
+    },
+    "37": {
+      "file": "The-Scent-of-Desire-Rachel-Herz.md",
+      "sha256": "bc7a504d62dcda200d9e7060964e3baf10fb0deb0414a8b40c290227ecc2c620",
+      "relation": "match",
+      "lines": 8314,
+      "output_budget": 1900,
+      "target": "references/reference-herz-desire.md"
+    },
+    "38": {
+      "file": "The-chemistry-of-fragrances-DH-Pybus-CS-Sell.md",
+      "sha256": "01bd808a82c90f6bf1f0d6391c61e0a71dbb410e417f518e91c74415ab4b65f5",
+      "relation": "match",
+      "lines": 12206,
+      "output_budget": 3400,
+      "target": "references/reference-pybus-sell-fragrance-chemistry.md"
+    },
+    "39": {
+      "file": "The Secret of Scent Adventures in Perfume and the Science of Smell (Luca Turin).pdf",
+      "sha256": "45d884e900b435d9cf81e11170133affda4890024cbf219e501613820c463be5",
+      "relation": "match to recovery companion",
+      "pages": 219,
+      "lines": 219,
+      "output_budget": 2550,
+      "target": "references/reference-turin-secret-scent.md"
+    },
+    "310": {
+      "file": "Aromatherapy-for-the-Soul-Healing-the-Spirit-with-Fragrance-and-Essential-Oils-V.md",
+      "sha256": "a36a3dad871d50e426b86f6019fe4aaea31a558aa9b81fef0428e662f3802853",
+      "relation": "match",
+      "lines": 5500,
+      "output_budget": 1900,
+      "target": "references/reference-worwood-aromatherapy-soul.md"
+    }
+  },
+  "reads": [
+    {
+      "source": "30",
+      "start": 1761,
+      "end": 1773,
+      "tokens": 137,
+      "reason": "source audit",
+      "question": "What happens to the mango trial?",
+      "normalized_start": 0,
+      "normalized_end": 549,
+      "slice_sha256": "7cd351d98604afdc399e757b2f9f3a2dd02442b0a2c55b5adadd428710dbd867",
+      "window": [
+        1761,
+        1773
+      ],
+      "resolution": "Disposition in references/reference-burr-perfect-scent.md and the corresponding source review. Recovered the absent evaluators and the IFF handover. Kept material failure separate from rejection of a theme. Removed unsourced client directions."
+    },
+    {
+      "source": "30",
+      "start": 2228,
+      "end": 2241,
+      "tokens": 215,
+      "reason": "source audit",
+      "question": "How fast do the two teams revise?",
+      "normalized_start": 0,
+      "normalized_end": 860,
+      "slice_sha256": "581a75d0733ec464de1bcf887e469bfb498f1e804b4b34b8dcafdb72551ed461",
+      "window": [
+        2228,
+        2243
+      ],
+      "resolution": "Disposition in references/reference-burr-perfect-scent.md and the corresponding source review. Recovered the absent evaluators and the IFF handover. Kept material failure separate from rejection of a theme. Removed unsourced client directions."
+    },
+    {
+      "source": "30",
+      "start": 2270,
+      "end": 2281,
+      "tokens": 215,
+      "reason": "source audit",
+      "question": "What decision survives the panel?",
+      "normalized_start": 0,
+      "normalized_end": 860,
+      "slice_sha256": "749428a29c0334473f959070f733d3982658fcace30f2d11b4068074745c5c99",
+      "window": [
+        2270,
+        2293
+      ],
+      "resolution": "Disposition in references/reference-burr-perfect-scent.md and the corresponding source review. Recovered the absent evaluators and the IFF handover. Kept material failure separate from rejection of a theme. Removed unsourced client directions."
+    },
+    {
+      "source": "30",
+      "start": 2281,
+      "end": 2291,
+      "tokens": 197,
+      "reason": "source audit",
+      "question": "Can a weak consumer panel undo enthusiasm?",
+      "normalized_start": 0,
+      "normalized_end": 790,
+      "slice_sha256": "9a6737a432b7d9c33c53842f6b64c118f830c15a81154452dd224470f697256a",
+      "window": [
+        2281,
+        2292
+      ],
+      "resolution": "Disposition in references/reference-burr-perfect-scent.md and the corresponding source review. Recovered the absent evaluators and the IFF handover. Kept material failure separate from rejection of a theme. Removed unsourced client directions."
+    },
+    {
+      "source": "30",
+      "start": 2292,
+      "end": 2299,
+      "tokens": 114,
+      "reason": "source audit",
+      "question": "Does the rejection letter attribute a reason or only a decision?",
+      "normalized_start": 0,
+      "normalized_end": 459,
+      "slice_sha256": "bcdec63d5f01e447b70aad5b732e0df384f78e9e1db91795e36be93a409c6853",
+      "window": [
+        2292,
+        2300
+      ],
+      "resolution": "Disposition in references/reference-burr-perfect-scent.md and the corresponding source review. Recovered the absent evaluators and the IFF handover. Kept material failure separate from rejection of a theme. Removed unsourced client directions."
+    },
+    {
+      "source": "30",
+      "start": 1780,
+      "end": 1794,
+      "tokens": 297,
+      "reason": "source audit",
+      "question": "Which alternative sketches were shown?",
+      "normalized_start": 0,
+      "normalized_end": 1190,
+      "slice_sha256": "29b2f2ff6f0ffdd24de05a79a1bc28926b61f3745437ef4465304e1c47e0a46c",
+      "window": [
+        1780,
+        1815
+      ],
+      "resolution": "Disposition in references/reference-burr-perfect-scent.md and the corresponding source review. Recovered the absent evaluators and the IFF handover. Kept material failure separate from rejection of a theme. Removed unsourced client directions."
+    },
+    {
+      "source": "31",
+      "start": 766,
+      "end": 766,
+      "tokens": 215,
+      "reason": "source audit",
+      "question": "What does evaporation change in the approach to matching?",
+      "normalized_start": 0,
+      "normalized_end": 860,
+      "slice_sha256": "78df3ff895fc9ae236d0189187c52ef4e77d2d47a266ab598abd7922ed0d7bba",
+      "window": [
+        765,
+        766
+      ],
+      "resolution": "Disposition in references/reference-calkin-jellinek-perfumery.md and the corresponding source review. Distinguished perceptual balance from equal weight and a measured response slope from a common cost-model assumption. Did not reconstruct damaged formula typography."
+    },
+    {
+      "source": "31",
+      "start": 818,
+      "end": 818,
+      "tokens": 215,
+      "reason": "source audit",
+      "question": "How does the carnation exercise actually proceed?",
+      "normalized_start": 0,
+      "normalized_end": 860,
+      "slice_sha256": "b0554d1901a7f0754c0480c9cd19e3f18c3c3652e1ea4dfbe679e99b6224bbf4",
+      "window": [
+        818,
+        822
+      ],
+      "resolution": "Disposition in references/reference-calkin-jellinek-perfumery.md and the corresponding source review. Distinguished perceptual balance from equal weight and a measured response slope from a common cost-model assumption. Did not reconstruct damaged formula typography."
+    },
+    {
+      "source": "31",
+      "start": 1628,
+      "end": 1628,
+      "tokens": 215,
+      "reason": "source audit",
+      "question": "What does changing concentration do to relative intensity?",
+      "normalized_start": 0,
+      "normalized_end": 860,
+      "slice_sha256": "4babaeb879f41d845dbdc1bb1de9806bc6d11a13d33d69a4b60f7239ad3353d5",
+      "window": [
+        1627,
+        1630
+      ],
+      "resolution": "Disposition in references/reference-calkin-jellinek-perfumery.md and the corresponding source review. Distinguished perceptual balance from equal weight and a measured response slope from a common cost-model assumption. Did not reconstruct damaged formula typography."
+    },
+    {
+      "source": "31",
+      "start": 1656,
+      "end": 1660,
+      "tokens": 36,
+      "reason": "source audit",
+      "question": "What happens when two strengths are matched at only one concentration?",
+      "normalized_start": 0,
+      "normalized_end": 146,
+      "slice_sha256": "127a93d4fa03d05eabcbc81000c88b81261c7f1d55f25eab46ca5aa139be8762",
+      "window": [
+        1656,
+        1660
+      ],
+      "resolution": "Disposition in references/reference-calkin-jellinek-perfumery.md and the corresponding source review. Distinguished perceptual balance from equal weight and a measured response slope from a common cost-model assumption. Did not reconstruct damaged formula typography."
+    },
+    {
+      "source": "31",
+      "start": 818,
+      "end": 818,
+      "tokens": 171,
+      "reason": "source audit",
+      "question": "When does adding ylang change the binary accord?",
+      "normalized_start": 862,
+      "normalized_end": 1547,
+      "slice_sha256": "dbde9688657a7710fb78954caae1f2511f47dbd3f86389107859ea7cba914a40",
+      "window": [
+        818,
+        822
+      ],
+      "resolution": "Disposition in references/reference-calkin-jellinek-perfumery.md and the corresponding source review. Distinguished perceptual balance from equal weight and a measured response slope from a common cost-model assumption. Did not reconstruct damaged formula typography."
+    },
+    {
+      "source": "31",
+      "start": 1762,
+      "end": 1768,
+      "tokens": 282,
+      "reason": "source audit",
+      "question": "What follows from the unequal slopes and which calculation fails?",
+      "normalized_start": 0,
+      "normalized_end": 1130,
+      "slice_sha256": "6e84ee46b7d8fd1b5b594fc280ecfcfd3e65b4afcef916e34bbd66b2f5c272b3",
+      "window": [
+        1762,
+        1768
+      ],
+      "resolution": "Disposition in references/reference-calkin-jellinek-perfumery.md and the corresponding source review. Distinguished perceptual balance from equal weight and a measured response slope from a common cost-model assumption. Did not reconstruct damaged formula typography."
+    },
+    {
+      "source": "31",
+      "start": 1756,
+      "end": 1756,
+      "tokens": 170,
+      "reason": "source audit",
+      "question": "What makes equal concentrations an unreliable comparator?",
+      "normalized_start": 0,
+      "normalized_end": 680,
+      "slice_sha256": "6e5db37ddc3731210ac936b954e78114ead4bc365ef0ade7ab77353af486a0ab",
+      "window": [
+        1755,
+        1758
+      ],
+      "resolution": "Disposition in references/reference-calkin-jellinek-perfumery.md and the corresponding source review. Distinguished perceptual balance from equal weight and a measured response slope from a common cost-model assumption. Did not reconstruct damaged formula typography."
+    },
+    {
+      "source": "32",
+      "start": 613,
+      "end": 613,
+      "tokens": 135,
+      "reason": "source audit",
+      "question": "Check the contents or limitation on the proposed inference.",
+      "normalized_start": 0,
+      "normalized_end": 540,
+      "slice_sha256": "080cf24683449ddb87b806a07c3b01a10274ed352e03180179910be1271c5a30",
+      "window": [
+        613,
+        613
+      ],
+      "resolution": "Disposition in references/reference-curtis-williams-introduction.md and the corresponding source review. Restored which control supports each malodour claim and what the second ratio actually compares. No historical test procedure is recommended."
+    },
+    {
+      "source": "32",
+      "start": 616,
+      "end": 616,
+      "tokens": 135,
+      "reason": "source audit",
+      "question": "Check the contents or limitation on the proposed inference.",
+      "normalized_start": 0,
+      "normalized_end": 540,
+      "slice_sha256": "f4d89a545344eae896a6ffcc4dba8972fd6ee9c608c35ffe133c50a2268e7a23",
+      "window": [
+        616,
+        616
+      ],
+      "resolution": "Disposition in references/reference-curtis-williams-introduction.md and the corresponding source review. Restored which control supports each malodour claim and what the second ratio actually compares. No historical test procedure is recommended."
+    },
+    {
+      "source": "32",
+      "start": 453,
+      "end": 453,
+      "tokens": 207,
+      "reason": "source audit",
+      "question": "What do 7 and 3 refer to?",
+      "normalized_start": 815,
+      "normalized_end": 1645,
+      "slice_sha256": "3076baa98fd693c3182c24462c2d0c1c099ef8c3939d88ad2bcab219184e5a67",
+      "window": [
+        453,
+        453
+      ],
+      "resolution": "Disposition in references/reference-curtis-williams-introduction.md and the corresponding source review. Restored which control supports each malodour claim and what the second ratio actually compares. No historical test procedure is recommended."
+    },
+    {
+      "source": "32",
+      "start": 613,
+      "end": 613,
+      "tokens": 207,
+      "reason": "source audit",
+      "question": "How is a decision used to choose the test?",
+      "normalized_start": 671,
+      "normalized_end": 1501,
+      "slice_sha256": "5f82bc2504180a3b3c0932a791c3c11ceb7912a01b44cd2a20c5d73661459855",
+      "window": [
+        613,
+        613
+      ],
+      "resolution": "Disposition in references/reference-curtis-williams-introduction.md and the corresponding source review. Restored which control supports each malodour claim and what the second ratio actually compares. No historical test procedure is recommended."
+    },
+    {
+      "source": "32",
+      "start": 619,
+      "end": 619,
+      "tokens": 31,
+      "reason": "source audit",
+      "question": "Which comparison is being tested?",
+      "normalized_start": 0,
+      "normalized_end": 127,
+      "slice_sha256": "e8368ca7c1987c0dc99ee3d2d86321a4835d7a2bbe31006b3966ffd0cea63841",
+      "window": [
+        619,
+        619
+      ],
+      "resolution": "Disposition in references/reference-curtis-williams-introduction.md and the corresponding source review. Restored which control supports each malodour claim and what the second ratio actually compares. No historical test procedure is recommended."
+    },
+    {
+      "source": "32",
+      "start": 613,
+      "end": 613,
+      "tokens": 237,
+      "reason": "source audit",
+      "question": "How is a laboratory screen related to a market standard and consumer use?",
+      "normalized_start": 1470,
+      "normalized_end": 2420,
+      "slice_sha256": "8a180d39f1dded8261e5adc4f7f2a3b6736a0c67c359fd2256cf3ddae2710dfc",
+      "window": [
+        613,
+        613
+      ],
+      "resolution": "Disposition in references/reference-curtis-williams-introduction.md and the corresponding source review. Restored which control supports each malodour claim and what the second ratio actually compares. No historical test procedure is recommended."
+    },
+    {
+      "source": "32",
+      "start": 453,
+      "end": 453,
+      "tokens": 194,
+      "reason": "source audit",
+      "question": "Does the ratio refer to a new combination or the old materials?",
+      "normalized_start": 1570,
+      "normalized_end": 2348,
+      "slice_sha256": "20e81e1e13dd7f1145be590da32fce85713699432493b6f0887c88004c03001f",
+      "window": [
+        453,
+        453
+      ],
+      "resolution": "Disposition in references/reference-curtis-williams-introduction.md and the corresponding source review. Restored which control supports each malodour claim and what the second ratio actually compares. No historical test procedure is recommended."
+    },
+    {
+      "source": "32",
+      "start": 613,
+      "end": 613,
+      "tokens": 265,
+      "reason": "source audit",
+      "question": "Which observation isolates treatment and how is the exposure made comparable?",
+      "normalized_start": 2490,
+      "normalized_end": 3550,
+      "slice_sha256": "f23562af1bcf46640289e60798e486401b85c319e9c2dcd8c4efe013c77439eb",
+      "window": [
+        613,
+        613
+      ],
+      "resolution": "Disposition in references/reference-curtis-williams-introduction.md and the corresponding source review. Restored which control supports each malodour claim and what the second ratio actually compares. No historical test procedure is recommended."
+    },
+    {
+      "source": "32",
+      "start": 614,
+      "end": 614,
+      "tokens": 202,
+      "reason": "source audit",
+      "question": "Which samples are tested at fixed intervals?",
+      "normalized_start": 0,
+      "normalized_end": 810,
+      "slice_sha256": "b4a6aa0d104fceeb483b5d92238e27035f61cc5cc9c9ab37a8f2edb0d00ecd31",
+      "window": [
+        614,
+        614
+      ],
+      "resolution": "Disposition in references/reference-curtis-williams-introduction.md and the corresponding source review. Restored which control supports each malodour claim and what the second ratio actually compares. No historical test procedure is recommended."
+    },
+    {
+      "source": "33",
+      "start": 417,
+      "end": 417,
+      "tokens": 159,
+      "reason": "source audit",
+      "question": "Which details of the encounter survive a green-mango sketch?",
+      "normalized_start": 0,
+      "normalized_end": 638,
+      "slice_sha256": "9166138e2b91499065dcafc13ddd769a528063369b835a6ecd9f0ea5c73e617e",
+      "window": [
+        417,
+        419
+      ],
+      "resolution": "Disposition in references/reference-ellena-alchemy.md and the corresponding source review. Recovered the intensity change made without altering either strip and the direction of selection in the two markets. Removed consultant prompts from the book account."
+    },
+    {
+      "source": "33",
+      "start": 425,
+      "end": 425,
+      "tokens": 159,
+      "reason": "source audit",
+      "question": "Is a mixture just identifiable components?",
+      "normalized_start": 0,
+      "normalized_end": 638,
+      "slice_sha256": "0bb102e39c997a1594e388b03bcf06b821a142e431588e690f8ffd06e1ec36ef",
+      "window": [
+        424,
+        427
+      ],
+      "resolution": "Disposition in references/reference-ellena-alchemy.md and the corresponding source review. Recovered the intensity change made without altering either strip and the direction of selection in the two markets. Removed consultant prompts from the book account."
+    },
+    {
+      "source": "33",
+      "start": 433,
+      "end": 435,
+      "tokens": 76,
+      "reason": "source audit",
+      "question": "What can we infer from the story told after composition?",
+      "normalized_start": 0,
+      "normalized_end": 305,
+      "slice_sha256": "56cd4d9204c96ac358c6847273e32da9c5ffa30ad06f6f7ea212dcb9b9b25515",
+      "window": [
+        433,
+        435
+      ],
+      "resolution": "Disposition in references/reference-ellena-alchemy.md and the corresponding source review. Recovered the intensity change made without altering either strip and the direction of selection in the two markets. Removed consultant prompts from the book account."
+    },
+    {
+      "source": "33",
+      "start": 417,
+      "end": 417,
+      "tokens": 231,
+      "reason": "source audit",
+      "question": "Do the source facets and rejected directions match?",
+      "normalized_start": 651,
+      "normalized_end": 1577,
+      "slice_sha256": "6e86992dd48fdad716f3e35fa7a0f7219ef03375f2a9c7a82251105f8a1cdefe",
+      "window": [
+        417,
+        419
+      ],
+      "resolution": "Disposition in references/reference-ellena-alchemy.md and the corresponding source review. Recovered the intensity change made without altering either strip and the direction of selection in the two markets. Removed consultant prompts from the book account."
+    },
+    {
+      "source": "33",
+      "start": 425,
+      "end": 427,
+      "tokens": 162,
+      "reason": "source audit",
+      "question": "Is the new image stable after the comparison?",
+      "normalized_start": 180,
+      "normalized_end": 830,
+      "slice_sha256": "2d5b6752a6ee79d1bd5648480ddb96b8440d93d0bd0feb32b0ae958a5e60e0b6",
+      "window": [
+        425,
+        427
+      ],
+      "resolution": "Disposition in references/reference-ellena-alchemy.md and the corresponding source review. Recovered the intensity change made without altering either strip and the direction of selection in the two markets. Removed consultant prompts from the book account."
+    },
+    {
+      "source": "33",
+      "start": 630,
+      "end": 634,
+      "tokens": 216,
+      "reason": "source audit",
+      "question": "What is the difference in responsibility between market-led and offer-led creation?",
+      "normalized_start": 0,
+      "normalized_end": 864,
+      "slice_sha256": "1b4a937309349915bc279226cd434ddcb173b5396249ee95401a9e66930ea32f",
+      "window": [
+        630,
+        636
+      ],
+      "resolution": "Disposition in references/reference-ellena-alchemy.md and the corresponding source review. Recovered the intensity change made without altering either strip and the direction of selection in the two markets. Removed consultant prompts from the book account."
+    },
+    {
+      "source": "33",
+      "start": 618,
+      "end": 618,
+      "tokens": 146,
+      "reason": "source audit",
+      "question": "Can the no-market-test contrast be attributed to a commercial system rather than a personal rule?",
+      "normalized_start": 0,
+      "normalized_end": 585,
+      "slice_sha256": "0f55bd55504562b49956f957ad3ff0c45191acddbb60dc9438d10e966ef999fd",
+      "window": [
+        618,
+        621
+      ],
+      "resolution": "Disposition in references/reference-ellena-alchemy.md and the corresponding source review. Recovered the intensity change made without altering either strip and the direction of selection in the two markets. Removed consultant prompts from the book account."
+    },
+    {
+      "source": "34",
+      "start": 508,
+      "end": 508,
+      "tokens": 159,
+      "reason": "source audit",
+      "question": "Which problem did an earlier version have?",
+      "normalized_start": 0,
+      "normalized_end": 638,
+      "slice_sha256": "ac6ae65d8ccec9bab887d61b0558d2a7ce79ecf602c0c254b4daf0e4d1df1643",
+      "window": [
+        508,
+        508
+      ],
+      "resolution": "Disposition in references/reference-ellena-diary.md and the corresponding source review. Reconnected three entries so a shift from pear to berries preserves the intended effect. Separated strip age from maturation."
+    },
+    {
+      "source": "34",
+      "start": 664,
+      "end": 664,
+      "tokens": 159,
+      "reason": "source audit",
+      "question": "What was the earlier material substitution?",
+      "normalized_start": 0,
+      "normalized_end": 638,
+      "slice_sha256": "50d8051d1cd43c70a21676ea7af0cfb29e5a7a2978da26fbc3f5cdbead3f1eef",
+      "window": [
+        664,
+        664
+      ],
+      "resolution": "Disposition in references/reference-ellena-diary.md and the corresponding source review. Reconnected three entries so a shift from pear to berries preserves the intended effect. Separated strip age from maturation."
+    },
+    {
+      "source": "34",
+      "start": 730,
+      "end": 730,
+      "tokens": 159,
+      "reason": "source audit",
+      "question": "How was airiness obtained?",
+      "normalized_start": 0,
+      "normalized_end": 638,
+      "slice_sha256": "f8d7664863e72e8558f70829ac87854b72faec76793f900017c72716cabcaf21",
+      "window": [
+        730,
+        731
+      ],
+      "resolution": "Disposition in references/reference-ellena-diary.md and the corresponding source review. Reconnected three entries so a shift from pear to berries preserves the intended effect. Separated strip age from maturation."
+    },
+    {
+      "source": "34",
+      "start": 532,
+      "end": 532,
+      "tokens": 153,
+      "reason": "source audit",
+      "question": "Does a change to concentrate and the age of a dilution carry the same meaning?",
+      "normalized_start": 0,
+      "normalized_end": 615,
+      "slice_sha256": "9cc2335126ec65b0ab60507cbfb41174fd0b5a8b9d361d544aa04eb3e96ced89",
+      "window": [
+        532,
+        532
+      ],
+      "resolution": "Disposition in references/reference-ellena-diary.md and the corresponding source review. Reconnected three entries so a shift from pear to berries preserves the intended effect. Separated strip age from maturation."
+    },
+    {
+      "source": "34",
+      "start": 532,
+      "end": 532,
+      "tokens": 190,
+      "reason": "source audit",
+      "question": "Are evaluation, formula preparation and approval simultaneous?",
+      "normalized_start": 643,
+      "normalized_end": 1405,
+      "slice_sha256": "dedba57bc8ae012122a2232914725f9b254d69b2012cd3c8edfccc601f006195",
+      "window": [
+        532,
+        532
+      ],
+      "resolution": "Disposition in references/reference-ellena-diary.md and the corresponding source review. Reconnected three entries so a shift from pear to berries preserves the intended effect. Separated strip age from maturation."
+    },
+    {
+      "source": "35",
+      "start": 350,
+      "end": 350,
+      "tokens": 159,
+      "reason": "source audit",
+      "question": "What did the panel actually have to do?",
+      "normalized_start": 0,
+      "normalized_end": 638,
+      "slice_sha256": "fc73854fb4ac3acaec065906b2ac8c24f78b91a61e58a799e37fb55be188ce8e",
+      "window": [
+        350,
+        351
+      ],
+      "resolution": "Disposition in references/reference-gilbert-nose-knows.md and the corresponding source review. Recovered the target-cue control and the trained comparison. Removed a dose suggestion and unsupported extrapolation to omission tests."
+    },
+    {
+      "source": "35",
+      "start": 354,
+      "end": 354,
+      "tokens": 159,
+      "reason": "source audit",
+      "question": "Does simplifying to present-or-absent alter the task?",
+      "normalized_start": 0,
+      "normalized_end": 638,
+      "slice_sha256": "5dd949a56390fe7a0799cb5942ff29bbe91e156a6bca0f9d887f7189525a4baf",
+      "window": [
+        354,
+        356
+      ],
+      "resolution": "Disposition in references/reference-gilbert-nose-knows.md and the corresponding source review. Recovered the target-cue control and the trained comparison. Removed a dose suggestion and unsupported extrapolation to omission tests."
+    },
+    {
+      "source": "35",
+      "start": 862,
+      "end": 862,
+      "tokens": 159,
+      "reason": "source audit",
+      "question": "How does the historical application qualify the limit?",
+      "normalized_start": 0,
+      "normalized_end": 638,
+      "slice_sha256": "3670b48a1ab3da43bc090c66088e6388978c3fa28078483a2ed646bced700943",
+      "window": [
+        862,
+        863
+      ],
+      "resolution": "Disposition in references/reference-gilbert-nose-knows.md and the corresponding source review. Recovered the target-cue control and the trained comparison. Removed a dose suggestion and unsupported extrapolation to omission tests."
+    },
+    {
+      "source": "35",
+      "start": 354,
+      "end": 356,
+      "tokens": 203,
+      "reason": "source audit",
+      "question": "Does replacing singular odorants with natural foods release the limit?",
+      "normalized_start": 635,
+      "normalized_end": 1450,
+      "slice_sha256": "aabf27160dc64c12e3141628ccf850855ca6d267b03a18fb2e403dc9e6c0fb20",
+      "window": [
+        354,
+        356
+      ],
+      "resolution": "Disposition in references/reference-gilbert-nose-knows.md and the corresponding source review. Recovered the target-cue control and the trained comparison. Removed a dose suggestion and unsupported extrapolation to omission tests."
+    },
+    {
+      "source": "35",
+      "start": 862,
+      "end": 862,
+      "tokens": 136,
+      "reason": "source audit",
+      "question": "What does tracking failure imply for creative work?",
+      "normalized_start": 675,
+      "normalized_end": 1219,
+      "slice_sha256": "a5f371992f66756491eef2b84ddcd227f1003e6530dd6c4447f8ae01cbb10f47",
+      "window": [
+        862,
+        863
+      ],
+      "resolution": "Disposition in references/reference-gilbert-nose-knows.md and the corresponding source review. Recovered the target-cue control and the trained comparison. Removed a dose suggestion and unsupported extrapolation to omission tests."
+    },
+    {
+      "source": "36",
+      "start": 1122,
+      "end": 1122,
+      "tokens": 159,
+      "reason": "source audit",
+      "question": "What sustains the profile tension?",
+      "normalized_start": 0,
+      "normalized_end": 638,
+      "slice_sha256": "2dfc3ff98a619360b9d9e28686781b57ae26feb1cf277792d0720ed89a6892db",
+      "window": [
+        1122,
+        1124
+      ],
+      "resolution": "Disposition in references/reference-herman-subversion.md and the corresponding source review. Contrasted change in dryness with a later version that smells more dated. Kept aesthetic judgment distinct from a formula or manufacturing date."
+    },
+    {
+      "source": "36",
+      "start": 2832,
+      "end": 2832,
+      "tokens": 159,
+      "reason": "source audit",
+      "question": "Which version controls matter?",
+      "normalized_start": 0,
+      "normalized_end": 638,
+      "slice_sha256": "71eb8bbd3298e8c1b7a1608bea8bcdbd9f8c466c71c1efb71e91cca8cef2ab9c",
+      "window": [
+        2832,
+        2836
+      ],
+      "resolution": "Disposition in references/reference-herman-subversion.md and the corresponding source review. Contrasted change in dryness with a later version that smells more dated. Kept aesthetic judgment distinct from a formula or manufacturing date."
+    },
+    {
+      "source": "36",
+      "start": 2853,
+      "end": 2853,
+      "tokens": 235,
+      "reason": "source audit",
+      "question": "How do packaging and manufacturer distinguish eras?",
+      "normalized_start": 0,
+      "normalized_end": 940,
+      "slice_sha256": "1ee876c254e8b8cb28ba9e3434af2f1fe0246e81d37499c866a203472ed68730",
+      "window": [
+        2853,
+        2856
+      ],
+      "resolution": "Disposition in references/reference-herman-subversion.md and the corresponding source review. Contrasted change in dryness with a later version that smells more dated. Kept aesthetic judgment distinct from a formula or manufacturing date."
+    },
+    {
+      "source": "36",
+      "start": 379,
+      "end": 379,
+      "tokens": 195,
+      "reason": "source audit",
+      "question": "Which differences survive reformulation?",
+      "normalized_start": 182,
+      "normalized_end": 962,
+      "slice_sha256": "7717a1858e84e3b6e5b8546fdba653b9574fca1155d15baeaf9a6b6041b4e261",
+      "window": [
+        377,
+        380
+      ],
+      "resolution": "Disposition in references/reference-herman-subversion.md and the corresponding source review. Contrasted change in dryness with a later version that smells more dated. Kept aesthetic judgment distinct from a formula or manufacturing date."
+    },
+    {
+      "source": "36",
+      "start": 247,
+      "end": 247,
+      "tokens": 156,
+      "reason": "source audit",
+      "question": "Is there an identified historical counterexample to a claim that every reformulation just weakens the effect?",
+      "normalized_start": 195,
+      "normalized_end": 822,
+      "slice_sha256": "94cf9624427ec9b63369070e1e90b8bd2634fbdffc67a1b2ef867a93f3f44a49",
+      "window": [
+        247,
+        247
+      ],
+      "resolution": "Disposition in references/reference-herman-subversion.md and the corresponding source review. Contrasted change in dryness with a later version that smells more dated. Kept aesthetic judgment distinct from a formula or manufacturing date."
+    },
+    {
+      "source": "36",
+      "start": 379,
+      "end": 379,
+      "tokens": 167,
+      "reason": "source audit",
+      "question": "Check the title of the leather example and assess degree of change.",
+      "normalized_start": 485,
+      "normalized_end": 1155,
+      "slice_sha256": "2f05a878668960338ba9e825a84a6d40ab66fc70391be6478185d85fe489b893",
+      "window": [
+        375,
+        379
+      ],
+      "resolution": "Disposition in references/reference-herman-subversion.md and the corresponding source review. Contrasted change in dryness with a later version that smells more dated. Kept aesthetic judgment distinct from a formula or manufacturing date."
+    },
+    {
+      "source": "37",
+      "start": 1514,
+      "end": 1532,
+      "tokens": 230,
+      "reason": "source audit",
+      "question": "What links a pleasantness reversal to experience?",
+      "normalized_start": 0,
+      "normalized_end": 920,
+      "slice_sha256": "46093585bfbae8304b3983776f9f36ad608caa9769dac1e26cab4e5e1b826d03",
+      "window": [
+        1514,
+        1539
+      ],
+      "resolution": "Disposition in references/reference-herz-desire.md and the corresponding source review. Distinguished observational differences in two cohorts from a change in labels under a fixed stimulus."
+    },
+    {
+      "source": "37",
+      "start": 1948,
+      "end": 1964,
+      "tokens": 275,
+      "reason": "source audit",
+      "question": "What did the label manipulation isolate?",
+      "normalized_start": 1194,
+      "normalized_end": 2294,
+      "slice_sha256": "918c0af21da8a278cbd17e353d8571cb1ead90dabc7cd27445d27656d4466550",
+      "window": [
+        1932,
+        1968
+      ],
+      "resolution": "Disposition in references/reference-herz-desire.md and the corresponding source review. Distinguished observational differences in two cohorts from a change in labels under a fixed stimulus."
+    },
+    {
+      "source": "37",
+      "start": 1530,
+      "end": 1540,
+      "tokens": 202,
+      "reason": "source audit",
+      "question": "Which histories were proposed for the two cohorts?",
+      "normalized_start": 0,
+      "normalized_end": 810,
+      "slice_sha256": "ebc10a6196a7dbbd8cb49caa17dfc088e8e18ebf07c0d74ebf903510edd15f8f",
+      "window": [
+        1530,
+        1549
+      ],
+      "resolution": "Disposition in references/reference-herz-desire.md and the corresponding source review. Distinguished observational differences in two cohorts from a change in labels under a fixed stimulus."
+    },
+    {
+      "source": "37",
+      "start": 2430,
+      "end": 2444,
+      "tokens": 197,
+      "reason": "source audit",
+      "question": "How does another encounter weaken cue specificity?",
+      "normalized_start": 506,
+      "normalized_end": 1296,
+      "slice_sha256": "6ea700720d266a9420601d2552f73338fc8257d254151784bc66c4f902e1ab44",
+      "window": [
+        2422,
+        2445
+      ],
+      "resolution": "Disposition in references/reference-herz-desire.md and the corresponding source review. Distinguished observational differences in two cohorts from a change in labels under a fixed stimulus."
+    },
+    {
+      "source": "38",
+      "start": 6184,
+      "end": 6195,
+      "tokens": 197,
+      "reason": "source audit",
+      "question": "What happened to odour through the wash?",
+      "normalized_start": 0,
+      "normalized_end": 790,
+      "slice_sha256": "9bf810ed34284a61781dc0d5769f3815318199ff2e2b1689225c5dda84a008cb",
+      "window": [
+        6184,
+        6197
+      ],
+      "resolution": "Disposition in references/reference-pybus-sell-fragrance-chemistry.md and the corresponding source review. Reinstated the reversal in intensity rank and the practical conflict between stability and odor impact in two product bases."
+    },
+    {
+      "source": "38",
+      "start": 6367,
+      "end": 6378,
+      "tokens": 197,
+      "reason": "source audit",
+      "question": "How is descriptive analysis elicited?",
+      "normalized_start": 0,
+      "normalized_end": 790,
+      "slice_sha256": "4683e08587bd8bace5eb9fd84b6a36c89927b868e8be9c6db8d85e1064d3aa67",
+      "window": [
+        6367,
+        6378
+      ],
+      "resolution": "Disposition in references/reference-pybus-sell-fragrance-chemistry.md and the corresponding source review. Reinstated the reversal in intensity rank and the practical conflict between stability and odor impact in two product bases."
+    },
+    {
+      "source": "38",
+      "start": 6465,
+      "end": 6475,
+      "tokens": 197,
+      "reason": "source audit",
+      "question": "What does the rank measure?",
+      "normalized_start": 0,
+      "normalized_end": 790,
+      "slice_sha256": "6fb878175cc7c82b6d1574fb3004fed07df2420e23f62487d8f3971fbd9bf304",
+      "window": [
+        6465,
+        6482
+      ],
+      "resolution": "Disposition in references/reference-pybus-sell-fragrance-chemistry.md and the corresponding source review. Reinstated the reversal in intensity rank and the practical conflict between stability and odor impact in two product bases."
+    },
+    {
+      "source": "38",
+      "start": 6226,
+      "end": 6236,
+      "tokens": 177,
+      "reason": "source audit",
+      "question": "What exactly did the brief require?",
+      "normalized_start": 0,
+      "normalized_end": 709,
+      "slice_sha256": "0a5f7a27b750c54d744736f2db3ce7a9f7ab1a191d770afb9d3d121346438a11",
+      "window": [
+        6226,
+        6236
+      ],
+      "resolution": "Disposition in references/reference-pybus-sell-fragrance-chemistry.md and the corresponding source review. Reinstated the reversal in intensity rank and the practical conflict between stability and odor impact in two product bases."
+    },
+    {
+      "source": "38",
+      "start": 6479,
+      "end": 6490,
+      "tokens": 62,
+      "reason": "source audit",
+      "question": "Is the ranking preserved when the concentration changes?",
+      "normalized_start": 0,
+      "normalized_end": 248,
+      "slice_sha256": "c8488b61dbfe9b05816b615ccd47c028406040869c79869e7f6e12525d15765e",
+      "window": [
+        6479,
+        6490
+      ],
+      "resolution": "Disposition in references/reference-pybus-sell-fragrance-chemistry.md and the corresponding source review. Reinstated the reversal in intensity rank and the practical conflict between stability and odor impact in two product bases."
+    },
+    {
+      "source": "38",
+      "start": 6235,
+      "end": 6242,
+      "tokens": 125,
+      "reason": "source audit",
+      "question": "What performance had to survive substitution?",
+      "normalized_start": 0,
+      "normalized_end": 500,
+      "slice_sha256": "69365f92d5516c40882de11cf27aa69726de6514add9c9a90b0036434384e3a1",
+      "window": [
+        6235,
+        6248
+      ],
+      "resolution": "Disposition in references/reference-pybus-sell-fragrance-chemistry.md and the corresponding source review. Reinstated the reversal in intensity rank and the practical conflict between stability and odor impact in two product bases."
+    },
+    {
+      "source": "38",
+      "start": 6472,
+      "end": 6478,
+      "tokens": 125,
+      "reason": "source audit",
+      "question": "How does Figure 8.2 resolve at the second level?",
+      "normalized_start": 0,
+      "normalized_end": 501,
+      "slice_sha256": "fe8d2c25603486c5aafb4efd3a56909b9df2369716cd5138892eb0870ea7966d",
+      "window": [
+        6472,
+        6478
+      ],
+      "resolution": "Disposition in references/reference-pybus-sell-fragrance-chemistry.md and the corresponding source review. Reinstated the reversal in intensity rank and the practical conflict between stability and odor impact in two product bases."
+    },
+    {
+      "source": "39",
+      "start": 10,
+      "end": 10,
+      "tokens": 135,
+      "reason": "source audit",
+      "question": "Check the contents or limitation on the proposed inference.",
+      "normalized_start": 0,
+      "normalized_end": 540,
+      "slice_sha256": "7a312b557e6b193b75e9002c72117051ce81ce5dcf5929dc0ca288059d8bba43",
+      "window": [
+        10,
+        10
+      ],
+      "resolution": "Disposition in references/reference-turin-secret-scent.md and the corresponding source review. Restored the diminishing contrast and Palmer’s observation after separation. Neither identifies the receptor mechanism. The existing links to subsequent debate are supplementary."
+    },
+    {
+      "source": "39",
+      "start": 167,
+      "end": 167,
+      "tokens": 135,
+      "reason": "source audit",
+      "question": "Check the contents or limitation on the proposed inference.",
+      "normalized_start": 0,
+      "normalized_end": 540,
+      "slice_sha256": "914d1aab90342484dcf1d923b7375dacd6fe81d9fecfb1460c06d9b9d7393ec2",
+      "window": [
+        167,
+        167
+      ],
+      "resolution": "Disposition in references/reference-turin-secret-scent.md and the corresponding source review. Restored the diminishing contrast and Palmer’s observation after separation. Neither identifies the receptor mechanism. The existing links to subsequent debate are supplementary."
+    },
+    {
+      "source": "39",
+      "start": 10,
+      "end": 10,
+      "tokens": 54,
+      "reason": "source audit",
+      "question": "Locate the later acetophenone sequence by essay heading.",
+      "normalized_start": 531,
+      "normalized_end": 747,
+      "slice_sha256": "571785593ffb3e0e07b001454e49a565c78cf3ffdbbb1ec0b5eb73c4d788dcd3",
+      "window": [
+        10,
+        10
+      ],
+      "resolution": "Disposition in references/reference-turin-secret-scent.md and the corresponding source review. Restored the diminishing contrast and Palmer’s observation after separation. Neither identifies the receptor mechanism. The existing links to subsequent debate are supplementary."
+    },
+    {
+      "source": "39",
+      "start": 114,
+      "end": 114,
+      "tokens": 242,
+      "reason": "source audit",
+      "question": "Does the enantiomer comparison count against the theory?",
+      "normalized_start": 0,
+      "normalized_end": 970,
+      "slice_sha256": "fdf35ce9f0712cb0b81cfe666e56a1f86eb04cce1382220c434ff588162fd3de",
+      "window": [
+        114,
+        114
+      ],
+      "resolution": "Disposition in references/reference-turin-secret-scent.md and the corresponding source review. Restored the diminishing contrast and Palmer’s observation after separation. Neither identifies the receptor mechanism. The existing links to subsequent debate are supplementary."
+    },
+    {
+      "source": "39",
+      "start": 185,
+      "end": 185,
+      "tokens": 227,
+      "reason": "source audit",
+      "question": "Which part of the acetophenone test was predicted?",
+      "normalized_start": 858,
+      "normalized_end": 1768,
+      "slice_sha256": "2c21e0508c90587aa0631164e7e78f1ec118238a450fa12ca78fed014ec8ba40",
+      "window": [
+        185,
+        185
+      ],
+      "resolution": "Disposition in references/reference-turin-secret-scent.md and the corresponding source review. Restored the diminishing contrast and Palmer’s observation after separation. Neither identifies the receptor mechanism. The existing links to subsequent debate are supplementary."
+    },
+    {
+      "source": "39",
+      "start": 186,
+      "end": 186,
+      "tokens": 337,
+      "reason": "source audit",
+      "question": "What objection prompted the GC comparison and what was observed?",
+      "normalized_start": 14,
+      "normalized_end": 1364,
+      "slice_sha256": "180cb4a0ce6c040ee90b5c0c851c04b9cde4be152b435d7d3bc0a08c7cb52df0",
+      "window": [
+        186,
+        186
+      ],
+      "resolution": "Disposition in references/reference-turin-secret-scent.md and the corresponding source review. Restored the diminishing contrast and Palmer’s observation after separation. Neither identifies the receptor mechanism. The existing links to subsequent debate are supplementary."
+    },
+    {
+      "source": "310",
+      "start": 1211,
+      "end": 1215,
+      "tokens": 225,
+      "reason": "source audit",
+      "question": "Which preference changes the use of a favourite blend?",
+      "normalized_start": 13209,
+      "normalized_end": 14109,
+      "slice_sha256": "aa04e804d4b4bf9ea373f394d7ea098393e3cde3aac1fbf9c9d36a31715293ed",
+      "window": [
+        1171,
+        1230
+      ],
+      "resolution": "Disposition in references/reference-worwood-aromatherapy-soul.md and the corresponding source review. Recovered the participant’s changing response and separated symbolic language from efficacy. The cross-book distinction belongs to the consultant."
+    },
+    {
+      "source": "310",
+      "start": 1883,
+      "end": 1887,
+      "tokens": 208,
+      "reason": "source audit",
+      "question": "How is a personal perfume selected in the colour discussion?",
+      "normalized_start": 2039,
+      "normalized_end": 2874,
+      "slice_sha256": "5778bb036bb08beae198fa3fb17f0062762f43f89a2a36b0149f93a13321af8b",
+      "window": [
+        1883,
+        1887
+      ],
+      "resolution": "Disposition in references/reference-worwood-aromatherapy-soul.md and the corresponding source review. Recovered the participant’s changing response and separated symbolic language from efficacy. The cross-book distinction belongs to the consultant."
+    },
+    {
+      "source": "310",
+      "start": 1227,
+      "end": 1229,
+      "tokens": 115,
+      "reason": "source audit",
+      "question": "Which preferences are the limits on a blend?",
+      "normalized_start": 319,
+      "normalized_end": 779,
+      "slice_sha256": "fa48b7c21072a585f5b9717de954ee08ea5aab3cc870ae8754a89eacd87728cf",
+      "window": [
+        1227,
+        1229
+      ],
+      "resolution": "Disposition in references/reference-worwood-aromatherapy-soul.md and the corresponding source review. Recovered the participant’s changing response and separated symbolic language from efficacy. The cross-book distinction belongs to the consultant."
+    },
+    {
+      "source": "310",
+      "start": 2245,
+      "end": 2245,
+      "tokens": 220,
+      "reason": "source audit",
+      "question": "What information do profiles convey and where does choice enter?",
+      "normalized_start": 0,
+      "normalized_end": 880,
+      "slice_sha256": "b01b5afedbc7163787bd4fbbed7713d17ffc7b6b06cbaa6b848a9fa7e5ee8f4c",
+      "window": [
+        2244,
+        2249
+      ],
+      "resolution": "Disposition in references/reference-worwood-aromatherapy-soul.md and the corresponding source review. Recovered the participant’s changing response and separated symbolic language from efficacy. The cross-book distinction belongs to the consultant."
+    },
+    {
+      "source": "310",
+      "start": 2679,
+      "end": 2683,
+      "tokens": 227,
+      "reason": "source audit",
+      "question": "Can two people with the same purpose warrant different oils?",
+      "normalized_start": 0,
+      "normalized_end": 910,
+      "slice_sha256": "ccbb47cbcceb60ab1006566734dc252b4c87cc2703b5a92d8d7e3794544b07c8",
+      "window": [
+        2679,
+        2690
+      ],
+      "resolution": "Disposition in references/reference-worwood-aromatherapy-soul.md and the corresponding source review. Recovered the participant’s changing response and separated symbolic language from efficacy. The cross-book distinction belongs to the consultant."
+    },
+    {
+      "source": "310",
+      "start": 2689,
+      "end": 2695,
+      "tokens": 30,
+      "reason": "source audit",
+      "question": "What is left to individual experience?",
+      "normalized_start": 0,
+      "normalized_end": 123,
+      "slice_sha256": "1517cd5e67bef92fc6fa2fa5cdb69e6232cdd94d89d335c9c86cbe9c961fadbb",
+      "window": [
+        2689,
+        2696
+      ],
+      "resolution": "Disposition in references/reference-worwood-aromatherapy-soul.md and the corresponding source review. Recovered the participant’s changing response and separated symbolic language from efficacy. The cross-book distinction belongs to the consultant."
+    }
+  ]
+}

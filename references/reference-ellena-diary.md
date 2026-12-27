@@ -15,7 +15,7 @@ Composition proceeds by selecting signs, testing their relations, living with un
 
 ### The diary: accords and technical finishing
 - **Simplicity with purpose**: accumulation can obscure the reading, but complexity is acceptable when it produces subtlety. A short formula containing a complex base is not chemically minimal. Ingredient count alone cannot settle whether a perfume is clear or muddled.
-- **Changing material quality**: work on Féminin H moves among sandalwood, patchouli variants, and musk qualities to refine coarseness, airiness, and persistence. Changing the quality or identity of an existing contributor can solve a problem that adding another note would conceal.
+- **Time in the trial.** The previous day’s strips are evaluated before newly dipped ones. This comparison follows evaporation. In the pear work, a fresh dilution from stored concentrate lacked the roundness of the earlier trial. That comparison concerns maturation in alcohol. Either process can alter the judgment before the formula has been touched. [An ordinary day, line 532. Féminin H, line 508]
 - **Changing meaning**: beta ionone with Hedione participates in a tea interpretation rather than only violet; a violet-leaf trace with Iso E changes the reading toward pepper. These are contextual effects described by Ellena, not invariant translations of a molecule into a word.
 - **Tactile effects**: the *Narcisse bleu* discussion juxtaposes green, abrasive, powdery, woody, and floral impressions. A tactile metaphor needs a smelled contrast and a composition that expresses it; it does not require the literal plant extract.
 
@@ -40,14 +40,12 @@ The material sketches are blotter juxtapositions, not complete liquid formulas. 
 Historical commercial names require supplier identity checks. The source's name “aldehyde C-14” is not a reliable functional-group label. This reference does not repeat the converted text's chemically problematic statement about C-16 or its “90° Celsius” solvent wording. The blanket source dilution is also not adopted as a general safe-use instruction. Lime-blossom, gardenia, olive, and several food variants are omitted as recipes while retaining the principle of minimal juxtaposition.
 
 ## Worked Example
-In the August Féminin H entry, sandalwood has smoothed a coarse camphoraceous patchouli impression, but the result remains insufficiently airy. Ellena tests other patchouli qualities, finds a useful earthy direction, then changes the musk quality to work on persistence. This separates three questions: texture, spaciousness, and duration. The book does not provide enough composition or testing detail to claim the same change will fix any patchouli accord.
+The pear trial smelled appetizing and crisp, yet slightly cold. Later a forgotten strip suggested a more sensual route. The pear was set aside. The two desired qualities survived in an acid berry accord with patchouli. By 18 August 2010 sandalwood had softened the camphoraceous edge, but the form still lacked air. Trying other qualities of patchouli retained the earthy facet. A change of musk addressed a different question, persistence. Dropping the original fruit thus preserved a more specific intention than simply retaining its name. [Féminin H entries, lines 508, 664 and 730]
 
 ## Decision Rules & Judgment
-- When the unchanged trial suddenly seems wrong, check exposure and return later before making an irreversible judgment about the idea.
-- When a client requests a tactile quality, connect the word to specific contrasts and candidate materials rather than pretending the adjective has one ingredient equivalent.
-- When a base is coarse, compare grades and identities already inside it before adding multiple smoothing materials.
-- When a blotter combination suggests a new note, formulate a small controlled trial; headspace juxtaposition is only the first experiment.
-- When a story changes, check whether the composition still expresses a coherent form; narrative revision alone does not prove olfactory improvement.
+- A fresh dilution and a matured trial can differ even with the same concentrate. The age of the solution belongs to the comparison.
+- A forgotten blotter may suggest a new direction without committing the next trial to the same subject.
+- The quality of a material already in the accord can change texture while retaining a desired facet. Persistence may still require separate work.
 
 ## Key Takeaways
 1. Preserve the idea while separating observer changes from sample changes.

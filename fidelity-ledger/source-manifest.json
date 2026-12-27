@@ -24,8 +24,8 @@
         "end_line": 5503
       },
       "reference_budget_target": 8496,
-      "reference_hard_cap": 14000,
-      "reference_estimated_tokens": 1981
+      "reference_estimated_tokens": 1452,
+      "historical_reference_hard_cap": 14000
     },
     {
       "supplied_filename": "Perfume-The-Alchemy-of-Scent-Crisp-John-Ellena-Jean-Claude.md",
@@ -43,8 +43,8 @@
         "end_line": 6528
       },
       "reference_budget_target": 8275,
-      "reference_hard_cap": 14000,
-      "reference_estimated_tokens": 2035
+      "reference_estimated_tokens": 2025,
+      "historical_reference_hard_cap": 14000
     },
     {
       "supplied_filename": "Perfumery-Practice-and-Principles-Robert-R-Calkin-J-Stephan-Jellinek.md",
@@ -62,8 +62,8 @@
         "end_line": 8707
       },
       "reference_budget_target": 13499,
-      "reference_hard_cap": 19500,
-      "reference_estimated_tokens": 2978
+      "reference_estimated_tokens": 3142,
+      "historical_reference_hard_cap": 19500
     },
     {
       "supplied_filename": "Scent-and-Subversion-Decoding-a-Century-of-Provocative-Perfume-Barbara-Herman.md",
@@ -81,8 +81,8 @@
         "end_line": 11999
       },
       "reference_budget_target": 5898,
-      "reference_hard_cap": 14000,
-      "reference_estimated_tokens": 1746
+      "reference_estimated_tokens": 1734,
+      "historical_reference_hard_cap": 14000
     },
     {
       "supplied_filename": "The-Diary-of-a-Nose-A-Year-in-the-Life-of-a-Parfumeur-Jean-Claude-Ellena.md",
@@ -100,8 +100,8 @@
         "end_line": 13006
       },
       "reference_budget_target": 5421,
-      "reference_hard_cap": 14000,
-      "reference_estimated_tokens": 1848
+      "reference_estimated_tokens": 1822,
+      "historical_reference_hard_cap": 14000
     },
     {
       "supplied_filename": "The-Perfect-Scent-A-Year-Inside-the-Perfume-Industry-in-Paris-and-New-York-Chand.md",
@@ -119,8 +119,8 @@
         "end_line": 27522
       },
       "reference_budget_target": 5898,
-      "reference_hard_cap": 14000,
-      "reference_estimated_tokens": 1708
+      "reference_estimated_tokens": 1715,
+      "historical_reference_hard_cap": 14000
     },
     {
       "supplied_filename": "The-Scent-of-Desire-Rachel-Herz.md",
@@ -138,8 +138,8 @@
         "end_line": 35839
       },
       "reference_budget_target": 7543,
-      "reference_hard_cap": 14000,
-      "reference_estimated_tokens": 1642
+      "reference_estimated_tokens": 1473,
+      "historical_reference_hard_cap": 14000
     },
     {
       "supplied_filename": "The-chemistry-of-fragrances-DH-Pybus-CS-Sell.md",
@@ -157,8 +157,8 @@
         "end_line": 48048
       },
       "reference_budget_target": 12472,
-      "reference_hard_cap": 19500,
-      "reference_estimated_tokens": 2847
+      "reference_estimated_tokens": 2932,
+      "historical_reference_hard_cap": 19500
     },
     {
       "supplied_filename": "What-the-Nose-Knows-The-Science-of-Scent-in-Everyday-Life-Avery-Gilbert.md",
@@ -176,8 +176,8 @@
         "end_line": 51759
       },
       "reference_budget_target": 8496,
-      "reference_hard_cap": 14000,
-      "reference_estimated_tokens": 1813
+      "reference_estimated_tokens": 1846,
+      "historical_reference_hard_cap": 14000
     },
     {
       "supplied_filename": "INTRODUCTION TO PERFUMERY (Tony Curtis and David G. Williams, Curtis etc.).pdf",
@@ -195,14 +195,14 @@
         "end_line": 96614
       },
       "reference_budget_target": 12472,
-      "reference_hard_cap": 19500,
-      "reference_estimated_tokens": 2730,
+      "reference_estimated_tokens": 2876,
       "recovery": {
         "method": "Tesseract 5 English OCR, 144 dpi rendering, page segmentation mode 3; first-party extraction of page-marked Markdown",
         "pdf_pages": 770,
         "recovered_text_sha256": "b4926f8aee2c3dff9086d82f3c23e819cc152911211129ba3c75d1d24cc83946",
         "limitation": "OCR processed every PDF page; selected passages checked. No claim of full diagram, formula, or table verification."
-      }
+      },
+      "historical_reference_hard_cap": 19500
     },
     {
       "supplied_filename": "The-Secret-of-Scent-Adventures-in-Perfume-and-the-Science-of-Smell-Luca-Turin.md",
@@ -220,8 +220,7 @@
         "end_line": 105930
       },
       "reference_budget_target": 14220,
-      "reference_hard_cap": 14000,
-      "reference_estimated_tokens": 2335,
+      "reference_estimated_tokens": 2325,
       "recovery": {
         "method": "Tesseract 5 English OCR, 144 dpi rendering, page segmentation mode 3; first-party extraction of page-marked Markdown",
         "pdf_pages": 219,
@@ -229,7 +228,8 @@
         "limitation": "OCR processed every PDF page; selected passages checked. No claim of full diagram, formula, or table verification.",
         "companion_filename": "The Secret of Scent Adventures in Perfume and the Science of Smell (Luca Turin).pdf",
         "companion_sha256": "45d884e900b435d9cf81e11170133affda4890024cbf219e501613820c463be5"
-      }
+      },
+      "historical_reference_hard_cap": 14000
     }
   ],
   "external_boundary_sources": [
@@ -253,5 +253,9 @@
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4485082/",
       "purpose": "2015 primary response"
     }
-  ]
+  ],
+  "reviewed": "2026-12-27",
+  "measurement_note": "Extraction figures and historical thresholds describe the original build. The reference size estimate reflects this review. Current advisory comparisons appear in allocation-2026-12-27.md.",
+  "review_file": "review-2026-12-27/inputs.json",
+  "writing_language": "English"
 }

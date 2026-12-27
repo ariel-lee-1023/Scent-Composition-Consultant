@@ -12,7 +12,7 @@ A perfume can express, negotiate, or disrupt social expectations through its con
 - **Subculture and criticism**: shared comparison and vocabulary let perfume lovers question official advertising narratives. Critical interpretation remains accountable to what is smelled and to the particular historical claim.
 
 ### Part II: Twentieth-Century Perfume Profiles
-The profiles are organized into nine historical periods. This reference keeps the compositional and cultural contrasts; the hundreds of individual reviews and note lists are compressed rather than reproduced.
+Nine periods organize the profiles. Two dates matter in each comparison, the historical moment of the composition and the age of the particular sample.
 
 | Period and source anchors | Distinction to retain |
 |---|---|
@@ -24,7 +24,7 @@ The profiles are organized into nine historical periods. This reference keeps th
 | 1960s: Norell, Fidji, Calandre | New floral and green/aldehydic readings express changing modernity; period advertising supplies context rather than chemical proof. |
 | 1970s: Aliage, Diorella, White Linen | Freshness, green chypres, bodily traces, and androgynous readings coexist. The period also contains a return to apparently simple natural or single-note imagery. |
 | 1980s: Paris, Poison, Paloma Picasso Mon Parfum | Scale, density, and presence participate in an expressive style. Reducing intensity can erase a intended effect as well as improve wearability. |
-| 1990–2000: CK One, L'Eau d'Issey, Laundromat | Water, transparency, cleanliness, and shared-gender imagery become important reference points for the book's account of changing norms. They remain historical observations, not present-market research. |
+| 1990–2000: CK One, L'Eau d'Issey, Laundromat | Water, transparency, cleanliness and shared-gender imagery become prominent ways of expressing changing social norms in these profiles. |
 
 - **Note lists versus review**: a stated note pyramid and a critic's sensory description are different sources of information. Neither establishes a formula. Some reviewed samples are aged and have lost top notes; preserve that condition.
 - **Contrasting gender codes**: leather and animalic facets can coexist with plush florals rather than resolving into a single masculine or feminine category. Treat such codes as audience- and era-dependent, and ask whether the user wants to preserve or challenge them.
@@ -38,14 +38,12 @@ The profiles are organized into nine historical periods. This reference keeps th
 - **Informed smelling and collecting**: compare versions, conditions, and the whole development. Historical regulatory claims in the vintage discussion are not current statements of law or IFRA status.
 
 ## Worked Example
-**Jolie Madame** sustains an unresolved contrast between floral sweetness and leather/animalic toughness. Against the social presentation of the 1950s woman, that coexistence complicates assignment to a single gender. [Herman, twentieth-century profiles: Jolie Madame] The transferable critical move is to identify the specific tension, examine how it is sustained, and explain what convention it complicates. The reading remains Herman's interpretation; it neither proves the formula nor tells every wearer what the scent must mean.
+In the **Jolie Madame** profile, Germaine Cellier’s almost excessive floral sweetness persists against tough leather and animalic notes. In *Fracas* exaggeration intensifies the floral code. *Bandit* plays on green leather. In *Jolie Madame* neither side settles the question. Their continued coexistence lends force to a reading of the gender conventions surrounding the perfume in the 1950s. A note list alone could not establish that social interpretation. [Part II, Jolie Madame, lines 1118–1124]
 
 ## Decision Rules & Judgment
-- If a client calls an accord dirty, determine whether the complaint concerns an unwanted fault or an intended bodily contrast.
-- If interpreting a house code, use named examples from a defined period and distinguish observed structure from advertising.
-- If comparing vintage and current versions, record version and sample condition before attributing every difference to reformulation.
-- If a perfume challenges gender conventions, explain the relation among its facets without assigning gender to molecules.
-- If asked to modernize a classic, identify which structural tension must survive before replacing materials or reducing intensity.
+- The name of a perfume can persist while the relation among its notes changes. In *Knize Ten* the tarry leather holds through the fragrance. The reformulation is judged less dry and less leathery. [Knize Ten, lines 375–379]
+- A later version can even smell older. The synthetic impression of the reformulated *Quelques Fleurs* makes it seem more dated in this reading. A perceived period and a date of manufacture can therefore diverge. [Quelques Fleurs, line 247]
+- Bottle and box details help date a surviving sample. Storage, evaporation and reformulation remain distinct reasons for a difference between that sample and a contemporary bottle. [Starting a Vintage Perfume Collection, lines 2832–2856]
 
 ## Key Takeaways
 1. Unpleasant or bodily facets can have an intentional compositional role.

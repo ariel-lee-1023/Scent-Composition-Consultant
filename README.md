@@ -181,6 +181,10 @@ Built on 2026-09-11 with the [Books-to-Skill-Refs](https://github.com/ariel-lee-
 
 Conversion artifacts, uncertain tables, source coverage, deliberate exclusions, and the limited external checks are documented in the [source and coverage ledger](fidelity-ledger/source-and-coverage-ledger.md). The [manifest](fidelity-ledger/source-manifest.json) records source hashes without private absolute paths. [Editorial evaluation](fidelity-ledger/evaluation.md) is explicitly distinguished from an independent model benchmark. [Validation results](fidelity-ledger/validation.json) cover layout, links, routing, sections, and token budgets; [security review](fidelity-ledger/security-review.md) records the source-instruction scan.
 
+For each of the eleven books, the December review checked a contrast that changes the interpretation. Equal proportions can smell unequal. Relative intensity can reverse on dilution. The age of a blotter and the age of the solution describe different experiments. The sources also differ in what they can establish about memory, cultural meaning and efficacy.
+
+See the [source review](fidelity-ledger/source-review-2026-12-27.md) for passage locations and the [allocation table](fidelity-ledger/allocation-2026-12-27.md) for body lengths, complete file sizes and the reasons for each allocation.
+
 ## Limits
 
 ### Scope and limitations

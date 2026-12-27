@@ -9,7 +9,7 @@ Molecular vibrations may contribute to odor recognition: this explanatory hypoth
 ### Opening essays: perfume as an intelligible construction
 - **Nombre Noir, the recipe, and composition** introduce perfume as an arrangement whose beauty and originality can be examined. A memorable experience can motivate inquiry without becoming evidence for a receptor mechanism.
 - **Memory and sex versus beauty and intelligence**: Perfumery has aesthetic value beyond recollection or attraction. This is an aesthetic priority, not a finding that odor-memory associations or body-odor effects do not exist. It can coexist with Herz's work when each is answering a different question.
-- **Royal Fern and modern materials**: manufactured molecules enlarge composition beyond literal natural extracts. Historical examples show new possibilities; inferred classic ingredients remain inferences when the author says the formula is unavailable.
+- **Royal Fern and modern materials**. Manufactured molecules expand the range of effects. Reconstructing an effect by smell leaves the ingredients of an unavailable formula uncertain.
 - **Natural and chemical**: natural extracts are processed, variable, and complex, while manufactured materials offer selective control. Complexity can provide richness and impose compositional constraints. Neither origin guarantees beauty, safety, authenticity, or current acceptability.
 
 ### Chemical words, chemical poems, and the landscape of smell
@@ -22,7 +22,7 @@ Molecular vibrations may contribute to odor recognition: this explanatory hypoth
 ### Biology and locks, keys, alphabets, mirrors
 - **Lock-and-key models** explain recognition through fit. Simple versions must account for both the diversity and similarities of odors. Difficulties for a simplified model do not establish that all receptor-binding explanations fail.
 - **Combinatorial coding / smell alphabet**: multiple receptor responses can encode many odorants without one receptor for every smell. Whole-object, feature, and intermediate **odotope** analogies offer different accounts of this coding. These are explanatory schemes; the metaphorical letters do not translate into literal odor recipes.
-- **Enantiomers**: mirror-image molecules have matching vibrational spectra in ordinary achiral circumstances but can smell different. Chiral receptor interactions and molecular orientation complicate the interpretation. Chirality matters for material specification regardless of which receptor theory is favored.
+- **Enantiomers**. Mirror images can retain character, change only in intensity, or differ in odor quality. Any account based on recognition of chiral fragments must explain why a reversed arrangement often leaves a recognizable percept. Conversely, when character changes, a spectral resemblance in an achiral environment cannot by itself account for the perceptual difference. [Mirror discussion, scan p. 114]
 - **Discriminating evidence**: a useful theory must explain both similar smells from different structures and different smells from related structures. Selective success with one example is insufficient.
 
 ### Dyson, Wright, and vibration
@@ -35,20 +35,19 @@ Molecular vibrations may contribute to odor recognition: this explanatory hypoth
 - **Inelastic electron tunnelling**: an electron can lose energy by exciting a molecular vibration; the proposed biological recognition mechanism draws on this principle. Evidence that such spectroscopy works in a physical device does not establish that human olfactory receptors operate that way.
 - **Meloan and isotope repellency**: a behavioral result in cockroaches is distinct from human perceptual discrimination and from isolated receptor activation. Do not move an inference across those levels without evidence.
 - **Acetophenone comparison**: the narrated normal/deuterated samples lead to concern about impurities and an olfactory GC comparison. This is an instructive control problem, but an autobiographical account does not settle later conflicting studies.
-- **Discovery and industry forecasts**: Successful material discovery and a high company hit rate are reported outcomes in this autobiographical account, not an independently audited benchmark for the consultant or a guarantee that a spectral heuristic will design a good perfume.
+- **Discovery and industry forecasts**. Personal discovery anecdotes and reported company success rates do not supply a comparison against other search methods under equivalent conditions.
 
 ### Evidence boundary beyond the 2006 book
 Later primary research is included only to bound use of the theory. A [2013 human isotope-discrimination study](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0055780) reported evidence interpreted in its favor. [Block and colleagues' 2015 receptor and theoretical study](https://pmc.ncbi.nlm.nih.gov/articles/PMC4450420/) challenged it; a [2015 response](https://pmc.ncbi.nlm.nih.gov/articles/PMC4485082/) disputed that critique. These studies examine different levels and contest interpretation. They warrant describing the proposed contribution as disputed, not settled, and do not establish a practical formula-design method. This is a bounded primary-source check, not a comprehensive review of research through 2026.
 
 ## Worked Example
-An initial reported odor difference between ordinary and deuterated acetophenone becomes uncertain during repeated smelling. [Acetophenone comparison, autobiographical account] Charles Sell raises contamination as an alternative explanation, leading to a GC-assisted smelling comparison. Reconstructed as reasoning: identify the predicted difference; recognize exposure and purity confounds; improve sample separation; compare again; then distinguish the observation from the theory it might support. Subsequent contradictory evidence must remain visible rather than being overridden by the compelling narrative.
+Two samples of acetophenone initially seemed distinct. The deuterated sample struck Turin as less sweet and more like a solvent. The contrast faded on repeated smelling. Charles Sell suggested that an impurity might account for the impression. After chromatographic separation, technician Ken Palmer judged the deuterated peak unfamiliar and the ordinary sample familiar. This second observation bears on contamination, one particular rival explanation. The account supplies neither a blinded discrimination rate nor a receptor measurement. [Autobiographical account, scan pp. 185–186]
 
 ## Decision Rules & Judgment
-- If asked to predict odor from a structure, describe plausible relationships and uncertainty; request empirical characterization rather than promising a unique descriptor.
-- If two nominally identical materials smell different, examine identity, isomers, impurities, storage, and dilution before inventing a new mechanism.
-- If a vibrational argument is invoked, separate spectral prediction, delivery to the nose, receptor response, human discrimination, and mixture usefulness.
-- If explaining aesthetic value, allow beauty and intelligible construction to matter without denying memory or cultural meaning.
-- If borrowing a historical experiment, preserve its inferential lesson while omitting unsafe demonstrations and unsupported universal conclusions.
+- An odor difference between two samples leaves open identity, purity and the compounds actually reaching the observer.
+- A prediction about a vibrational band, a difference noticed by a person and the mechanism of a receptor concern three separate observations. The comparison gains force against a given alternative only if that alternative predicts a different result.
+- A pair that smells alike despite a change in molecular shape tests a different prediction from a pair that differs despite similar spectra. Variation in intensity alone can be lost in a binary same-or-different judgment.
+- The aesthetic value of an intelligible composition need not depend on settling a molecular mechanism.
 
 ## Key Takeaways
 1. Molecular explanation and compositional judgment are connected but not interchangeable.

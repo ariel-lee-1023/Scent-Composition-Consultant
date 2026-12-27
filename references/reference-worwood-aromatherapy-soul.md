@@ -8,45 +8,41 @@ Within this spiritual model, fragrant plants and oils participate in ritual, emo
 ## Frameworks & Structure
 ### Chapters 1–2: Spiritual Nature; Using Essential Oils for Spiritual Union
 - **Thought, Intent, and Purpose**: thought motivates the selection, intent describes the attitude brought to it, and purpose specifies the desired end. In a composition consultation this can help clarify the experience sought: private reflection, a memorial, hospitality, or another personally meaningful occasion.
-- **Plant sanctity and unseen energies**: Within this spiritual account, plants and oils have significance beyond their chemical constituents. Attribute that belief when relevant; do not translate it into measurable volatility, molecular vibrational spectra, or proven physiological activity.
-- **Spiritual Blending**: material selection and blending are linked to prayer, affirmation, and a practitioner's intention within this spiritual model. The transferable contextual question is what the blend means to its user. There is no established inference here that intention changes composition, charge, stability, or safety.
+- **Plant sanctity and unseen energies**. Within this tradition, the significance of plants in ritual extends beyond their chemical constituents.
+- **Spiritual blending**. Choosing a fragrance can accompany prayer or an affirmation. The intention behind its use helps determine its significance for that individual.
 - **Methods of use**: anointing, body oils, fragrant waters, and ambient use are the described forms of presentation. These are different exposure routes, not interchangeable presentations. Historical recipes and blanket drops-based instructions are not carried over as safe-use procedures.
 
 ### Chapters 3–5: Prayer, Angels, Transition
 - **Prayer and Meditation**: fragrance can be a focus within a personally meaningful practice. Prayer involves directed appeal; meditation has a receptive or inward orientation. [Chapters 3–5; distinction within Worwood's spiritual framing, not a universal taxonomy of religious practice]
-- **Angelic aromas and fragrances**: reports are interpreted in the author's spiritual vocabulary. Retain their meaning as testimony; do not assert an objectively identified supernatural cause or chemical signature.
-- **A Fragrant Transition**: scent around dying, mourning, or remembrance is framed around comfort and the person's own preferences. The chapter recognizes that a favorite single fragrance may be preferable to a complex blend. This does not justify prescribing oils to vulnerable people or claiming an effect on the course of illness.
+- **Angelic aromas and fragrances**. Personal accounts associate an unexpected fragrance with a spiritual presence. The association records the witness’s interpretation.
+- **A fragrant transition**. At a time of dying or remembrance, a familiar scent can matter more to a person than the complexity or traditional symbolism of a suggested blend. [Ch. 5, lines 1227–1229]
 
 ### Chapters 6–8: Remembrance, Protection, Subtle Bodies
-- **Aroma-Genera**: Blends are used to elicit emotions and memories, including interpretations of past lives, within this named system. This is retained as the author's framework, not a validated memory-recovery or trauma-treatment technique. An experience of recollection cannot establish its historical accuracy.
-- **Purity and Protection**: scent, atmosphere, and ritual actions mark a meaningful change of setting. Translate a client's protection brief into an agreed sensory intention if desired, while leaving supernatural efficacy unclaimed.
-- **Subtle bodies and auric field**: these are spiritual constructs in the book. They must not be used as measurements, medical diagnoses, or evidence that a particular oil is necessary.
+- **Aroma-Genera**. In this system fragrant cues evoke emotions and images, some interpreted as memories of past lives. The vividness of such an experience cannot authenticate the events imagined.
+- **Purity and protection**. Fragrance and ritual acts mark a change in the meaning of a place and in a participant’s sense of shelter there.
+- **Subtle bodies and auric field**. These terms belong to the spiritual interpretation of experience. They supply no diagnostic measurements.
 
 ### Chapters 9–10: Vibrational and Energetic Aromatherapy
-- **Vibrational Aromatherapy** combines aromas with the author's chakra, body-scanning, music, sound, color, and energy vocabulary. It belongs to her spiritual model. It does not provide experimentally verified dose–response relations.
-- **Energetic Aromatherapy** extends that model to healing, distant work, Reiki, crystals, channeling, and color. For composition, such requests can specify a desired atmosphere or symbolism; they do not establish treatment or transmission of physical energy.
-- **Boundaries of integration**: Herz's learned associations may offer a psychological account of some reported experiences, but they do not prove Worwood's energetic mechanism. Turin's molecular-vibration hypothesis is a different claim at a different explanatory level. Combining the books must not manufacture corroboration.
+- **Vibrational aromatherapy**. The correspondences extend to music, sound, color, chakras and attention to parts of the body. Musical analogy clarifies one difficulty in blending. One strong voice can drown out another. [Discussion of Piesse, lines 2244–2249]
+- **Energetic aromatherapy**. Distant work, Reiki, crystals and color are among the practices described. The proposed transmission of energy is a spiritual claim.
 
 ### Chapter 11: The Essential Oil Spiritual Profiles
-- **Profile structure**: the entries combine botanical/material names, spiritual character, physical-healing claims, emotional benefits, aroma, and suggested combinations. These fields have different evidential status. Use aroma and attributed associations to explore a brief; do not convert the therapeutic fields into prescriptions.
-- **Personal variation**: people relate differently to an oil. Material choice should therefore start with the intended user's preferences and associations rather than a universal spiritual oil chart.
-- **Botanical and material accuracy**: an essential oil, absolute, extract, and hydrolat are not interchangeable. Historical or converted plant names need confirmation against the actual supplier material before practical use.
-- **Combination lists**: suggested pairings are possibilities, not tested formula ratios or guarantees of balance. Translate them into a small, controlled composition experiment only after identity and use conditions are established.
+- **Profile structure**. Entries bring together material identity, aroma, spiritual character, suggested pairings and purported physical and emotional benefits. A spiritual correspondence and a description of aroma answer different questions. [Ch. 11, lines 2679–2690]
+- **Personal variation**. A correspondence in a profile does not predict whether an individual will find the fragrance welcome or meaningful.
+- **Material names**. An essential oil, absolute and scented water can refer to the same plant while presenting different materials.
+- **Suggested combinations**. A pairing leaves the balance unresolved. The musical comparison turns attention to the contribution each odor retains in the whole.
 
 ### Chapter 12: The Aromatic Traditions
-- **Historical and religious contexts**: the book draws together examples from several traditions. Preserve attribution and avoid making one tradition's meaning universal or treating this secondary account as definitive history.
-- **Creative use**: a client can choose a personal allusion without claiming an authentic ancient recipe. Authenticity questions require tradition-specific evidence and precise sourcing.
+- **Historical and religious contexts**. Scent can mark devotion, protection, transition or remembrance. The practice that gives a material its meaning can differ from one community to another.
+- A present-day association with an oil cannot authenticate the composition of a historical preparation.
 
 ## Worked Example
-In the transition chapter, the person's preferred fragrance determines the starting point; either a single scent or a blend can be appropriate. A rich floral combination illustrates how a smaller amount can be experienced as lighter and why the recipient's response matters. This reference retains that decision sequence—personal preference, intended atmosphere, restrained presentation, feedback—while omitting the recipe, heating instructions, and therapeutic implications. For an actual care setting, product suitability and the recipient's wishes must be independently established.
+Allan describes being afraid of what he might feel if he let his defenses down. Over time he came to love the smells and chose a personal blend as a focus for his practice. His change of mind is the point of the account. A table of oil correspondences would not have predicted his initial hesitation or fixed its meaning for him. [Allan’s account, lines 1883–1887]
 
 ## Decision Rules & Judgment
-- If asked for a spiritual fragrance, clarify the intended practice and personal associations, then propose an aesthetic direction without asserting spiritual efficacy.
-- If a client names an oil for healing, separate the desired scent experience from a medical claim and obtain current appropriate evidence for any health question.
-- If using a profile, label symbolic and spiritual associations as Worwood's rather than presenting them as measured material properties.
-- If an oil is disliked or unwelcome, do not override that response with the profile's promised benefits.
-- If memory or trauma claims arise, do not infer that a scent-evoked image verifies an event or that an oil treats the condition.
-- If a blend is for practical use, verify material identity, exposure route, and current requirements instead of repeating the book's drops or preparation instructions.
+- A person may prefer a single familiar flower at a transition even when a rich floral combination seems appropriate to the occasion. That preference changes which fragrance has meaning.
+- A profile can suggest an association. An individual can accept, revise or decline it.
+- The musical discussion entertains a future mathematical account of blending but still relies on experience to judge whether one odor overwhelms another. A metaphor of harmony supplies no fixed ratios. [Lines 2244–2249]
 
 ## Key Takeaways
 1. Intention and ritual can define a meaningful aesthetic brief.

@@ -39,15 +39,15 @@ Claims about smell need observable endpoints, sensible comparisons, and skeptici
 - **Future of smelling**: receptor-based differences and new technologies motivate research, but forecasts are not validated products. Modern biological or commercial claims need current evidence.
 
 ## Worked Example
-In the mixture-identification experiments discussed in chapter 1, participants learn familiar odors separately and then attempt to identify components in progressively more complex mixtures. Even distinctive odors become hard to enumerate as mixture size grows. Collecting sensory information and consciously tracking its parts are distinct abilities. For perfume diagnosis, a missing named note may reflect attentional or mixture-analysis limits; an omission comparison is more informative than declaring its ingredient absent.
+In Laing’s tests, familiar odours become harder to name as a mixture grows. A cue removes much of the naming burden. Is this one target present? Performance still falls off. Perfumers and flavourists improve on novices in smaller mixtures. Replacing single compounds with familiar complex smells such as cheese and chocolate, or choosing components that blend less readily, also leaves a marked limit. The result concerns selecting and tracking components in these tasks. It supplies no upper bound on how many ingredients can contribute to a perceptible whole. [Ch. 1, lines 350–356]
 
 ## Decision Rules & Judgment
 - If two assessors disagree, separate sensitivity, descriptor meaning, exposure history, and preference before averaging the disagreement away.
-- If a component cannot be named, compare a controlled omission or addition before concluding it has no role.
+- A perfumer may recognize the family first and then the distinctive variation within it. This top-down recognition and the ability to construct a new perfume differ from enumerating its ingredients. [Discussion of Grenouille and the Laing Limit, lines 862–863]
 - If a perfume is said to control behavior, identify the measured outcome and alternative explanations before accepting the claim.
 - If a fragrance smells stronger, do not infer that it is more toxic, more concentrated, or more persistent without corresponding evidence.
 - If a scent memory feels exact, retain its subjective importance without presenting it as a chemically exact historical record.
-- If a panel member cannot smell one musk, do not increase the whole product's dose simply to overcome that one observation.
+- Sensitivity to an isolated odorant, recognition of a familiar object and the tracking of components within a mixture can dissociate.
 
 ## Key Takeaways
 1. Specify which olfactory ability or outcome is under discussion.

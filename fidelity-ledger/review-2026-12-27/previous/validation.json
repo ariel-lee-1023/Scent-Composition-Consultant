@@ -1,0 +1,134 @@
+{
+  "errors": [],
+  "warnings": [],
+  "facts": {
+    "skill_root": ".",
+    "discovery_entry": ".agents/skills/scent-composition-consultant",
+    "layout": "published-repo",
+    "license": {
+      "spdx_id": "MIT",
+      "standard_text": true,
+      "copyright_notices": [
+        "Copyright (c) 2026 Ariel Lee"
+      ]
+    },
+    "master_body_tokens": 3604,
+    "master_budget": 4125,
+    "master_capabilities": 6,
+    "master_guideline": 4500,
+    "budget_kind": "advisory",
+    "references": {
+      "reference-burr-perfect-scent.md": {
+        "tokens": 1706,
+        "guideline": 14000,
+        "cap": 14000,
+        "budget_kind": "advisory",
+        "depth": "study",
+        "type": "text",
+        "sections": 3,
+        "budget": 5898
+      },
+      "reference-calkin-jellinek-perfumery.md": {
+        "tokens": 2965,
+        "guideline": 14000,
+        "cap": 14000,
+        "budget_kind": "advisory",
+        "depth": "study",
+        "type": "text",
+        "sections": 20,
+        "budget": 10008
+      },
+      "reference-curtis-williams-introduction.md": {
+        "tokens": 2724,
+        "guideline": 14000,
+        "cap": 14000,
+        "budget_kind": "advisory",
+        "depth": "study",
+        "type": "text",
+        "sections": 16,
+        "budget": 9300
+      },
+      "reference-ellena-alchemy.md": {
+        "tokens": 2028,
+        "guideline": 14000,
+        "cap": 14000,
+        "budget_kind": "advisory",
+        "depth": "study",
+        "type": "text",
+        "sections": 11,
+        "budget": 8275
+      },
+      "reference-ellena-diary.md": {
+        "tokens": 1844,
+        "guideline": 19500,
+        "cap": 19500,
+        "budget_kind": "advisory",
+        "depth": "study",
+        "type": "technical",
+        "sections": 2,
+        "budget": 6848
+      },
+      "reference-gilbert-nose-knows.md": {
+        "tokens": 1791,
+        "guideline": 14000,
+        "cap": 14000,
+        "budget_kind": "advisory",
+        "depth": "study",
+        "type": "text",
+        "sections": 12,
+        "budget": 8496
+      },
+      "reference-herman-subversion.md": {
+        "tokens": 1758,
+        "guideline": 14000,
+        "cap": 14000,
+        "budget_kind": "advisory",
+        "depth": "study",
+        "type": "text",
+        "sections": 3,
+        "budget": 5898
+      },
+      "reference-herz-desire.md": {
+        "tokens": 1626,
+        "guideline": 14000,
+        "cap": 14000,
+        "budget_kind": "advisory",
+        "depth": "study",
+        "type": "text",
+        "sections": 8,
+        "budget": 7543
+      },
+      "reference-pybus-sell-fragrance-chemistry.md": {
+        "tokens": 2842,
+        "guideline": 14000,
+        "cap": 14000,
+        "budget_kind": "advisory",
+        "depth": "study",
+        "type": "text",
+        "sections": 16,
+        "budget": 9300
+      },
+      "reference-turin-secret-scent.md": {
+        "tokens": 2363,
+        "guideline": 14000,
+        "cap": 14000,
+        "budget_kind": "advisory",
+        "depth": "study",
+        "type": "text",
+        "sections": 53,
+        "budget": 14220
+      },
+      "reference-worwood-aromatherapy-soul.md": {
+        "tokens": 1990,
+        "guideline": 14000,
+        "cap": 14000,
+        "budget_kind": "advisory",
+        "depth": "study",
+        "type": "text",
+        "sections": 12,
+        "budget": 8496
+      }
+    },
+    "books": 11
+  }
+}

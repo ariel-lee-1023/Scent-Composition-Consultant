@@ -8,7 +8,7 @@ Relationships among odors make a recognizable, interpretable form. Nature suppli
 ### Chapter V: The Trade
 - **From Know-how to Science**: analysis and copying can teach structure, but collecting ingredients is not the same as shaping a perfume. Removing superfluity brings the relations among materials into focus. Headspace analysis reveals natural complexity without requiring reproduction of every component. [Chapter V, discussion of Roudnitska]
 - **Finding a Pretext**: a place, material, memory, or idea starts a composition; it does not prescribe its formula. Tea can signify one world, flour another. These signs belong to a particular interpretation and audience, not to universally fixed geographical essences.
-- **Olfactory Illusions**: two or more materials can remain individually perceptible while generating an additional impression together. Explore diluted materials on separate blotters, then combine their headspaces and vary relative prominence. A blotter fan discovers a relation; it does not establish a mass formula or prove behavior after liquid blending.
+- **Olfactory illusions.** Two odours can stay distinguishable and still make a third impression. In the blotter exercise the strips fan apart. Moving one farther away weakens its contribution without altering the preparation on either strip. The new image depends on their relation. Such an illustration records a path of invention, with no transferable liquid ratio. [Ch. V, Olfactory Illusions, lines 424–427]
 - **Writing Down a Perfume**: commit an imperfect first formulation, test it, and revise against the intended form. Waiting for a perfect first draft blocks useful work. The composition is perceived as an overlapping whole whose proportions and facets change with evaporation.
 - **Curiosity, creativity, perseverance, doubt, rejection of convention, pleasure**: investigate unfamiliar relations, keep unfinished possibilities, tolerate disappointing drafts, and judge what the arrangement actually expresses. These are working attitudes in service of a specific olfactory idea, not permission to disregard performance constraints.
 
@@ -28,21 +28,19 @@ Relationships among odors make a recognizable, interpretable form. Nature suppli
 - **Time to create, sense, and buy**: development time, wearing time, and retail decision time impose different demands. An immediately compelling opening may help discovery while failing the longer experience. Period-specific statements about maturation or longevity are not universal process specifications.
 
 ### Chapters VIII–XI: Marketing, Production, Industry, Protection
-- **Marketing of Demand**: brief formation and market testing can favor familiar, low-rejection products. Ellena critiques homogenization; the consultant should preserve this critique as a perspective while allowing that a defined mass-market brief can legitimately prioritize acceptance.
-- **Niche Marketing**: selective distribution, explanation, authorship, and distinctiveness change the relationship with the audience. Niche is a commercial and cultural position, not a chemical composition or guaranteed quality level.
+- **Marketing of Demand.** A global launch can begin with an identified public. Investigating its habits and pleasures guides the choice of product and its adaptation to that segment. A market test then has considerable power over which perfume survives. [Marketing of Demand, lines 618–621]
+- **Niche Marketing.** The direction of selection changes. An olfactory invention can precede any division of customers into segments. In this account a perfume offered through more selective channels can find its public without first being adapted through market testing. That difference concerns the route to an audience. It supplies no ranking of the two scents on a strip. [Niche Marketing, lines 630–634]
 - **Bringing the Product to the Market**: concentrate manufacture, dilution, filtration, packaging, and safety are additional stages beyond an appealing sketch. Preserve exact concentration definitions and production records. Historical regulations in this book require replacement with current authoritative checks.
 - **World-market players and protection**: distinguish fragrance creation, manufacturing, branding, and distribution; do not attribute every creative decision to the logo on the bottle. Company lists and intellectual-property discussions are historical context, not current commercial or legal advice.
 
 ## Worked Example
-For *Un Jardin sur le Nil*, a green mango encountered near Aswan supplies a pretext with resinous, citrus, carrot-like, and other facets. Ellena rejects the predictable jasmine-and-spice stereotype of Egypt. The creative task becomes selecting relations that communicate that vivid green-fruit interpretation, rather than adding a mythical mango essential oil or reproducing every molecule in the fruit. This reconstructs his documented decision sequence; it does not provide the commercial formula.
+For *Un Jardin sur le Nil* a fruit picked on a garden island at Aswan gave off an unexpected succession of impressions, among them resin, grapefruit and carrot. Jasmine, orange blossom and spices had already been set aside as familiar Western images of Egypt. Green mango could now stand for the garden. An inventory of imagined smells made that choice usable in composition. Botanical identity alone would have left the shape of the perfume undecided. [Ch. V, Finding a Pretext, lines 417–419]
 
 ## Decision Rules & Judgment
-- If a brief says natural, determine whether it asks for source origin, lifelike recognition, or an unforced aesthetic; those require different solutions.
-- If a blend is crowded, test whether overlapping materials obscure its central image before enlarging the palette.
-- If a note is recognizable only after its name is given, compare blind and labeled impressions before claiming the formula clearly expresses it.
-- If a pyramid is used, attach observations to elapsed time and retain simultaneous contributions from persistent materials.
-- If a client wants a steady fragrance, judge it by coherent continuity rather than imposing dramatic development.
-- If a metaphor cannot guide a material choice or comparison, establish shared sensory references through the communication exercise.
+- The natural object can supply the theme while a relation between other materials supplies its likeness.
+- The presence of a recognizable component is compatible with the emergence of a new figure. An illusion need not extinguish the identity of both contributors.
+- A pyramid orders a description. Materials with different persistence can still be present together at the beginning of wear.
+- The time available to decide at a counter and the time over which a wearer encounters the composition answer different commercial and aesthetic questions.
 
 ## Key Takeaways
 1. A perfume can be an interpretation rather than a replica.

@@ -1,0 +1,90 @@
+{
+  "30": {
+    "unique_lines": 72,
+    "repeated_lines": 1,
+    "input_tokens": 1175,
+    "unresolved": [],
+    "coverage_fraction": 0.004961069386067663,
+    "budget_alert": false
+  },
+  "31": {
+    "unique_lines": 16,
+    "repeated_lines": 1,
+    "input_tokens": 1304,
+    "unresolved": [],
+    "coverage_fraction": 0.007352941176470588,
+    "budget_alert": false
+  },
+  "32": {
+    "unique_lines": 5,
+    "repeated_lines": 4,
+    "input_tokens": 1613,
+    "unresolved": [],
+    "coverage_fraction": 0.006493506493506494,
+    "budget_alert": false
+  },
+  "33": {
+    "unique_lines": 13,
+    "repeated_lines": 2,
+    "input_tokens": 1149,
+    "unresolved": [],
+    "coverage_fraction": 0.012720156555772993,
+    "budget_alert": false
+  },
+  "34": {
+    "unique_lines": 4,
+    "repeated_lines": 1,
+    "input_tokens": 820,
+    "unresolved": [],
+    "coverage_fraction": 0.00398406374501992,
+    "budget_alert": false
+  },
+  "35": {
+    "unique_lines": 5,
+    "repeated_lines": 2,
+    "input_tokens": 816,
+    "unresolved": [],
+    "coverage_fraction": 0.001348435814455232,
+    "budget_alert": false
+  },
+  "36": {
+    "unique_lines": 5,
+    "repeated_lines": 1,
+    "input_tokens": 1071,
+    "unresolved": [],
+    "coverage_fraction": 0.0015202189115232593,
+    "budget_alert": false
+  },
+  "37": {
+    "unique_lines": 59,
+    "repeated_lines": 3,
+    "input_tokens": 904,
+    "unresolved": [],
+    "coverage_fraction": 0.007096463796006735,
+    "budget_alert": false
+  },
+  "38": {
+    "unique_lines": 67,
+    "repeated_lines": 6,
+    "input_tokens": 1080,
+    "unresolved": [],
+    "coverage_fraction": 0.005489103719482222,
+    "budget_alert": false
+  },
+  "39": {
+    "unique_lines": 5,
+    "repeated_lines": 1,
+    "input_tokens": 1130,
+    "unresolved": [],
+    "coverage_fraction": 0.0228310502283105,
+    "budget_alert": false
+  },
+  "310": {
+    "unique_lines": 26,
+    "repeated_lines": 0,
+    "input_tokens": 1025,
+    "unresolved": [],
+    "coverage_fraction": 0.0047272727272727275,
+    "budget_alert": false
+  }
+}

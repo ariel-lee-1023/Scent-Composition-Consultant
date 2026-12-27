@@ -13,13 +13,13 @@ A commercial fragrance emerges from repeated negotiation among a perfumer, evalu
 
 ### The Paris development: Un Jardin sur le Nil
 - **Pretext and palette**: green mango becomes an organizing image, interpreted through resinous, citrus, vegetal, fruity, and woody possibilities. Materials behave in combination: a hoped-for facet can instead read as mushroom or apricot.
-- **Essais**: alternate sketches make competing directions smellable. Ellena presents more than one possibility to keep a real dialogue open. The consultant can offer a small number of distinct trials without pretending one has already been smelled and selected.
+- **Essais.** A single finished version gives the recipient little scope beyond assent or refusal. Parallel sketches let someone accept the mango idea while preferring one setting for it. The distinction between a woody setting and a lotus one leaves the subject of the fragrance open to discussion. [Paris, Aswan sketches, lines 1780–1815 of the supplied text]
 - **Feedback as observation**: comments such as more grapefruit or too much magnolia must be translated into a change and tested against the whole. An evaluator's descriptor is useful evidence about the perceived result, not definitive identification of a constituent.
 - **House continuity**: the Hermès case connects a distinctive creative approach with an institutional identity. Use that historical account when discussing this project; do not assume it defines every later Hermès release or every perfumer employed by the house.
 
 ### The New York development: Lovely
 - **Personal reference**: Parker's layered, musky personal scent provides concrete olfactory evidence beyond a celebrity image. The initially desired dark or dirty direction enters negotiation with a commercial product's intended audience and presentation.
-- **Mods**: serial modifications allow perfumers and evaluators to respond to comments. Laurent Le Guernec and Clément Gavarry participate in the IFF development following an earlier stage involving Dominique Ropion. [New York development narrative] Preserve collaboration rather than collapsing the project into a brand-only attribution.
+- **Mods and selection.** After the December meeting the submissions kept changing for four months. At IFF, Dominique Ropion handed the work to Laurent Le Guernec and Clément Gavarry as other commitments intervened. A change of perfumer need not signal a rejected smell. The converse matters too. Praise from the people in the room could coexist with a poor panel response. Two evaluators retained by Walsh smelled submissions without attending the meetings. [New York, December meeting and subsequent revisions, lines 2228–2300]
 - **Prototype versus final product**: the chosen route reflects a series of selections. A private taste, an early trial, and the eventual retail fragrance are not interchangeable reference samples.
 - **Do not overread archetypes**: this celebrity project involves real olfactory attention; an in-house perfumer's project also has commercial constraints. Neither “celebrity” nor “artistic” determines the quality or independence of every decision.
 
@@ -35,14 +35,12 @@ A commercial fragrance emerges from repeated negotiation among a perfumer, evalu
 - Development history provides examples of judgment under constraints. It cannot supply a proprietary formula or reliably predict a new project's demand.
 
 ## Worked Example
-In the green-mango development case, Ellena tries materials and finds effects different from the intended ones: a resinous expectation reads as mushroom, and a fruity attempt goes toward apricot. Ellena revises and presents distinct mango-related essais, including woody and lotus directions. Evaluators react to differences, keeping the next decision concrete. The lesson is to state a hypothesis, smell what the trial actually does, and provide alternatives whose differences can be discussed; the narrative supplies no reproducible full formula.
+Opoponax promised the resinous side of an unripe mango. In the mixture it suggested mushrooms. The attempt to get a fruity effect with β-ionone went toward apricot. Substituting an extract changed the result. Now a woody evocation of Aswan and a lotus sketch offered two ways of carrying the mango forward. An unsuccessful material choice and an unsuccessful theme would have called for very different revisions. [Paris, green mango trials, lines 1761–1815]
 
 ## Decision Rules & Judgment
-- If feedback says more luxurious, obtain a sensory comparison and define whether it concerns texture, strength, familiarity, packaging, or price positioning.
-- If the brief contains incompatible goals, prioritize them before another undirected round of mods.
-- If a trial departs from the intended material image, evaluate the actual effect and revise; the ingredient's textbook description does not overrule the mixture.
-- If a house code is invoked, distinguish continuity to preserve from a convention the new product may deliberately alter.
-- If asked to copy a famous fragrance, provide an attributed structural interpretation or original study sketch, not an invented authentic formula.
+- A verbal reaction to the latest submission identifies a perceived effect. The effect of a named ingredient depends on its partners in that submission.
+- A perfumer leaving a project, a trial falling behind in a panel test and a brand choosing a different direction are distinct events. Only the second supplies evidence about that panel’s response.
+- The point at which the fragrance reached the market establishes which version won approval. A later account of its inspiration cannot establish the ingredients in that version.
 
 ## Key Takeaways
 1. Useful briefs make choices and evaluation criteria explicit.

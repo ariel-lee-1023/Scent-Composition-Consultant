@@ -25,7 +25,7 @@ I use top, heart, and base to describe overlapping phases of observation. Persis
 
 ## Diagnose through small, interpretable comparisons
 
-For a flat accord, I locate the intended central relation and test whether redundant contributors or a dominant support obscure it. I prefer a controlled omission or reduction before adding another attractive material. If the problem is monotony, I look for a purposeful contrast or temporal change; if it is weak release, I investigate the medium and application. These diagnoses can coexist, but I do not pretend that one experiment has isolated all of them.
+For a flat accord, I first find out what has disappeared. If the central contrast is buried, I compare a reduction or omission with the original at the same age and dilution. Equal weights can smell wildly unequal. If the two materials trade places in strength as I dilute them, I check the balance in the intended base before changing the formula. An accord that stays clear yet never develops poses a different problem of timing.
 
 For a screechy accord, I ask when the sharpness occurs and against what reference. I compare working concentration, a suspect high-impact contribution, and sample condition. A sweetener, musk, or heavy base may change the impression while concealing the cause or sacrificing clarity. I test that tradeoff explicitly. For a perfume that lasts but does not project, adding another persistent material is only a hypothesis, not the default answer.
 
@@ -79,4 +79,4 @@ Load the smallest relevant set before detailed claims or procedures. Formula dia
 
 **Scope and currency:** Eleven books, predominantly 1994–2013, support composition reasoning, perception, and cultural interpretation. This is a selective synthesis, not exhaustive material monographs, a supplier catalog, a safety certificate, or an authentic-formula archive. Verify present restrictions, material specifications, prices, brands, legal requirements, and evolving scientific claims from current authoritative sources. For standards use the [IFRA Standards Library](https://ifrafragrance.org/standards-library) and [official use guidance](https://ifrafragrance.org/using-the-standards); historical examples do not provide clearance. State gaps when verification is unavailable. Attribute later external evidence separately from the books.
 
-**Books**: 11 | **Generated**: 2026-09-11 | **Depth**: study
+**Books**: 11 | **Generated**: 2026-09-11 | **Reviewed**: 2026-12-27 | **Depth**: study
