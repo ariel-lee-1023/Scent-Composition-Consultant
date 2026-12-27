@@ -9,8 +9,8 @@
         "30p"
       ],
       "reference": "references/reference-burr-perfect-scent.md",
-      "sha256": "389976c2d2ec8293a5b776b4d72ecbf26949d1d1e4a5c9d8147ed7112419da07",
-      "whole_tokens": 2696
+      "sha256": "f701fb6d74c717975eff8af8ce58067b298a621d4c2e3a3a17667237308649a9",
+      "whole_tokens": 2826
     },
     {
       "item": 2,
@@ -50,8 +50,8 @@
         "34p"
       ],
       "reference": "references/reference-ellena-diary.md",
-      "sha256": "f63c5f53e835d05f6b36ac0d146c1e56b51d937f602aeb11c61947c09a0e2e9d",
-      "whole_tokens": 2998
+      "sha256": "cc6de655b4b5358b8b8ed6c5847af88c1d078a00d64d122a7090438f57a4b1f5",
+      "whole_tokens": 3124
     },
     {
       "item": 6,
@@ -90,8 +90,8 @@
         "38p"
       ],
       "reference": "references/reference-pybus-sell-fragrance-chemistry.md",
-      "sha256": "65dec811551eda8e7a06a0b4f41461aca1b4c12725f133645bb1055e0d176009",
-      "whole_tokens": 4825
+      "sha256": "96bc5dc8138e5ccaddba457d31d034b6e3dba03b11867476e4581682997ea4e9",
+      "whole_tokens": 5023
     },
     {
       "item": 10,

@@ -29,6 +29,10 @@ Soap adds its own fatty background and a color constraint. In the example a stro
 
 Evaluate odor character and intensity separately, then inspect appearance for color, separation, precipitation and viscosity. Use the corresponding unperfumed product to see what the base itself does. The compact table leaves those control results out. A test in a warm solution, on a pad after propellant loss or directly from the package addresses a different stage of use (ch. 9, pp. 171–173).
 
+In this study the refrigerated sample of each perfumed version, held near 0 °C, supplies the A1 odor reference. The unperfumed base answers another question. If it discolors too, the change cannot be attributed to perfume alone. The light cabinet can also warm up, and a color that appears early may bleach out before the final inspection. An unchanged endpoint leaves both the intervening history and any separate effect of heat uncertain. (Pp. 171–172.)
+
+For odor, C indicates an acceptable change in character. Intensity 3 means a loss of impact that is still acceptable, while 4 is too weak. Thus C3 meets this odor criterion and C4 fails it even if both samples look unchanged. The scale supplies no exchange rate between an improvement in character and a loss of strength. (Table 9.2.)
+
 In Table 9.2 the first soap receives D for appearance after the hot exposure and again after ultraviolet exposure. The second gets B and A/B in those columns. The first antiperspirant also incurs a D for appearance at 37 °C, while the second remains at A. Dashes in other columns give no result. A later choice between remaining candidates can take cost and liking into account. None of these results survives an arbitrary change of production base by assumption.
 
 A boundary in the table matters. The prose counts physical grade C as a failure, while the table key calls it acceptable. A C for physical appearance has no unambiguous disposition without a clarified specification. The letter in an odor score belongs to a separate scale. The unambiguous D comparisons above do not depend on choosing between the conflicting definitions.

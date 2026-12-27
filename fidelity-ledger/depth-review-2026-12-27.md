@@ -14,15 +14,15 @@ The English text and matching scans preserve different details. Table arithmetic
 
 | Work | Windows | Estimated text read | Advisory 4× review level |
 |---|---:|---:|---:|
-| 1 | 41 | 6,346 | 33,984 |
+| 1 | 42 | 6,708 | 33,984 |
 | 2 | 79 | 14,672 | 53,996 |
 | 3 | 72 | 11,875 | 49,888 |
 | 4 | 50 | 8,274 | 33,096 |
-| 5 | 69 | 7,545 | 21,684 |
+| 5 | 73 | 8,701 | 21,684 |
 | 6 | 57 | 8,351 | 33,984 |
 | 7 | 69 | 8,958 | 23,592 |
 | 8 | 35 | 5,700 | 30,168 |
-| 9 | 57 | 8,480 | 49,888 |
+| 9 | 59 | 9,397 | 49,888 |
 | 10 | 60 | 8,861 | 56,880 |
 | 11 | 63 | 7,007 | 33,984 |
 
@@ -45,15 +45,15 @@ The two original briefs were recognizable, but the successor, its unchanged form
 
 **What the source supports in the revised reference**
 
-Restored the actual selection against expectation, separate tests of sillage and persistence, the changing sample, the tactile comparison and perfume decision on Liquid Satin, supplier economics, missing retail coverage and a reopened commission. A carrot extract can contribute something different in an accord from what it suggests alone. An opening fault can originate in the carrier.
+Restored the actual selection against expectation, separate tests of sillage and persistence, the changing sample, the tactile comparison and perfume decision on Liquid Satin, supplier economics, missing retail coverage and a reopened commission. A carrot extract can contribute something different in an accord from what it suggests alone. An opening fault can originate in the carrier. The green mango discussion leaves open whether the house rejected an impression or excluded a material. Each reading calls for different evidence.
 
 **Passages checked**
 
-Picador PDF 13, 46, 64, 75, 106, 129, 154, 173, 185, 198–200, 214, 232, 263, 266, 298–299, 301–302, 305, 309–310, 317, 319. Chapter 6 numeral checked visually on PDF 169. PDF 75 and 212–213. Compare Ellena’s separate accounts in Alchemy PDF 45 and Diary PDF 158.
+Picador PDF 13, 46, 64, 75, 106, 129, 154, 173, 185, 198–200, 214, 232, 263, 266, 298–299, 301–302, 305, 309–310, 317, 319. Chapter 6 numeral checked visually on PDF 169. See also PDF 212–213. Compare Ellena’s separate accounts in Alchemy PDF 45 and Diary PDF 158. Chapter 5, p. 100 (PDF 130) for the difference between the objection and the perfumer’s interpretation.
 
 **Limit**
 
-Development reporting. Tests describe these historical projects only. Names and ambiguous OCR do not establish a proprietary recipe or universal maceration schedule. The name of the substitute comes from Burr. A carrot association in Ellena’s own descriptions and the materials in the separate mango sketch are distinct evidence.
+Development reporting. Tests describe these historical projects only. Names and ambiguous OCR do not establish a proprietary recipe or universal maceration schedule. The name of the substitute comes from Burr. A carrot association in Ellena’s own descriptions and the materials in the separate mango sketch are distinct evidence. The reported exchange cannot verify a finished formula or permission to use a constituent.
 
 ## 2. Robert R. Calkin and J. Stephan Jellinek — Perfumery: Practice and Principles (1994)
 
@@ -164,11 +164,11 @@ Selected pairs conveyed the idea of signs but lost a number of complete entries,
 
 **What the source supports in the revised reference**
 
-All 22 named sketches now have a place, including the uncertain lime-blossom application. Dated work distinguishes parallel drafts, involuntary recognition, context, changes of partner, edits to a raw material and delays in judgment. A campaign image and a scent reference justify different choices of flower. The fifth trial still leaves the perfume to be made.
+All 22 named sketches now have a place, including the uncertain lime-blossom application. Dated work distinguishes parallel drafts, involuntary recognition, context, changes of partner, edits to a raw material and delays in judgment. A campaign image and a scent reference justify different choices of flower. The fifth trial still leaves the perfume to be made. The mint trial reached its appearance goal at a sensory cost. An admired accord found a possible use elsewhere while the cologne went on hold.
 
 **Passages checked**
 
-PDF 13, 30, 44, 50, 63, 70–71, 83, 87, 91, 104, 110, 117, 119, 127–128, 132, 139 and 143–165. Apple series 145, gardenia 152, lily 156, lime 157, olive 159, pineapple and pistachio 161–162. Sweet peas, 8 and 14 April 2010, PDF 78 and 81–82. Mango, PDF 158.
+PDF 13, 30, 44, 50, 63, 70–71, 83, 87, 91, 104, 110, 117, 119, 127–128, 132, 139 and 143–165. Apple series 145, gardenia 152, lily 156, lime 157, olive 159, pineapple and pistachio 161–162. Sweet peas, 8 and 14 April 2010, PDF 78 and 81–82. Mango, PDF 158. Mint entries, 8 and 22 February and 22 March 2010, PDF 50, 58 and 70.
 
 **Limit**
 
@@ -280,11 +280,11 @@ A generic project narrative skipped the two selection stages, the per-base resul
 
 **What the source supports in the revised reference**
 
-Restored the consumer overlay, the material screen, the soap and aerosol controls, distinction between color and odor outcomes, mixture and package equations, analytical losses and scope of a new prediction. The carrier changes relative headspace composition. A uniform scaling of the whole would not explain the pattern in the cologne.
+Restored the consumer overlay, the material screen, the soap and aerosol controls, distinction between color and odor outcomes, mixture and package equations, analytical losses and scope of a new prediction. The carrier changes relative headspace composition. A uniform scaling of the whole would not explain the pattern in the cologne. The unperfumed control and the refrigerated A1 reference answer different questions. C3 and C4 on the odor scale can be distinguished even though physical grade C remains ambiguous.
 
 **Passages checked**
 
-PDF 20, 38, 62–63, 128, 149, 154, 157, 160–164, 173–176, 190–192, 203, 211–213, 218–219, 232–233, 243, 250, 265–266 and 275–276. Table 9.2 on print p. 172 and equations 3–4 on p. 192 visually checked. PDF 214–215, figs. 11.1–11.2.
+PDF 20, 38, 62–63, 128, 149, 154, 157, 160–164, 173–176, 190–192, 203, 211–213, 218–219, 232–233, 243, 250, 265–266 and 275–276. Table 9.2 on print p. 172 and equations 3–4 on p. 192 visually checked. PDF 214–215, figs. 11.1–11.2. Printed pp. 171–172, PDF 190–191, for the light cabinet, refrigerated reference and odor grades.
 
 **Limit**
 

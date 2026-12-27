@@ -185,6 +185,8 @@ For each of the eleven books, the December review checked a contrast that change
 
 The [second review](fidelity-ledger/depth-review-2026-12-27.md) gives a question, a map of the work, decisive passages and limits for every title. The [updated allocation](fidelity-ledger/depth-allocation-2026-12-27.md) compares both versions. The [first review](fidelity-ledger/source-review-2026-12-27.md) and [earlier figures](fidelity-ledger/allocation-2026-12-27.md) remain available.
 
+Two common requests need clarification. In the [green mango account](references/reference-burr-perfect-scent.md), a disliked association and a prohibited ingredient require different evidence. In the [Eve trials](references/reference-pybus-sell-fragrance-chemistry.md), a refrigerated perfume sample and an unperfumed base answer different questions about what changed.
+
 ## Limits
 
 ### Scope and limitations

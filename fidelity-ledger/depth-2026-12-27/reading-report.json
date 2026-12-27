@@ -1,10 +1,10 @@
 {
   "30p": {
-    "unique_lines": 34,
+    "unique_lines": 35,
     "repeated_lines": 7,
-    "input_tokens": 6346,
+    "input_tokens": 6708,
     "unresolved": [],
-    "coverage_fraction": 0.096045197740113,
+    "coverage_fraction": 0.09887005649717515,
     "budget_alert": false
   },
   "31": {
@@ -40,11 +40,11 @@
     "budget_alert": false
   },
   "34p": {
-    "unique_lines": 51,
-    "repeated_lines": 18,
-    "input_tokens": 7545,
+    "unique_lines": 52,
+    "repeated_lines": 21,
+    "input_tokens": 8701,
     "unresolved": [],
-    "coverage_fraction": 0.3072289156626506,
+    "coverage_fraction": 0.3132530120481928,
     "budget_alert": false
   },
   "35p": {
@@ -73,8 +73,8 @@
   },
   "38p": {
     "unique_lines": 41,
-    "repeated_lines": 16,
-    "input_tokens": 8480,
+    "repeated_lines": 18,
+    "input_tokens": 9397,
     "unresolved": [],
     "coverage_fraction": 0.13804713804713806,
     "budget_alert": false

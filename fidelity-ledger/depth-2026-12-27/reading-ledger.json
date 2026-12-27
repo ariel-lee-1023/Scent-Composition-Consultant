@@ -860,6 +860,24 @@
       "resolution": "See review item 1 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
     },
     {
+      "source": "30p",
+      "start": 130,
+      "end": 130,
+      "tokens": 362,
+      "question": "Was a material expressly excluded or its impression rejected?",
+      "reason": "Coverage review",
+      "window": [
+        130,
+        130
+      ],
+      "offset": [
+        260,
+        1710
+      ],
+      "sha256": "feee9ce5483ac82a1d35de712ca599b7d41fc31530fed7c7f1a30155a1f31fc2",
+      "resolution": "See review item 1 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
       "source": "31",
       "start": 223,
       "end": 223,
@@ -5720,6 +5738,78 @@
       "resolution": "See review item 5 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
     },
     {
+      "source": "34p",
+      "start": 50,
+      "end": 50,
+      "tokens": 322,
+      "question": "How did a change in appearance affect the mint impression?",
+      "reason": "Coverage review",
+      "window": [
+        50,
+        50
+      ],
+      "offset": [
+        0,
+        1290
+      ],
+      "sha256": "166e4f246437e9368892ea26192b409e6417c0f5f714e12d8b7a4968c0a4a08b",
+      "resolution": "See review item 5 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "34p",
+      "start": 58,
+      "end": 58,
+      "tokens": 337,
+      "question": "Which medium could use the darker accord?",
+      "reason": "Coverage review",
+      "window": [
+        58,
+        58
+      ],
+      "offset": [
+        0,
+        1350
+      ],
+      "sha256": "1eaa20ddd107191b831216b00c04bc3eb977d17070456d6ff752fd704f97742e",
+      "resolution": "See review item 5 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "34p",
+      "start": 70,
+      "end": 70,
+      "tokens": 287,
+      "question": "Was the cologne kept after the trial?",
+      "reason": "Coverage review",
+      "window": [
+        70,
+        70
+      ],
+      "offset": [
+        0,
+        1150
+      ],
+      "sha256": "a3f8a8b9d6d1e373f5e01cc2e2cf022024b289b44cd3f413e0753f1a124ad01b",
+      "resolution": "See review item 5 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "34p",
+      "start": 50,
+      "end": 50,
+      "tokens": 210,
+      "question": "What aspect was Ellena unwilling to change, and what effect emerged?",
+      "reason": "Coverage review",
+      "window": [
+        50,
+        50
+      ],
+      "offset": [
+        927,
+        1767
+      ],
+      "sha256": "8b256048aef3d84cd4d9ed229ac7cc8608b0654c2b9e7820d65ce9118323f8ef",
+      "resolution": "See review item 5 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
       "source": "35p",
       "start": 33,
       "end": 33,
@@ -9641,6 +9731,42 @@
       "question": "Which label names the physical result separately from odor?",
       "reason": "Independent review against a possible new consulting question",
       "sha256": "3127488bb5ed927402271a5ffe9d8f6f9dfc97ac6758793adfdd14087a7c6adc",
+      "resolution": "See review item 9 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "38p",
+      "start": 190,
+      "end": 190,
+      "tokens": 425,
+      "question": "What is A1 compared with, and is an unchanged endpoint decisive?",
+      "reason": "Coverage review",
+      "window": [
+        190,
+        190
+      ],
+      "offset": [
+        774,
+        2474
+      ],
+      "sha256": "1b9683986910b527cecd9d3caa16b62e6a0d3f6ae22771924731f70f03fee597",
+      "resolution": "See review item 9 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "38p",
+      "start": 191,
+      "end": 191,
+      "tokens": 492,
+      "question": "How does the key grade odour separately from appearance?",
+      "reason": "Coverage review",
+      "window": [
+        191,
+        191
+      ],
+      "offset": [
+        0,
+        1968
+      ],
+      "sha256": "ab3e75c31b4d693b2eaaf48340cae47cb0c6acb30edc3c1ceb9e6b143fd669d7",
       "resolution": "See review item 9 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
     },
     {

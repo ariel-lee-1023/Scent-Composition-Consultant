@@ -19,7 +19,7 @@
     "budget_kind": "advisory",
     "references": {
       "reference-burr-perfect-scent.md": {
-        "tokens": 2696,
+        "tokens": 2826,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",
@@ -59,7 +59,7 @@
         "budget": 8275
       },
       "reference-ellena-diary.md": {
-        "tokens": 2998,
+        "tokens": 3124,
         "guideline": 19500,
         "cap": 19500,
         "budget_kind": "advisory",
@@ -99,7 +99,7 @@
         "budget": 7543
       },
       "reference-pybus-sell-fragrance-chemistry.md": {
-        "tokens": 4825,
+        "tokens": 5023,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",

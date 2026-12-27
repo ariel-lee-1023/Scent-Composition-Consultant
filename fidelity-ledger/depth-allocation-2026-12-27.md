@@ -4,7 +4,7 @@ The [work-by-work review](depth-review-2026-12-27.md) documents the questions, e
 
 The [core](../SKILL.md) costs about 3,736 tokens, including 2,609 before the loading guide after front matter and 994 from the guide onward. The shared brief separates the intended effect, what the nose can discriminate and what still requires a trial. Formulation comparisons stay with their sources.
 
-The 11 files together changed from 21,528 to 36,700 body tokens and from 23,342 to 38,668 whole-file tokens. A consultation loads the selected files only. Against the whole-file comparison, 11 fall below, 0 within and 0 above. 0 require a separate assessment.
+The 11 files together changed from 21,528 to 37,155 body tokens and from 23,342 to 39,122 whole-file tokens. A consultation loads the selected files only. Against the whole-file comparison, 11 fall below, 0 within and 0 above.
 
 ## Two different comparisons
 
@@ -14,15 +14,15 @@ The Books-to-Skill-Refs comparison uses the table of contents. The estimate adds
 
 | File | Sections | Earlier body range | Body before → now | Whole before → now | Whole-file band | Position |
 |---|---:|---:|---:|---:|---:|---|
-| [burr-perfect-scent](../references/reference-burr-perfect-scent.md) | 12 | 1,250–2,100 | 1,532 → 2,481 | 1,715 → 2,696 | 7,647–9,346 | below |
+| [burr-perfect-scent](../references/reference-burr-perfect-scent.md) | 12 | 1,250–2,100 | 1,532 → 2,612 | 1,715 → 2,826 | 7,647–9,346 | below |
 | [calkin-jellinek-perfumery](../references/reference-calkin-jellinek-perfumery.md) | 20 | 2,500–3,500 | 2,959 → 5,018 | 3,142 → 5,236 | 12,149–14,849 | below |
 | [curtis-williams-introduction](../references/reference-curtis-williams-introduction.md) | 16 | 2,400–3,400 | 2,726 → 4,850 | 2,876 → 5,049 | 11,225–13,720 | below |
 | [ellena-alchemy](../references/reference-ellena-alchemy.md) | 11 | 1,550–2,450 | 1,898 → 3,140 | 2,025 → 3,267 | 7,447–9,102 | below |
-| [ellena-diary](../references/reference-ellena-diary.md) | 2 | 1,450–2,200 | 1,669 → 2,845 | 1,822 → 2,998 | 4,879–5,963 | below |
+| [ellena-diary](../references/reference-ellena-diary.md) | 2 | 1,450–2,200 | 1,669 → 2,971 | 1,822 → 3,124 | 4,879–5,963 | below |
 | [gilbert-nose-knows](../references/reference-gilbert-nose-knows.md) | 12 | 1,400–2,200 | 1,681 → 2,886 | 1,846 → 3,051 | 7,647–9,346 | below |
 | [herman-subversion](../references/reference-herman-subversion.md) | 3 | 1,450–2,250 | 1,590 → 2,338 | 1,734 → 2,482 | 5,308–6,488 | below |
 | [herz-desire](../references/reference-herz-desire.md) | 8 | 1,250–1,900 | 1,333 → 2,452 | 1,473 → 2,592 | 6,788–8,297 | below |
-| [pybus-sell-fragrance-chemistry](../references/reference-pybus-sell-fragrance-chemistry.md) | 16 | 2,200–3,400 | 2,748 → 4,621 | 2,932 → 4,825 | 11,225–13,720 | below |
+| [pybus-sell-fragrance-chemistry](../references/reference-pybus-sell-fragrance-chemistry.md) | 16 | 2,200–3,400 | 2,748 → 4,819 | 2,932 → 5,023 | 11,225–13,720 | below |
 | [turin-secret-scent](../references/reference-turin-secret-scent.md) | 53 | 1,700–2,550 | 2,131 → 3,488 | 2,325 → 3,686 | 12,798–15,642 | below |
 | [worwood-aromatherapy-soul](../references/reference-worwood-aromatherapy-soul.md) | 12 | 1,150–1,900 | 1,261 → 2,581 | 1,452 → 2,786 | 7,647–9,346 | below |
 
@@ -36,7 +36,7 @@ Study depth, text. Body above the earlier range. Numbered chapter openings in th
 
 The original 3-section comparison was 5,308–6,488. The revised count uses 12 sections.
 
-Restored the actual selection against expectation, separate tests of sillage and persistence, the changing sample, the tactile comparison and perfume decision on Liquid Satin, supplier economics, missing retail coverage and a reopened commission. A carrot extract can contribute something different in an accord from what it suggests alone. An opening fault can originate in the carrier. Development reporting. Tests describe these historical projects only. Names and ambiguous OCR do not establish a proprietary recipe or universal maceration schedule. The name of the substitute comes from Burr. A carrot association in Ellena’s own descriptions and the materials in the separate mango sketch are distinct evidence.
+Restored the actual selection against expectation, separate tests of sillage and persistence, the changing sample, the tactile comparison and perfume decision on Liquid Satin, supplier economics, missing retail coverage and a reopened commission. A carrot extract can contribute something different in an accord from what it suggests alone. An opening fault can originate in the carrier. The green mango discussion leaves open whether the house rejected an impression or excluded a material. Each reading calls for different evidence. Development reporting. Tests describe these historical projects only. Names and ambiguous OCR do not establish a proprietary recipe or universal maceration schedule. The name of the substitute comes from Burr. A carrot association in Ellena’s own descriptions and the materials in the separate mango sketch are distinct evidence. The reported exchange cannot verify a finished formula or permission to use a constituent.
 
 ### calkin-jellinek-perfumery
 
@@ -60,7 +60,7 @@ Restored the two measurements, a branching memory association, comparable trial 
 
 Study depth, text. Body above the earlier range. The count follows the source contents recorded in the library.
 
-All 22 named sketches now have a place, including the uncertain lime-blossom application. Dated work distinguishes parallel drafts, involuntary recognition, context, changes of partner, edits to a raw material and delays in judgment. A campaign image and a scent reference justify different choices of flower. The fifth trial still leaves the perfume to be made. The two parts have unlike granularity. Sketch names are represented, not all possible variants or every date. Historical trade labels and the problematic solvent and C-16 descriptions cannot support handling advice.
+All 22 named sketches now have a place, including the uncertain lime-blossom application. Dated work distinguishes parallel drafts, involuntary recognition, context, changes of partner, edits to a raw material and delays in judgment. A campaign image and a scent reference justify different choices of flower. The fifth trial still leaves the perfume to be made. The mint trial reached its appearance goal at a sensory cost. An admired accord found a possible use elsewhere while the cologne went on hold. The two parts have unlike granularity. Sketch names are represented, not all possible variants or every date. Historical trade labels and the problematic solvent and C-16 descriptions cannot support handling advice.
 
 ### gilbert-nose-knows
 
@@ -84,7 +84,7 @@ Separated affective return from vividness and accuracy, context reinstatement fr
 
 Study depth, technical. Body above the earlier range. The count follows the source contents recorded in the library.
 
-Restored the consumer overlay, the material screen, the soap and aerosol controls, distinction between color and odor outcomes, mixture and package equations, analytical losses and scope of a new prediction. The carrier changes relative headspace composition. A uniform scaling of the whole would not explain the pattern in the cologne. The table and prose conflict on physical C. No resolution has been invented. Retained product reasoning rather than process recipes, period toxicology thresholds or a forecast of launch success.
+Restored the consumer overlay, the material screen, the soap and aerosol controls, distinction between color and odor outcomes, mixture and package equations, analytical losses and scope of a new prediction. The carrier changes relative headspace composition. A uniform scaling of the whole would not explain the pattern in the cologne. The unperfumed control and the refrigerated A1 reference answer different questions. C3 and C4 on the odor scale can be distinguished even though physical grade C remains ambiguous. The table and prose conflict on physical C. No resolution has been invented. Retained product reasoning rather than process recipes, period toxicology thresholds or a forecast of launch success.
 
 ### turin-secret-scent
 

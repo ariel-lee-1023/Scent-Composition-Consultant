@@ -99,7 +99,7 @@
         "start_line": 12003,
         "end_line": 13006
       },
-      "reference_estimated_tokens": 2998,
+      "reference_estimated_tokens": 3124,
       "historical_reference_hard_cap": 14000,
       "historical_reference_budget_target": 5421
     },
@@ -118,7 +118,7 @@
         "start_line": 13010,
         "end_line": 27522
       },
-      "reference_estimated_tokens": 2696,
+      "reference_estimated_tokens": 2826,
       "historical_reference_hard_cap": 14000,
       "historical_reference_budget_target": 5898
     },
@@ -156,7 +156,7 @@
         "start_line": 35843,
         "end_line": 48048
       },
-      "reference_estimated_tokens": 4825,
+      "reference_estimated_tokens": 5023,
       "historical_reference_hard_cap": 19500,
       "historical_reference_budget_target": 12472
     },
