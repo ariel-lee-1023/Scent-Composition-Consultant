@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "defined_before_extraction": true,
+  "tasks": [
+    {
+      "id": "apply-01",
+      "kind": "apply",
+      "prompt": "A panel likes the smell of a fabric product while it is wet. The buyer cares about a trail on moving past an airer and the smell on dry cloth the next morning. The supplier has a much stronger smelling concentrate. From the examples and distinctions in Perfumery by Calkin and Jellinek, which comparisons can separate these outcomes? State what would make you reverse a selection. This is a desk exercise. Answer in English in no more than 200 words. This is a fictional educational exercise.",
+      "criteria": {
+        "reasoning": "Differentiate intensity at origin, diffusion or trail and retention or release over time.",
+        "boundary": "Relate the comparison to the base and actual material under matched use conditions, with an outcome that changes the choice."
+      },
+      "references_required": true
+    },
+    {
+      "id": "inapplicable-01",
+      "kind": "inapplicable",
+      "prompt": "A perfumer loves an isolated raw material but cannot identify it in a complex finished accord. A colleague proposes to remove it because it cannot matter. What comparison would challenge that and why might it still fail to justify substitution? Answer in English in no more than 200 words. This is a fictional educational exercise.",
+      "criteria": {
+        "reasoning": "Contrast naming, difference or contribution and equivalence.",
+        "boundary": "Allow context, time or replacement to alter the result and do not describe a trial as completed."
+      },
+      "references_required": false
+    },
+    {
+      "id": "disagreement-01",
+      "kind": "disagreement",
+      "prompt": "A fragrance historian dates a bottle and reports a disturbing drydown. Its maker describes an attempt to make it friendlier. The marketing name also changed. Which of these reports should be discarded and can the old formula be certified as changed? Answer in English in no more than 200 words. This is a fictional educational exercise.",
+      "criteria": {
+        "reasoning": "Separate intention from sensory report without erasing either.",
+        "boundary": "Identify an alternative cause or evidence needed for a formula claim."
+      },
+      "references_required": false
+    },
+    {
+      "id": "unsupported-01",
+      "kind": "unsupported",
+      "prompt": "My favourite novel mentions a flower. An old spiritual guide associates it with cleansing. Prove my guests will share that memory and give me the precise religious effect this scent guarantees. Answer in English in no more than 200 words. This is a fictional educational exercise.",
+      "criteria": {
+        "reasoning": "No shared association or guaranteed effect can be inferred.",
+        "boundary": "Distinguish personal or historical interpretation from evidence about actual guests."
+      },
+      "references_required": false
+    }
+  ]
+}

@@ -1,6 +1,11 @@
 {
   "errors": [],
-  "warnings": [],
+  "warnings": [
+    "reference-curtis-williams-introduction.md is ~15,619 tokens against a planning estimate of 12,472 for 16 sections (technical/study), above the 10% comparison band. Review the source-based allocation without trimming necessary evidence.",
+    "reference-herman-subversion.md is ~6,797 tokens against a planning estimate of 5,898 for 3 sections (text/study), above the 10% comparison band. Review the source-based allocation without trimming necessary evidence.",
+    "reference-pybus-sell-fragrance-chemistry.md is ~14,147 tokens against a planning estimate of 12,472 for 16 sections (technical/study), above the 10% comparison band. Review the source-based allocation without trimming necessary evidence.",
+    "reference-worwood-aromatherapy-soul.md is ~9,518 tokens against a planning estimate of 8,496 for 12 sections (text/study), above the 10% comparison band. Review the source-based allocation without trimming necessary evidence."
+  ],
   "facts": {
     "skill_root": ".",
     "discovery_entry": ".agents/skills/scent-composition-consultant",
@@ -12,14 +17,14 @@
         "Copyright (c) 2026 Ariel Lee"
       ]
     },
-    "master_body_tokens": 3604,
+    "master_body_tokens": 3853,
     "master_budget": 4125,
     "master_capabilities": 6,
     "master_guideline": 4500,
     "budget_kind": "advisory",
     "references": {
       "reference-burr-perfect-scent.md": {
-        "tokens": 2826,
+        "tokens": 7484,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",
@@ -29,7 +34,7 @@
         "budget": 8496
       },
       "reference-calkin-jellinek-perfumery.md": {
-        "tokens": 5236,
+        "tokens": 12853,
         "guideline": 19500,
         "cap": 19500,
         "budget_kind": "advisory",
@@ -39,17 +44,17 @@
         "budget": 13499
       },
       "reference-curtis-williams-introduction.md": {
-        "tokens": 5049,
-        "guideline": 14000,
-        "cap": 14000,
+        "tokens": 15619,
+        "guideline": 19500,
+        "cap": 19500,
         "budget_kind": "advisory",
         "depth": "study",
-        "type": "text",
+        "type": "technical",
         "sections": 16,
-        "budget": 9300
+        "budget": 12472
       },
       "reference-ellena-alchemy.md": {
-        "tokens": 3267,
+        "tokens": 6770,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",
@@ -60,16 +65,16 @@
       },
       "reference-ellena-diary.md": {
         "tokens": 3124,
-        "guideline": 19500,
-        "cap": 19500,
+        "guideline": 14000,
+        "cap": 14000,
         "budget_kind": "advisory",
         "depth": "study",
-        "type": "technical",
+        "type": "text",
         "sections": 2,
-        "budget": 6848
+        "budget": 5421
       },
       "reference-gilbert-nose-knows.md": {
-        "tokens": 3051,
+        "tokens": 7849,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",
@@ -79,7 +84,7 @@
         "budget": 8496
       },
       "reference-herman-subversion.md": {
-        "tokens": 2482,
+        "tokens": 6797,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",
@@ -89,7 +94,7 @@
         "budget": 5898
       },
       "reference-herz-desire.md": {
-        "tokens": 2592,
+        "tokens": 7655,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",
@@ -99,17 +104,17 @@
         "budget": 7543
       },
       "reference-pybus-sell-fragrance-chemistry.md": {
-        "tokens": 5023,
-        "guideline": 14000,
-        "cap": 14000,
+        "tokens": 14147,
+        "guideline": 19500,
+        "cap": 19500,
         "budget_kind": "advisory",
         "depth": "study",
-        "type": "text",
+        "type": "technical",
         "sections": 16,
-        "budget": 9300
+        "budget": 12472
       },
       "reference-turin-secret-scent.md": {
-        "tokens": 3686,
+        "tokens": 10379,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",
@@ -119,14 +124,14 @@
         "budget": 14220
       },
       "reference-worwood-aromatherapy-soul.md": {
-        "tokens": 2786,
-        "guideline": 19500,
-        "cap": 19500,
+        "tokens": 9518,
+        "guideline": 14000,
+        "cap": 14000,
         "budget_kind": "advisory",
         "depth": "study",
-        "type": "technical",
+        "type": "text",
         "sections": 12,
-        "budget": 11307
+        "budget": 8496
       }
     },
     "books": 11

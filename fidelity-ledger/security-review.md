@@ -1,5 +1,11 @@
 # Source-instruction scan review
 
+## 27 December 2026
+
+The [current checks](chapter-2026-12-27/published-check.json) repeat both scans on the revised files. The same five citation links account for two low findings in the core and three in the references. There were no medium or high findings.
+
+## Original scan
+
 Date: 2026-09-11. The metatool's scanner was run separately on canonical `SKILL.md` and `references/`, not over the repository's maintainer and project instructions.
 
 - Core: 0 high, 0 medium, 2 low findings.

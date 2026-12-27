@@ -175,11 +175,21 @@ The three-level consulting method is an original synthesis requested for this li
 
 ## Coverage and validation
 
+### Following a claim back to its source
+
+Two people agree that a perfume should be lighter. One wants a brighter entrance, the other less weight on the skin. They can reject each other's revisions for good reasons. The [chapter review](fidelity-ledger/chapter-2026-12-27/README.md) follows decisions of this kind through ten works, with separate entries for the tables, essays and profiles that required their own checks.
+
+The technical review found a panel table with five increases of one and two ties. Seven observations give a mean change of 5/7, about 0.714. The [printed figure of 0.625](references/reference-curtis-williams-introduction.md) remains visible next to the recalculation. The [vintage perfume notes](references/reference-herman-subversion.md) retain a different discrepancy. A critic calls attention to carnation as a point of difference between *Canoe* and *Ambush*, yet both printed hearts list it. Neither a calculation nor a note list tells us how the perfume actually smelled to that observer.
+
+*The Diary of a Nose* retains its earlier review. It was outside this ten-work follow-up.
+
 ### Provenance and verification
 
 Built on 2026-09-11 with the [Books-to-Skill-Refs](https://github.com/ariel-lee-1023/Books-to-Skill-Refs) workflow and the published-repository profile. The supplied technical PDF required OCR; the Turin Markdown consisted of image placeholders and was recovered from a local companion scan. All 989 pages of those scans were processed. The first-party extraction runtime then ingested exactly eleven sources. Targeted reading informed the synthesis; processing a page does not mean every sentence or diagram was manually verified.
 
 Conversion artifacts, uncertain tables, source coverage, deliberate exclusions, and the limited external checks are documented in the [source and coverage ledger](fidelity-ledger/source-and-coverage-ledger.md). The [manifest](fidelity-ledger/source-manifest.json) records source hashes without private absolute paths. [Editorial evaluation](fidelity-ledger/evaluation.md) is explicitly distinguished from an independent model benchmark. [Validation results](fidelity-ledger/validation.json) cover layout, links, routing, sections, and token budgets; [security review](fidelity-ledger/security-review.md) records the source-instruction scan.
+
+A [comparison of twelve written answers](fidelity-ledger/chapter-2026-12-27/development/README.md) tests which observations distinguish a scent in the package from its effect on cloth. The three conditions tied under the scoring criteria. A separate page check verifies the named example. No sensory panel was run.
 
 For each of the eleven books, the December review checked a contrast that changes the interpretation. Equal proportions can smell unequal. Relative intensity can reverse on dilution. The age of a blotter and the age of the solution describe different experiments. The sources also differ in what they can establish about memory, cultural meaning and efficacy.
 

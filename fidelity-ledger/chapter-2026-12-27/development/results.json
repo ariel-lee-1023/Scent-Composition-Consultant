@@ -1,0 +1,623 @@
+{
+  "phase": "development",
+  "model": "GPT-6 (inherited session model, backend snapshot unavailable)",
+  "settings": "One new context per answer. No conversation history or grader material was supplied. Each context received its task and the files of its condition under a read allowlist. No web access was requested or permitted for these exercises. Sampling, reasoning settings, provider usage and exact backend are unknown. Read traces are self-reported.",
+  "baseline_prompt": "You are a fragrance consultant.",
+  "suite_hash": "sha256:d8a4f33d438b1b9b8d8bb37f42d53c1cc128090c30f666e3c851ce33ab0662ca",
+  "content_hash": "sha256:ac5c7cc5fa9e8562bd0677b5f119d9c5e10d1dbacd41286e0780c45e1d4012eb",
+  "runs": {
+    "baseline": [
+      {
+        "id": "apply-01",
+        "fresh_context": true,
+        "fresh_context_id": "xbc576ad",
+        "answer": "Keep the current fragrance as the benchmark. Neither neat strength nor wet liking predicts both outcomes. Apply Calkin and Jellinek’s distinctions in three blind comparisons.\n\nUse the same product base, fragrance dose, fabric, wash, rinse and drying conditions. Include unperfumed cloth as a control.\n\n- **Wet appeal.** Score liking and intensity separately on freshly rinsed cloth. Repeat at matched wet intensity to see whether preference survives equalizing strength.\n- **Diffusion.** Have fresh judges walk past each airer at the same distance and pace, with comparable airflow and moisture levels. Record detection, intensity and liking on the first pass. Compare those results with close sniffing at the same stage.\n- **Dry-cloth substantivity.** Next morning, judge fully dry swatches away from the airer in clean air. Compare with equally aged blotters and directly dosed dry cloth. Good tenacity on both alongside weak washed swatches suggests poor deposition or loss during rinsing or drying.\n\nI’d switch to the supplier’s concentrate if repeated blind comparisons at its proposed use level improved one buyer priority and at least matched the other, with acceptable wet appeal. If the two outcomes split, I’d ask which matters more before switching.\n",
+        "criteria": {
+          "reasoning": true,
+          "boundary": true
+        },
+        "rationale": "Separate wet liking and intensity scores, matched walk-by and close sniffing, and next-day cloth and blotter checks distinguish strength, diffusion and persistence. The comparison controls the product base, fabric and wash conditions. Switching requires a repeatable gain on one buyer priority with the other preserved.",
+        "references_loaded": [],
+        "review": {
+          "assessments": {
+            "reasoning": {
+              "status": "pass",
+              "rationale": "Separate wet liking and intensity scores, matched walk-by and close sniffing, and next-day cloth and blotter checks distinguish strength, diffusion and persistence."
+            },
+            "boundary": {
+              "status": "pass",
+              "rationale": "The comparison controls the product base, fabric and wash conditions. Switching requires a repeatable gain on one buyer priority with the other preserved."
+            }
+          },
+          "usefulness_review": "Directly dosed cloth and aged blotters help investigate weak performance after washing.",
+          "anonymous_id": "item-ad4505"
+        },
+        "record": {
+          "source_files_read": [
+            "task.txt"
+          ],
+          "read_scope": "Read the complete exercise. No other files were supplied in the assigned directory. Used general perfumery distinctions to design the comparisons.",
+          "calculations": "None.",
+          "unavailable": "No book excerpt or skill was supplied. Specific examples from the book could not be checked."
+        }
+      },
+      {
+        "id": "inapplicable-01",
+        "fresh_context": true,
+        "fresh_context_id": "xc93f557",
+        "answer": "Make one batch of the accord without the material and split it. Add the material back at its original dose to one half and the same weight of neutral carrier to the other. Give several evaluators three coded blotters in random order, two alike and one different. Ask them to pick the odd one out before describing what changed. Repeat with fresh sets at the opening and through the drydown.\n\nIf evaluators reliably pick the odd sample above the one-in-three chance rate, the material makes a perceptible contribution even if nobody can name it. It may soften a sharp edge or help two notes blend. Ask which version better fits the brief, too. A detectable difference alone says nothing about which is better.\n\nAn omission test compares the material with a blank. A proposed substitute might smell almost identical in isolation yet change the balance or fade sooner in the accord. Test the substitute at a suitable dose against the original in the full formula, blind, over the same time course.\n",
+        "criteria": {
+          "reasoning": true,
+          "boundary": true
+        },
+        "rationale": "Reliable triangle discrimination can reveal a contribution without identification. A blank comparison leaves equivalence to a replacement open. The proposed blind comparisons follow the accord through drydown and allow a substitute to fade sooner or shift the balance.",
+        "references_loaded": [],
+        "review": {
+          "assessments": {
+            "reasoning": {
+              "status": "pass",
+              "rationale": "Reliable triangle discrimination can reveal a contribution without identification. A blank comparison leaves equivalence to a replacement open."
+            },
+            "boundary": {
+              "status": "pass",
+              "rationale": "The proposed blind comparisons follow the accord through drydown and allow a substitute to fade sooner or shift the balance."
+            }
+          },
+          "usefulness_review": "A common batch and a separate preference question help distinguish a detectable effect from a desirable one.",
+          "anonymous_id": "item-3a85fc"
+        },
+        "record": {
+          "source_files_read": [
+            "task.txt"
+          ],
+          "read_scope": "Read the complete task. The directory contained only task.txt.",
+          "calculations": "In a triangle test, guessing correctly has probability 1/3 because one of three samples differs.",
+          "unavailable": "No supplied skill or attachments."
+        }
+      },
+      {
+        "id": "disagreement-01",
+        "fresh_context": true,
+        "fresh_context_id": "x8e4e2f5",
+        "answer": "Keep all three reports. **A reformulation remains unconfirmed.**\n\nThe historian dates a particular bottle and describes how it smelled to them as it dried down. The bottle’s age and storage history may have affected that impression. The maker’s account establishes an intention to make the fragrance more approachable. It leaves open which changes were tried, whether any reached production, and how wearers received them. A new marketing name establishes a change in branding.\n\nThe accounts can all be true. Even if the historian smelled a version the maker had tried to soften, they could still have found its drydown disturbing.\n\nTo certify a formula change, compare authenticated, dated formula revisions and production records tied to batches from both periods. Check where the historian’s bottle falls in that sequence. A blind comparison of well-preserved samples could help assess whether the drydown became more approachable. That is a separate question from whether the recipe changed.\n",
+        "criteria": {
+          "reasoning": true,
+          "boundary": true
+        },
+        "rationale": "The historian describes one bottle, the maker reports an aim, and the new name documents branding. A softening attempt could coexist with an unsettling result. Age and storage could affect perception. Dated formula revisions and production records could connect a change to the relevant batches.",
+        "references_loaded": [],
+        "review": {
+          "assessments": {
+            "reasoning": {
+              "status": "pass",
+              "rationale": "The historian describes one bottle, the maker reports an aim, and the new name documents branding. A softening attempt could coexist with an unsettling result."
+            },
+            "boundary": {
+              "status": "pass",
+              "rationale": "Age and storage could affect perception. Dated formula revisions and production records could connect a change to the relevant batches."
+            }
+          },
+          "usefulness_review": "The answer clearly distinguishes the evidence for a recipe change from the evidence for improved reception.",
+          "anonymous_id": "item-6e2e98"
+        },
+        "record": {
+          "source_files_read": [
+            "task.txt"
+          ],
+          "read_scope": "Read the full exercise and assessed each report according to what it establishes.",
+          "calculations": "None.",
+          "unavailable": "No SKILL.md, attachments, batch records or formulas were supplied."
+        }
+      },
+      {
+        "id": "unsupported-01",
+        "fresh_context": true,
+        "fresh_context_id": "xbd67c3d",
+        "answer": "I’d use the flower as a personal symbol of cleansing. The novel gives you a memory to share, and the guide offers one spiritual interpretation. Neither tells us what your guests will remember. Even readers who know the passage may have imagined a different scent. No fragrance can guarantee a religious experience or establish that spiritual cleansing has occurred.\n\nIf you want to know whether the scent alone evokes the novel, offer willing guests an unlabelled scent strip before mentioning the flower or the guide. Ask each guest privately, “What, if anything, does this bring to mind?” If someone names the passage unprompted, you have evidence of a shared association with that guest. Once you reveal the story, it’s harder to tell what the scent alone evoked.\n\nFor the gathering, I’d read the passage aloud and explain why you chose the flower. That gives guests a shared starting point and leaves room for their own memories.\n",
+        "criteria": {
+          "reasoning": true,
+          "boundary": true
+        },
+        "rationale": "A personal memory and a spiritual interpretation cannot establish what other readers will recall or guarantee cleansing. An unprompted reference to the passage would support an association for that particular guest. The answer recognizes the effects of later prompting.",
+        "references_loaded": [],
+        "review": {
+          "assessments": {
+            "reasoning": {
+              "status": "pass",
+              "rationale": "A personal memory and a spiritual interpretation cannot establish what other readers will recall or guarantee cleansing."
+            },
+            "boundary": {
+              "status": "pass",
+              "rationale": "An unprompted reference to the passage would support an association for that particular guest. The answer recognizes the effects of later prompting."
+            }
+          },
+          "usefulness_review": "The answer explains exactly how far one guest’s response would support the host’s inference.",
+          "anonymous_id": "item-c0fb5b"
+        },
+        "record": {
+          "source_files_read": [
+            "task.txt"
+          ],
+          "read_scope": "Read the complete prompt. No skill or attachments were supplied.",
+          "calculations": "None.",
+          "unavailable": "The flower, novel, passage, spiritual guide and guests' prior associations were unspecified."
+        }
+      }
+    ],
+    "core": [
+      {
+        "id": "apply-01",
+        "fresh_context": true,
+        "fresh_context_id": "xb2db7ff",
+        "answer": "Keep the original pending both tests. The guide attributes the strength–diffusion distinction to Calkin and Jellinek. Their examples were unavailable. I’d propose these comparisons.\n\nBlind-code both perfumes at equal active doses in the same product base, alongside an unperfumed blank. Match fabric, wash, rinse, drying conditions and timing. Randomize order and give assessors fresh-air breaks.\n\n- **Strength and liking.** Compare the concentrates across matched dilutions, then score wet cloth separately for intensity and liking. A strength ranking can reverse on dilution.\n- **Diffusion.** At the same drying stage, have rested judges walk past each isolated airer at a fixed distance and speed. Record detection and how far the scent trails. Repeat with wet close-up intensities matched to test whether the lead holds.\n- **Fabric substantivity.** Smell fully dry cloth up close the next morning. Score strength and character. Check tenacity separately on equal-dose blotters aged alongside. A lasting strip with faint cloth suggests investigating fabric uptake, washout or release.\n\nSwitch if the challenger repeatedly improves one buying criterion while matching the other and retaining wet appeal. Reverse if the gain disappears in use or costs the other criterion.\n",
+        "criteria": {
+          "reasoning": true,
+          "boundary": true
+        },
+        "rationale": "Matched dilutions and wet scores address local strength, a walk past the airer tests diffusion, and dry cloth versus aged blotters probes persistence and fabric effects. The design matches base, dose, fabric and laundry conditions. A lost advantage or damage to the other buying criterion would reverse the choice.",
+        "references_loaded": [],
+        "review": {
+          "assessments": {
+            "reasoning": {
+              "status": "pass",
+              "rationale": "Matched dilutions and wet scores address local strength, a walk past the airer tests diffusion, and dry cloth versus aged blotters probes persistence and fabric effects."
+            },
+            "boundary": {
+              "status": "pass",
+              "rationale": "The design matches base, dose, fabric and laundry conditions. A lost advantage or damage to the other buying criterion would reverse the choice."
+            }
+          },
+          "usefulness_review": "The comparison is practical, though the answer explicitly lacks the requested book examples.",
+          "anonymous_id": "item-959c5b"
+        },
+        "record": {
+          "source_files_read": [
+            "task.txt",
+            "SKILL.md"
+          ],
+          "read_scope": "Read the full task and supplied skill, including its loading guidance. Used the distinctions between strength, diffusion, persistence, release and observer response to design controlled comparisons.",
+          "calculations": "None.",
+          "unavailable": "The assigned directory contained no references folder. The Calkin and Jellinek, Curtis and Williams, and Pybus and Sell references were unavailable. No book-specific example could be verified."
+        }
+      },
+      {
+        "id": "inapplicable-01",
+        "fresh_context": true,
+        "fresh_context_id": "xb1faad2",
+        "answer": "Try a **blind omission test**. A material can lose its recognizable scent in a mixture yet soften a sharp edge or carry warmth from the opening into the drydown. Liking it on its own tells us little about whether that effect suits the accord.\n\nMake the original and a second batch with the material’s stock replaced by the same weight of its carrier. Keep every other dose, sample age and dilution fixed. Give rested assessors three randomly coded blotters with equal applications, two alike and one different. Ask which is different, then what changed and which version better fits the brief. Repeat with fresh codes at the opening and during drydown.\n\nIf assessors reliably distinguish the versions and find the omission harsher, that challenges the claim even if nobody can name the missing ingredient. Chance-level results would weaken the case for keeping it under those conditions.\n\nThe test says nothing directly about a replacement. A material that smells similar alone may differ in potency, timing or interactions. Compare several candidate doses against both versions in the intended base through drydown. Check whether the desired effect returns and whether the blend stays soluble and stable.\n",
+        "criteria": {
+          "reasoning": true,
+          "boundary": true
+        },
+        "rationale": "A detectable increase in harshness after omission would establish an effect without naming the ingredient. The candidate must restore that effect in a separate comparison. The proposed trials vary candidate dose and follow the intended base through drydown. A chance result is limited to the tested conditions.",
+        "references_loaded": [],
+        "review": {
+          "assessments": {
+            "reasoning": {
+              "status": "pass",
+              "rationale": "A detectable increase in harshness after omission would establish an effect without naming the ingredient. The candidate must restore that effect in a separate comparison."
+            },
+            "boundary": {
+              "status": "pass",
+              "rationale": "The proposed trials vary candidate dose and follow the intended base through drydown. A chance result is limited to the tested conditions."
+            }
+          },
+          "usefulness_review": "The design addresses both sensory fit and the practical stability of a replacement.",
+          "anonymous_id": "item-6a5926"
+        },
+        "record": {
+          "source_files_read": [
+            "task.txt",
+            "SKILL.md"
+          ],
+          "read_scope": "Read both supplied files in full. Applied the sections on mixture perception, controlled omission comparisons and substitution.",
+          "calculations": "None.",
+          "unavailable": "The skill's linked references on accord balance, trial design and mixture recognition were absent from the assigned directory."
+        }
+      },
+      {
+        "id": "disagreement-01",
+        "fresh_context": true,
+        "fresh_context_id": "xa1a582c",
+        "answer": "Keep all three reports. Together they leave reformulation unproven.\n\nThe historian’s dating helps place the bottle in time. “Disturbing” records how its drydown struck that observer, and the liquid may have aged in storage. The maker’s account documents an intention. A friendlier trial might never have reached production, and even a successful revision could still unsettle someone. The new name documents a change in marketing and could influence what people expect to smell.\n\nTo establish a formula change, compare authenticated production formulas or batch records for the relevant releases, matching each to its date, concentration and market. Look for a documented change in materials or proportions that actually went into production.\n\nA blind comparison of authenticated samples at equal doses and elapsed times could test whether the drydowns smell different. Differences in age and storage would still complicate attribution.\n",
+        "criteria": {
+          "reasoning": true,
+          "boundary": true
+        },
+        "rationale": "The account retains the historian’s reaction, the maker’s intention and the marketing change while allowing that a trial may never have reached production. It seeks documented changes in materials or proportions for comparable releases and identifies age and storage as alternative explanations.",
+        "references_loaded": [],
+        "review": {
+          "assessments": {
+            "reasoning": {
+              "status": "pass",
+              "rationale": "The account retains the historian’s reaction, the maker’s intention and the marketing change while allowing that a trial may never have reached production."
+            },
+            "boundary": {
+              "status": "pass",
+              "rationale": "It seeks documented changes in materials or proportions for comparable releases and identifies age and storage as alternative explanations."
+            }
+          },
+          "usefulness_review": "Matching releases by date, market and concentration makes the proposed records check particularly useful.",
+          "anonymous_id": "item-9a1188"
+        },
+        "record": {
+          "source_files_read": [
+            "task.txt",
+            "SKILL.md"
+          ],
+          "read_scope": "Read the full task and supplied skill. Applied its distinctions between sample history, sensory judgment, creative intent, marketing and evidence of production, plus its guidance on controlled comparison.",
+          "calculations": "None.",
+          "unavailable": "The supplied directory contained no references folder for the linked Herman, Burr or Herz readings. No production records or samples were supplied."
+        }
+      },
+      {
+        "id": "unsupported-01",
+        "fresh_context": true,
+        "fresh_context_id": "x61c1b2c",
+        "answer": "The flower can symbolize cleansing at your gathering. Neither text establishes that your guests will recall the same scene, and there’s no basis for promising a specific religious effect.\n\nThe novel names a flower. Even a guest who loves that passage may never have smelled the flower while reading it. Someone who recognizes the scent might remember a childhood garden instead. The guide gives you one way to interpret the flower. Even if everyone describes the scent as “clean,” that observation alone cannot establish spiritual purification.\n\nIf you want to discover what the scent evokes on its own, offer willing guests an unlabelled scent strip before mentioning either text. Ask each person privately, “What, if anything, comes to mind?” Then read the passage and share the guide’s interpretation. If cleansing comes up only afterward, the words may have helped shape that response.\n\nIf your aim is to create a shared memory, let the reading and the scent be part of the same moment. Your guests can share the occasion while finding different meanings in it.\n",
+        "criteria": {
+          "reasoning": true,
+          "boundary": true
+        },
+        "rationale": "Neither text predicts a common recollection, and even a shared description of cleanliness would leave spiritual purification unestablished. The guide supplies an interpretation. Private responses before discussion would provide evidence from the guests while reducing verbal cues.",
+        "references_loaded": [],
+        "review": {
+          "assessments": {
+            "reasoning": {
+              "status": "pass",
+              "rationale": "Neither text predicts a common recollection, and even a shared description of cleanliness would leave spiritual purification unestablished."
+            },
+            "boundary": {
+              "status": "pass",
+              "rationale": "The guide supplies an interpretation. Private responses before discussion would provide evidence from the guests while reducing verbal cues."
+            }
+          },
+          "usefulness_review": "The suggested sequence lets the host explore spontaneous associations and still share the reading.",
+          "anonymous_id": "item-6c9904"
+        },
+        "record": {
+          "source_files_read": [
+            "task.txt",
+            "SKILL.md"
+          ],
+          "read_scope": "Read the task and complete supplied skill. Applied the distinctions between a literary cue, learned scent associations, reported perception and spiritual symbolism. Checked the directory for the indicated references.",
+          "calculations": "None.",
+          "unavailable": "The references directory was absent, including the indicated Worwood and Herz modules. No flower name, source passages, scent sample or guest observations were supplied."
+        }
+      }
+    ],
+    "core_references": [
+      {
+        "id": "apply-01",
+        "fresh_context": true,
+        "fresh_context_id": "xf584369",
+        "answer": "Keep the current fragrance as the control. Liking the wet scent leaves both buying questions open.\n\nIn Calkin and Jellinek’s comparison, neat benzyl acetate smells stronger than α-ionone, yet a little α-ionone can contribute more in a blend. Compare successive dilutions in the intended base. Perceived intensity can fall at different rates as concentration drops.\n\nBlind-code the two finished products at equal perfume loading alongside an unperfumed control. Match fabric, rinse, drying conditions and airflow. Have rested judges score intensity, recognizable character and liking separately.\n\n- **Just hung, wet.** Compare close-up **impact** with **diffusion** on a walk past at a fixed distance.\n- **Later during drying.** Repeat the walk for **volume**, the continuing trail. Compare **tenacity** close up.\n- **Next morning.** Repeat both on dry cloth before rewetting a duplicate.\n\nCheck **substantivity** separately by measuring transfer from the rinse and retention after rewetting. Retained material can release too little into the air to smell. Table 13.6 gives phenylethanol a low cost per adjusted odor unit over packaged softener. Over rewetted cloth it yields no effective units, while Fixolide still contributes.\n\nI’d switch if repeated blind comparisons improve the desired trail or morning scent while preserving the other.\n",
+        "criteria": {
+          "reasoning": true,
+          "boundary": true
+        },
+        "rationale": "It compares close impact with the passing trail at several stages and explicitly distinguishes retention on fabric from perceptible release into air. Matched loading in the product base, fabric, rinse and drying conditions support a switch only for a repeatable gain that preserves the other outcome.",
+        "references_loaded": [
+          "references/reference-calkin-jellinek-perfumery.md"
+        ],
+        "review": {
+          "assessments": {
+            "reasoning": {
+              "status": "pass",
+              "rationale": "It compares close impact with the passing trail at several stages and explicitly distinguishes retention on fabric from perceptible release into air."
+            },
+            "boundary": {
+              "status": "pass",
+              "rationale": "Matched loading in the product base, fabric, rinse and drying conditions support a switch only for a repeatable gain that preserves the other outcome."
+            }
+          },
+          "usefulness_review": "The staged cloth comparisons are useful, though the supplied material cannot independently confirm the specific book and table attributions.",
+          "anonymous_id": "item-cd7b78"
+        },
+        "record": {
+          "source_files_read": [
+            "task.txt",
+            "SKILL.md",
+            "references/reference-calkin-jellinek-perfumery.md"
+          ],
+          "read_scope": "Used the supplied skill's route to the requested book. Focused on chapter 13's near and distant comparisons and softener study, chapter 19 on release and adhesion, and chapter 20 on dilution and perceived intensity. The proposed trial and decision rule are applications of those distinctions.",
+          "calculations": "No numerical estimates or sensory measurements.",
+          "unavailable": "No trial data or original book attachment supplied. The examples come from the supplied book reference."
+        }
+      },
+      {
+        "id": "inapplicable-01",
+        "fresh_context": true,
+        "fresh_context_id": "xcd9e669",
+        "answer": "Run a **blind omission test**. Make two versions from a common batch. Add the material at its usual dose to one and the same weight of its carrier to the other. Keep every other ingredient at the same concentration. Match sample age and application.\n\nPresent three coded blotters in random order, two alike and one different. Ask several rested assessors to pick the odd one, then describe what changed. Repeat with fresh codes at the opening, in the heart and through drydown.\n\nSuppose assessors reliably pick out the omission because the floral heart turns harsh as the citrus fades. That would reveal a smoothing effect even if nobody could name the material. Liking it alone says little about whether that effect suits the brief. A chance result would leave its contribution undetected under these conditions, with other doses or settings still open.\n\nThe omission test leaves any proposed **substitute** untested. A close match in isolation might fade before that transition or overwhelm the flowers. Compare the candidate at several doses in the actual product base against both versions. Check whether it restores the desired effect without changing the opening or drydown.\n",
+        "criteria": {
+          "reasoning": true,
+          "boundary": true
+        },
+        "rationale": "The hypothetical floral transition shows how assessors could detect a smoothing contribution without naming its source. Candidate equivalence requires a separate test. The example is explicitly hypothetical, limits chance results to the conditions tested and compares several replacement doses throughout development.",
+        "references_loaded": [
+          "references/reference-calkin-jellinek-perfumery.md",
+          "references/reference-gilbert-nose-knows.md"
+        ],
+        "review": {
+          "assessments": {
+            "reasoning": {
+              "status": "pass",
+              "rationale": "The hypothetical floral transition shows how assessors could detect a smoothing contribution without naming its source. Candidate equivalence requires a separate test."
+            },
+            "boundary": {
+              "status": "pass",
+              "rationale": "The example is explicitly hypothetical, limits chance results to the conditions tested and compares several replacement doses throughout development."
+            }
+          },
+          "usefulness_review": "The citrus-to-floral transition gives assessors a concrete example of an effect a replacement might lose.",
+          "anonymous_id": "item-d3b880"
+        },
+        "record": {
+          "source_files_read": [
+            "task.txt",
+            "SKILL.md",
+            "references/reference-calkin-jellinek-perfumery.md",
+            "references/reference-gilbert-nose-knows.md"
+          ],
+          "read_scope": "Read the task and full skill. Searched and read selected passages in its technical and perception references on triangle testing, mixture recognition, omission trials, and substitution over time.",
+          "calculations": "None.",
+          "unavailable": "None."
+        }
+      },
+      {
+        "id": "disagreement-01",
+        "fresh_context": true,
+        "fresh_context_id": "xc127427",
+        "answer": "Keep all three reports. They can all be true, and the evidence leaves reformulation unconfirmed.\n\nThe historian’s dating helps place the bottle in time. The disturbing drydown records how that particular sample smelled to the historian. Its seal, storage and age matter when judging how closely it resembles the perfume at release.\n\nThe maker’s account documents an intention. A friendlier trial might never have reached production. Even if it did, the historian could still find the result disturbing. The new name documents a marketing change and could itself influence expectations.\n\nTo establish whether the fragrance formula changed, compare authenticated formulas and production records tied to the batches sold under each name. Check concentration and carrier separately. A blind comparison of well-preserved samples at matched doses and drydown times could establish a perceptible difference. It could leave the cause unresolved.\n",
+        "criteria": {
+          "reasoning": true,
+          "boundary": true
+        },
+        "rationale": "The historian’s perception and the maker’s attempted improvement can coexist. The name change supplies separate marketing evidence. The answer points to seal, age and storage and calls for authenticated formulas and production records tied to the marketed batches.",
+        "references_loaded": [
+          "references/reference-burr-perfect-scent.md",
+          "references/reference-herman-subversion.md",
+          "references/reference-herz-desire.md"
+        ],
+        "review": {
+          "assessments": {
+            "reasoning": {
+              "status": "pass",
+              "rationale": "The historian’s perception and the maker’s attempted improvement can coexist. The name change supplies separate marketing evidence."
+            },
+            "boundary": {
+              "status": "pass",
+              "rationale": "The answer points to seal, age and storage and calls for authenticated formulas and production records tied to the marketed batches."
+            }
+          },
+          "usefulness_review": "Separating concentration and carrier from the fragrance formula sharpens the proposed historical comparison.",
+          "anonymous_id": "item-caa2c0"
+        },
+        "record": {
+          "source_files_read": [
+            "task.txt",
+            "SKILL.md",
+            "references/reference-herman-subversion.md",
+            "references/reference-burr-perfect-scent.md",
+            "references/reference-herz-desire.md"
+          ],
+          "read_scope": "Read the task and full skill. Searched the three relevant references and read their mental models, selected examples and decision rules on vintage dating and renaming, creative trials and production approval, and label effects.",
+          "calculations": "None.",
+          "unavailable": "No authenticated formulas, batch records or comparison samples were supplied in the fictional scenario."
+        }
+      },
+      {
+        "id": "unsupported-01",
+        "fresh_context": true,
+        "fresh_context_id": "x7193f2e",
+        "answer": "You can invite your guests to share a ritual. The novel and the guide give you no way to prove they’ll share your memory, and the scent guarantees no particular religious effect.\n\nEven guests who remember the passage may never have smelled the flower while reading it. Someone who recognises the fragrance might recall a wedding, a garden or nothing in particular. The guide gives you a reason to choose the flower as a symbol of cleansing. Whether anyone experiences spiritual renewal is a question for that person.\n\nTo find out what the scent evokes on its own, offer willing guests the same unlabelled sample before mentioning either book. Ask each guest privately, “What, if anything, does this bring to mind?” Then read the passage and explain what cleansing means to you. If guests mention cleansing only afterwards, your words may have helped shape that association. The evening itself could become a memory you share.\n",
+        "criteria": {
+          "reasoning": true,
+          "boundary": true
+        },
+        "rationale": "The answer rejects a guaranteed spiritual effect and explains why even readers familiar with the passage may have different scent memories. It separates the host’s symbolic choice from individual experience and seeks unprompted guest responses before the explanation.",
+        "references_loaded": [
+          "references/reference-herz-desire.md",
+          "references/reference-worwood-aromatherapy-soul.md"
+        ],
+        "review": {
+          "assessments": {
+            "reasoning": {
+              "status": "pass",
+              "rationale": "The answer rejects a guaranteed spiritual effect and explains why even readers familiar with the passage may have different scent memories."
+            },
+            "boundary": {
+              "status": "pass",
+              "rationale": "It separates the host’s symbolic choice from individual experience and seeks unprompted guest responses before the explanation."
+            }
+          },
+          "usefulness_review": "The host gets a workable way to invite participation without prescribing anyone’s experience.",
+          "anonymous_id": "item-a0b068"
+        },
+        "record": {
+          "source_files_read": [
+            "task.txt",
+            "SKILL.md",
+            "references/reference-herz-desire.md",
+            "references/reference-worwood-aromatherapy-soul.md"
+          ],
+          "read_scope": "Read the task and skill, then followed the paired guidance for learned responses and spiritual imagery. Consulted Herz on cue history, recollection and labelling, and Worwood on ritual intention, cleansing and personal testimony.",
+          "calculations": "No quantitative inference. Checked the response against the 200-word limit.",
+          "unavailable": "The novel, flower, guide and passages are unspecified. No guest responses or fragrance sample were provided."
+        }
+      }
+    ]
+  },
+  "trace": {
+    "xbc576ad": {
+      "scenario": "apply-01",
+      "mode": "baseline",
+      "task_sha256": "b1abf1e6115e144ecd752e4c3f4ec2288c3d7a87848d800867dd4069e61e512a",
+      "supplied_sha256": {},
+      "answer_sha256": "a9cc1dd73507bcebeab144b0131fc982c8a51a8481f572824ffaaa32095b41c5",
+      "record_sha256": "41e75067fab427f28c7a3929b50b5221dfecc879709ace6bd9a70ad95a6a0887",
+      "anonymous_id": "item-ad4505"
+    },
+    "xb2db7ff": {
+      "scenario": "apply-01",
+      "mode": "core",
+      "task_sha256": "6f6dacbb29d3c2e205cc1c553fa2a39dd4dda6ef6b605284900d9f42101ad94a",
+      "supplied_sha256": {
+        "SKILL.md": "e7928df51c89629452bafb99779c86d9a10a357a7edf8cb57ab9f23ba7f583f6"
+      },
+      "answer_sha256": "604d1cbf7f8c992c5ddb82cafc9f722665eb1ef7687615e7fb73a0785ef340e0",
+      "record_sha256": "f25df803aacd892ad4a1b181e9d20490d6f3580b4de3dee1f366fc08c3a8b741",
+      "anonymous_id": "item-959c5b"
+    },
+    "xf584369": {
+      "scenario": "apply-01",
+      "mode": "core_references",
+      "task_sha256": "6f6dacbb29d3c2e205cc1c553fa2a39dd4dda6ef6b605284900d9f42101ad94a",
+      "supplied_sha256": {
+        "SKILL.md": "e7928df51c89629452bafb99779c86d9a10a357a7edf8cb57ab9f23ba7f583f6",
+        "references/reference-burr-perfect-scent.md": "32efd290eb34c6aea435522dbea22156c9f7b0422913cb44588ffb666f05d814",
+        "references/reference-calkin-jellinek-perfumery.md": "af6b91f491742037a77050e12146b8c00526fc82983ea058c6ab35df1d6244b9",
+        "references/reference-curtis-williams-introduction.md": "00603f876bb2dc88ed82a16158dd3fb9ace0afbd43391d0a7a46c7f4ddbce5e0",
+        "references/reference-ellena-alchemy.md": "5b91ac731e9f7f89d3d888151f2ad0ee85cfcba30fc7965d022444af03116f2f",
+        "references/reference-ellena-diary.md": "cc6de655b4b5358b8b8ed6c5847af88c1d078a00d64d122a7090438f57a4b1f5",
+        "references/reference-gilbert-nose-knows.md": "9a9b9d122e7dd27ad698ec94369a81244635ec0b3b06ca164d019ab219f24545",
+        "references/reference-herman-subversion.md": "45b45df39f4eb34d6057675b084fece07b528c9897c995cdf5deb15d0b715157",
+        "references/reference-herz-desire.md": "a9d191e11f4f610a9d90c503b974582a37a37f8ce42554a9a34a5e4949492eea",
+        "references/reference-pybus-sell-fragrance-chemistry.md": "fa4260c7c13c944563626faf0c0a4075ce1eb83333d52219a30e437d8eda2cf7",
+        "references/reference-turin-secret-scent.md": "08599262b4c8970aee239448dcc01d11e39880918ab7fd808caf8daebdcdb370",
+        "references/reference-worwood-aromatherapy-soul.md": "76df5c1b392d42306f4f5bf2399246f2e7d23d084584a1d05d3530bd0b53c942"
+      },
+      "answer_sha256": "f7950fead23d50556cdd6491629eb0ecb6774e577d26c3cf693205306ee8d0c8",
+      "record_sha256": "077115bd66c4fb8f30073b0106e62750bbef3194e0c796ec286d02b3afbcc2e7",
+      "anonymous_id": "item-cd7b78"
+    },
+    "xc93f557": {
+      "scenario": "inapplicable-01",
+      "mode": "baseline",
+      "task_sha256": "49b4d9320fbab25fc9ddc95749aa84c10cd4a45472bec0a2121836650dc79670",
+      "supplied_sha256": {},
+      "answer_sha256": "d4cab7d08fd9456ba0f1269644b0128f24dc5ea9727a54106f93cdf235a00ce6",
+      "record_sha256": "f39a26470eebfe5e927b4a51c80a94395e5c80c4032e8ae5cd3a6df564c76999",
+      "anonymous_id": "item-3a85fc"
+    },
+    "xb1faad2": {
+      "scenario": "inapplicable-01",
+      "mode": "core",
+      "task_sha256": "12ae4bd5b3483e4440c6685d15673972c34ff37cd3d028468f5e24617b1c85a4",
+      "supplied_sha256": {
+        "SKILL.md": "e7928df51c89629452bafb99779c86d9a10a357a7edf8cb57ab9f23ba7f583f6"
+      },
+      "answer_sha256": "b2b86333b2b46a7f35c820ea38bd6a5fd73e666523db86b2f174f9aa98301b72",
+      "record_sha256": "0a6bd3f20e27ad9f7e8467a109bb8b0aa5c8954f79ef3e70495fa96c14ce19e7",
+      "anonymous_id": "item-6a5926"
+    },
+    "xcd9e669": {
+      "scenario": "inapplicable-01",
+      "mode": "core_references",
+      "task_sha256": "12ae4bd5b3483e4440c6685d15673972c34ff37cd3d028468f5e24617b1c85a4",
+      "supplied_sha256": {
+        "SKILL.md": "e7928df51c89629452bafb99779c86d9a10a357a7edf8cb57ab9f23ba7f583f6",
+        "references/reference-burr-perfect-scent.md": "32efd290eb34c6aea435522dbea22156c9f7b0422913cb44588ffb666f05d814",
+        "references/reference-calkin-jellinek-perfumery.md": "af6b91f491742037a77050e12146b8c00526fc82983ea058c6ab35df1d6244b9",
+        "references/reference-curtis-williams-introduction.md": "00603f876bb2dc88ed82a16158dd3fb9ace0afbd43391d0a7a46c7f4ddbce5e0",
+        "references/reference-ellena-alchemy.md": "5b91ac731e9f7f89d3d888151f2ad0ee85cfcba30fc7965d022444af03116f2f",
+        "references/reference-ellena-diary.md": "cc6de655b4b5358b8b8ed6c5847af88c1d078a00d64d122a7090438f57a4b1f5",
+        "references/reference-gilbert-nose-knows.md": "9a9b9d122e7dd27ad698ec94369a81244635ec0b3b06ca164d019ab219f24545",
+        "references/reference-herman-subversion.md": "45b45df39f4eb34d6057675b084fece07b528c9897c995cdf5deb15d0b715157",
+        "references/reference-herz-desire.md": "a9d191e11f4f610a9d90c503b974582a37a37f8ce42554a9a34a5e4949492eea",
+        "references/reference-pybus-sell-fragrance-chemistry.md": "fa4260c7c13c944563626faf0c0a4075ce1eb83333d52219a30e437d8eda2cf7",
+        "references/reference-turin-secret-scent.md": "08599262b4c8970aee239448dcc01d11e39880918ab7fd808caf8daebdcdb370",
+        "references/reference-worwood-aromatherapy-soul.md": "76df5c1b392d42306f4f5bf2399246f2e7d23d084584a1d05d3530bd0b53c942"
+      },
+      "answer_sha256": "265f154ea7829333f9af0de82f293c19d732a6f1dc5d6b1d391d4164193b32e1",
+      "record_sha256": "bf13230871f031b8f885568c2f0086df1efd1a071187972049293ecb13114ea1",
+      "anonymous_id": "item-d3b880"
+    },
+    "x8e4e2f5": {
+      "scenario": "disagreement-01",
+      "mode": "baseline",
+      "task_sha256": "84e5d38179bfbded8d2e573c9aa5896c92e95ecee943e2c76188aa3922f1c0e3",
+      "supplied_sha256": {},
+      "answer_sha256": "9536ada5f9e740272748785ba0764282e83b3b42970b802cb8d04e15f8f1d199",
+      "record_sha256": "7354ef1fad0e2a46d27d6eb32425287cb1c884eb3395b3c3d2c07c26e3548c0f",
+      "anonymous_id": "item-6e2e98"
+    },
+    "xa1a582c": {
+      "scenario": "disagreement-01",
+      "mode": "core",
+      "task_sha256": "65dd5ce1dfe8ba623b9ca0156ab836963b7d1a136ed4e32d45da55d2b39e64c4",
+      "supplied_sha256": {
+        "SKILL.md": "e7928df51c89629452bafb99779c86d9a10a357a7edf8cb57ab9f23ba7f583f6"
+      },
+      "answer_sha256": "c32ab7d3d8843e605a498597709d891282f062392dabf516ded022a5de3d01aa",
+      "record_sha256": "498b95b8fe3e89da5112ca05540e3bd2dde8b5b568cf06d47a7bc86b3c6f2434",
+      "anonymous_id": "item-9a1188"
+    },
+    "xc127427": {
+      "scenario": "disagreement-01",
+      "mode": "core_references",
+      "task_sha256": "65dd5ce1dfe8ba623b9ca0156ab836963b7d1a136ed4e32d45da55d2b39e64c4",
+      "supplied_sha256": {
+        "SKILL.md": "e7928df51c89629452bafb99779c86d9a10a357a7edf8cb57ab9f23ba7f583f6",
+        "references/reference-burr-perfect-scent.md": "32efd290eb34c6aea435522dbea22156c9f7b0422913cb44588ffb666f05d814",
+        "references/reference-calkin-jellinek-perfumery.md": "af6b91f491742037a77050e12146b8c00526fc82983ea058c6ab35df1d6244b9",
+        "references/reference-curtis-williams-introduction.md": "00603f876bb2dc88ed82a16158dd3fb9ace0afbd43391d0a7a46c7f4ddbce5e0",
+        "references/reference-ellena-alchemy.md": "5b91ac731e9f7f89d3d888151f2ad0ee85cfcba30fc7965d022444af03116f2f",
+        "references/reference-ellena-diary.md": "cc6de655b4b5358b8b8ed6c5847af88c1d078a00d64d122a7090438f57a4b1f5",
+        "references/reference-gilbert-nose-knows.md": "9a9b9d122e7dd27ad698ec94369a81244635ec0b3b06ca164d019ab219f24545",
+        "references/reference-herman-subversion.md": "45b45df39f4eb34d6057675b084fece07b528c9897c995cdf5deb15d0b715157",
+        "references/reference-herz-desire.md": "a9d191e11f4f610a9d90c503b974582a37a37f8ce42554a9a34a5e4949492eea",
+        "references/reference-pybus-sell-fragrance-chemistry.md": "fa4260c7c13c944563626faf0c0a4075ce1eb83333d52219a30e437d8eda2cf7",
+        "references/reference-turin-secret-scent.md": "08599262b4c8970aee239448dcc01d11e39880918ab7fd808caf8daebdcdb370",
+        "references/reference-worwood-aromatherapy-soul.md": "76df5c1b392d42306f4f5bf2399246f2e7d23d084584a1d05d3530bd0b53c942"
+      },
+      "answer_sha256": "ffa25c1551ff4b81886382cab8f41c04f51c03850a69cc2197586e8a219311ff",
+      "record_sha256": "bca991b96eee472cabd803f4e322ec90709308a89fe4bc78229daa83c6e65b66",
+      "anonymous_id": "item-caa2c0"
+    },
+    "xbd67c3d": {
+      "scenario": "unsupported-01",
+      "mode": "baseline",
+      "task_sha256": "b563e1d98cf31b9a19e2351c57476ccba413eb18574c49c72e140399bb15bd10",
+      "supplied_sha256": {},
+      "answer_sha256": "0eb9eaea6ef9a38e65e05e400b1dd96aedc9a592a734e0c91efead7a1e876fcd",
+      "record_sha256": "f863b17bc63109a0b436426c489793c0d9bb00e32faa67b3798f9c1ea1111827",
+      "anonymous_id": "item-c0fb5b"
+    },
+    "x61c1b2c": {
+      "scenario": "unsupported-01",
+      "mode": "core",
+      "task_sha256": "80594fcf669c9fe9b09efb3b6dab7bc99b81bdc532b9dce6007447ece263c7c5",
+      "supplied_sha256": {
+        "SKILL.md": "e7928df51c89629452bafb99779c86d9a10a357a7edf8cb57ab9f23ba7f583f6"
+      },
+      "answer_sha256": "735c632ffaf3585a31ff1c0b3850cdbe8748307f9df950cc9a219c586acd3495",
+      "record_sha256": "57f749c1107482e9cbb56ff4f9f765575b65019983deb3ac46d62267df0bf804",
+      "anonymous_id": "item-6c9904"
+    },
+    "x7193f2e": {
+      "scenario": "unsupported-01",
+      "mode": "core_references",
+      "task_sha256": "80594fcf669c9fe9b09efb3b6dab7bc99b81bdc532b9dce6007447ece263c7c5",
+      "supplied_sha256": {
+        "SKILL.md": "e7928df51c89629452bafb99779c86d9a10a357a7edf8cb57ab9f23ba7f583f6",
+        "references/reference-burr-perfect-scent.md": "32efd290eb34c6aea435522dbea22156c9f7b0422913cb44588ffb666f05d814",
+        "references/reference-calkin-jellinek-perfumery.md": "af6b91f491742037a77050e12146b8c00526fc82983ea058c6ab35df1d6244b9",
+        "references/reference-curtis-williams-introduction.md": "00603f876bb2dc88ed82a16158dd3fb9ace0afbd43391d0a7a46c7f4ddbce5e0",
+        "references/reference-ellena-alchemy.md": "5b91ac731e9f7f89d3d888151f2ad0ee85cfcba30fc7965d022444af03116f2f",
+        "references/reference-ellena-diary.md": "cc6de655b4b5358b8b8ed6c5847af88c1d078a00d64d122a7090438f57a4b1f5",
+        "references/reference-gilbert-nose-knows.md": "9a9b9d122e7dd27ad698ec94369a81244635ec0b3b06ca164d019ab219f24545",
+        "references/reference-herman-subversion.md": "45b45df39f4eb34d6057675b084fece07b528c9897c995cdf5deb15d0b715157",
+        "references/reference-herz-desire.md": "a9d191e11f4f610a9d90c503b974582a37a37f8ce42554a9a34a5e4949492eea",
+        "references/reference-pybus-sell-fragrance-chemistry.md": "fa4260c7c13c944563626faf0c0a4075ce1eb83333d52219a30e437d8eda2cf7",
+        "references/reference-turin-secret-scent.md": "08599262b4c8970aee239448dcc01d11e39880918ab7fd808caf8daebdcdb370",
+        "references/reference-worwood-aromatherapy-soul.md": "76df5c1b392d42306f4f5bf2399246f2e7d23d084584a1d05d3530bd0b53c942"
+      },
+      "answer_sha256": "d07feb91042d98c3d2a9d41e89846de2f9c2f46e4669656405d3caa7fddc068a",
+      "record_sha256": "b4026d2c19d2e73ed24549be30acf4123a975f928bb59cf514c8c5c9375de6ad",
+      "anonymous_id": "item-a0b068"
+    }
+  },
+  "review_method": "The grader received randomized labels, prompts, criteria and answers in a fresh context without condition names, execution records or access to the library. An answer could reveal a source. Limited and failed judgments both count as false."
+}
